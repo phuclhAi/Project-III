@@ -1,0 +1,46 @@
+{
+  "model": "BaryIR-5D",
+  "status": "converted_and_parity_passed",
+  "input_contract": {
+    "shape": [
+      1,
+      128,
+      128,
+      3
+    ],
+    "dtype": "float32",
+    "layout": "NHWC",
+    "color": "RGB",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "parity_tests": [
+    {
+      "sample": 0,
+      "max_abs_error": 8.046627044677734e-07,
+      "mae": 1.2805287497030804e-07,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "max_abs_error": 7.748603820800781e-07,
+      "mae": 8.629078962485437e-08,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "max_abs_error": 1.3783574104309082e-06,
+      "mae": 3.437155555729987e-07,
+      "passed": true
+    }
+  ],
+  "checkpoint_sha256": "d0e3b1e2bb7959e8c29aadf47118d6450d63902fda25bee67b60dc8a5d5d155e",
+  "source_sha256": "25a914fec59d16c982aae5e7b54a48aa0501bf7b28e66fc5e1ee0ce389ce39ea",
+  "parameters": 53765070,
+  "torch": "2.9.1+cpu",
+  "conversion_seconds": 156.452120544,
+  "bytes": 216231036,
+  "tflite_sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5"
+}

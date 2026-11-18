@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.tflite binary
+*.f32 binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.apk binary

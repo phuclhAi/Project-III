@@ -1,0 +1,32 @@
+{
+  "input_source": "https://github.com/kongwanbianjinyu/Cat-AIR/blob/main/static/images/compare/haze_input.jpg",
+  "input_sha256": "ca6687f99c739ab3c0cf5b515c3ac997bc3b8ec2a34cf0cca437875ed68faadd",
+  "tflite_sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+  "preprocessing": "RGB, center square crop, bilinear resize to 128, divide by 255",
+  "max_abs_error": 1.0132789611816406e-06,
+  "mae": 8.057910605430152e-08,
+  "passed": true,
+  "operators": {
+    "CONV_2D": 407,
+    "RESHAPE": 867,
+    "SUM": 252,
+    "MUL": 684,
+    "SUB": 72,
+    "ADD": 505,
+    "SQRT": 144,
+    "DIV": 144,
+    "TRANSPOSE": 797,
+    "SLICE": 396,
+    "DEPTHWISE_CONV_2D": 108,
+    "ABS": 72,
+    "MAXIMUM": 72,
+    "FULLY_CONNECTED": 9,
+    "SOFTMAX": 36,
+    "BATCH_MATMUL": 63,
+    "GELU": 180,
+    "CONCATENATION": 75,
+    "LOGISTIC": 108,
+    "DELEGATE": 37
+  },
+  "quality_metrics": "Ground truth not used; runtime parity only, no PSNR/SSIM evaluation."
+}

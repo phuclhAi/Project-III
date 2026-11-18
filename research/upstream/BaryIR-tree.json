@@ -1,0 +1,2481 @@
+{
+  "sha": "af5cb9ac57d142874f08f267523f122fd927b86d",
+  "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/af5cb9ac57d142874f08f267523f122fd927b86d",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4252beb45765cbb196510e319f1b8caeec3738b",
+      "size": 673,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/d4252beb45765cbb196510e319f1b8caeec3738b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23d9effbf5ba03293075defaa669181ecc7086fc",
+      "size": 7919,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/23d9effbf5ba03293075defaa669181ecc7086fc"
+    },
+    {
+      "path": "checksample",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5900e653ca917dc31ad6dccaf690cdff736a4791",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/5900e653ca917dc31ad6dccaf690cdff736a4791"
+    },
+    {
+      "path": "checksample/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "checksample/all",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5fda0f42ee5d0188431a2228facfae981fb82b5f",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/5fda0f42ee5d0188431a2228facfae981fb82b5f"
+    },
+    {
+      "path": "checksample/all/bary.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cadb4df3e8ab7a9f7ef3ba6307a1bf28e3a9c9c",
+      "size": 683,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/6cadb4df3e8ab7a9f7ef3ba6307a1bf28e3a9c9c"
+    },
+    {
+      "path": "checksample/all/degraded.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04f99128385f3f763ec192d5873fc9e8322d3f67",
+      "size": 103053,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/04f99128385f3f763ec192d5873fc9e8322d3f67"
+    },
+    {
+      "path": "checksample/all/output.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "635594dcc3d62690a23df7845fcfb0f9545907ce",
+      "size": 107176,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/635594dcc3d62690a23df7845fcfb0f9545907ce"
+    },
+    {
+      "path": "checksample/all/res.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d868dba6ac16dee26147264519c3fbb561bb302",
+      "size": 722,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/5d868dba6ac16dee26147264519c3fbb561bb302"
+    },
+    {
+      "path": "checksample/all/target.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "803742a22005ac16d521bf09636ca4edae804af3",
+      "size": 107006,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/803742a22005ac16d521bf09636ca4edae804af3"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "444c4843d4253f656642cbefe189ee973ce97b45",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/444c4843d4253f656642cbefe189ee973ce97b45"
+    },
+    {
+      "path": "data/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "947c6d2ca787b9419352f2fb598dcb61d7581400",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/947c6d2ca787b9419352f2fb598dcb61d7581400"
+    },
+    {
+      "path": "data/Train/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Deblur",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8d0830382776f40f3bb452e5b49a015f497ed021",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/8d0830382776f40f3bb452e5b49a015f497ed021"
+    },
+    {
+      "path": "data/Train/Deblur/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Deblur/blur",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Deblur/blur/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Deblur/sharp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Deblur/sharp/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8bfddf9a3d72d924c2d21442850c6ae71fd8b640",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/8bfddf9a3d72d924c2d21442850c6ae71fd8b640"
+    },
+    {
+      "path": "data/Train/Dehaze/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/original",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Dehaze/original/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "66252fb930281f8ffa6f6b41c5a24188da95d92b",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/66252fb930281f8ffa6f6b41c5a24188da95d92b"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part1/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part2/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part3/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Dehaze/synthetic/part4/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Denoise",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Denoise/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Derain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e338122ee0bfadbd0aa2d11ccde7b2cc562151f5",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/e338122ee0bfadbd0aa2d11ccde7b2cc562151f5"
+    },
+    {
+      "path": "data/Train/Derain/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Derain/gt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Derain/gt/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/Derain/rainy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/Derain/rainy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/lowlight",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd48cdec800d552dd9f1e95f4ff1705b7454d739",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/cd48cdec800d552dd9f1e95f4ff1705b7454d739"
+    },
+    {
+      "path": "data/Train/lowlight/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/lowlight/high",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/lowlight/high/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/lowlight/low",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/lowlight/low/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/single",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f0136685f242e3dbba078253e33b3c14e4776cec",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/f0136685f242e3dbba078253e33b3c14e4776cec"
+    },
+    {
+      "path": "data/Train/single/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/single/degraded",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/single/degraded/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/Train/single/target",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/Train/single/target/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0db4b8bfa47a0738e3d3f85d3ce5830c1f5c5efe",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/0db4b8bfa47a0738e3d3f85d3ce5830c1f5c5efe"
+    },
+    {
+      "path": "data/test/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b264e137cd56fb456081d0e522b3d45efc44f9e2",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/b264e137cd56fb456081d0e522b3d45efc44f9e2"
+    },
+    {
+      "path": "data/test/JPEG/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e91fca554386643a9f8cd589b6c136331cf16b3f",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/e91fca554386643a9f8cd589b6c136331cf16b3f"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "353585c83a08fc7073e6016c9a640dcad1d449d7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/353585c83a08fc7073e6016c9a640dcad1d449d7"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_10/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_20/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_30",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_30/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_40",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_40/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_50",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_50/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_60",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_60/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_70",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_70/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_80",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_80/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/color/qf_90/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "353585c83a08fc7073e6016c9a640dcad1d449d7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/353585c83a08fc7073e6016c9a640dcad1d449d7"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_10/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_20/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_30",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_30/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_40",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_40/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_50",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_50/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_60",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_60/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_70",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_70/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_80",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_80/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/gray/qf_90/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/refimgs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/bsds500/refimgs/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "61b662fa94ec2e3f9966c065fc20ebe98dcc2936",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/61b662fa94ec2e3f9966c065fc20ebe98dcc2936"
+    },
+    {
+      "path": "data/test/JPEG/classic5/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "353585c83a08fc7073e6016c9a640dcad1d449d7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/353585c83a08fc7073e6016c9a640dcad1d449d7"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_10/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_20/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_30",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_30/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_40",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_40/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_50",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_50/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_60",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_60/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_70",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_70/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_80",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_80/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/gray/qf_90/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/classic5/refimgs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/classic5/refimgs/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e91fca554386643a9f8cd589b6c136331cf16b3f",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/e91fca554386643a9f8cd589b6c136331cf16b3f"
+    },
+    {
+      "path": "data/test/JPEG/live1/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "353585c83a08fc7073e6016c9a640dcad1d449d7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/353585c83a08fc7073e6016c9a640dcad1d449d7"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_10/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_20/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_30",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_30/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_40",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_40/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_50",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_50/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_60",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_60/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_70",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_70/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_80",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_80/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/color/qf_90/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "353585c83a08fc7073e6016c9a640dcad1d449d7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/353585c83a08fc7073e6016c9a640dcad1d449d7"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_10/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_20/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_30",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_30/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_40",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_40/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_50",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_50/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_60",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_60/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_70",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_70/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_80",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_80/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/gray/qf_90/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/JPEG/live1/refimgs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/JPEG/live1/refimgs/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/deblur",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc"
+    },
+    {
+      "path": "data/test/deblur/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/deblur/input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/deblur/input/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/deblur/target",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/deblur/target/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eab37b23450ac9f63b36189f19b19e5f41e33982",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/eab37b23450ac9f63b36189f19b19e5f41e33982"
+    },
+    {
+      "path": "data/test/dehaze/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9331d0236599535371be4f4cf87eba6ec28d1d57",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/9331d0236599535371be4f4cf87eba6ec28d1d57"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df7b897a5eea6d6c41c600758a91a7c2d89ce92e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/df7b897a5eea6d6c41c600758a91a7c2d89ce92e"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT/GT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT/GT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT/GT_300",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/GT/GT_300/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6913cc57198d3ef363eaaf605e1e8a421ca44626",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/6913cc57198d3ef363eaaf605e1e8a421ca44626"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy/hazy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy/hazy_300",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/O-HAZY/hazy/hazy_300/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9331d0236599535371be4f4cf87eba6ec28d1d57",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/9331d0236599535371be4f4cf87eba6ec28d1d57"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df7b897a5eea6d6c41c600758a91a7c2d89ce92e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/df7b897a5eea6d6c41c600758a91a7c2d89ce92e"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT/GT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT/GT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT/GT_300",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/GT/GT_300/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6913cc57198d3ef363eaaf605e1e8a421ca44626",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/6913cc57198d3ef363eaaf605e1e8a421ca44626"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy/hazy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy/hazy_300",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/OHAZE/hazy/hazy_300/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/ROUT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/ROUT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/input/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/realtest",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f8161b89fb57ae4e380766e9289593ddacd1610e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/f8161b89fb57ae4e380766e9289593ddacd1610e"
+    },
+    {
+      "path": "data/test/dehaze/realtest/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/realtest/GT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/realtest/GT/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/realtest/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/realtest/hazy/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/dehaze/target",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/dehaze/target/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/denoise",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "72fa5632560319d2016fd0f1042880053feb7dce",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/72fa5632560319d2016fd0f1042880053feb7dce"
+    },
+    {
+      "path": "data/test/denoise/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/denoise/bsd68",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/denoise/bsd68/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/denoise/testKODAK",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/denoise/testKODAK/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8b02a3a6fff1fb764a241cc5c59bd6d9026ab148",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/8b02a3a6fff1fb764a241cc5c59bd6d9026ab148"
+    },
+    {
+      "path": "data/test/derain/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100H",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc"
+    },
+    {
+      "path": "data/test/derain/Rain100H/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100H/input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/Rain100H/input/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100H/target",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/Rain100H/target/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100L",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/a2aa82ae3cd591a8c23c38f81303cee6bcbdb1cc"
+    },
+    {
+      "path": "data/test/derain/Rain100L/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100L/input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/Rain100L/input/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/Rain100L/target",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/Rain100L/target/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/realtest",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5275678c4595bbbafaa28aa94c23881bebe6e454",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/5275678c4595bbbafaa28aa94c23881bebe6e454"
+    },
+    {
+      "path": "data/test/derain/realtest/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/realtest/gt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/realtest/gt/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/realtest/rain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/realtest/rain/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/wild",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e49da98eeee09292557df4dd5d5866fdf84d1f7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/5e49da98eeee09292557df4dd5d5866fdf84d1f7"
+    },
+    {
+      "path": "data/test/derain/wild/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/wild/gt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/wild/gt/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/derain/wild/input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/derain/wild/input/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/lowlight",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e19984063c47d2e73fdbdc085d539e68211a2d6",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/5e19984063c47d2e73fdbdc085d539e68211a2d6"
+    },
+    {
+      "path": "data/test/lowlight/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/lowlight/eval15",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd48cdec800d552dd9f1e95f4ff1705b7454d739",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/cd48cdec800d552dd9f1e95f4ff1705b7454d739"
+    },
+    {
+      "path": "data/test/lowlight/eval15/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/lowlight/eval15/high",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/lowlight/eval15/high/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/test/lowlight/eval15/low",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/test/lowlight/eval15/low/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data_dir",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "827e7d7ec5d85c001a0ed5c7aaf393954ab74866",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/827e7d7ec5d85c001a0ed5c7aaf393954ab74866"
+    },
+    {
+      "path": "data_dir/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94da4ce6e81c72b21fb148bc668ed45ebb9edcd5",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/94da4ce6e81c72b21fb148bc668ed45ebb9edcd5"
+    },
+    {
+      "path": "data_dir/hazy/hazy_outside.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7359460304c8f56991b981269e7fd69bcc8cde75",
+      "size": 2431980,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/7359460304c8f56991b981269e7fd69bcc8cde75"
+    },
+    {
+      "path": "data_dir/noisy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "88658eaa2753e35ab59b1db44cc27b9e0b7f8917",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/88658eaa2753e35ab59b1db44cc27b9e0b7f8917"
+    },
+    {
+      "path": "data_dir/noisy/denoise.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dec0b25e3471547c1bc9789cb0cd5f559ece14ca",
+      "size": 52115,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/dec0b25e3471547c1bc9789cb0cd5f559ece14ca"
+    },
+    {
+      "path": "data_dir/rainy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9032b68d7216b790381476a35db3c1d60145af13",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/9032b68d7216b790381476a35db3c1d60145af13"
+    },
+    {
+      "path": "data_dir/rainy/rainTrain.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "023e88143888d3f0183c48472086a6a852331c25",
+      "size": 3691,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/023e88143888d3f0183c48472086a6a852331c25"
+    },
+    {
+      "path": "evaluate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b83bc83224ae3354e9de538edf8182b3ad411181",
+      "size": 4479,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/b83bc83224ae3354e9de538edf8182b3ad411181"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2dbf7c5dc62bf3c2ff4a18f28bf876c9448a170e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/2dbf7c5dc62bf3c2ff4a18f28bf876c9448a170e"
+    },
+    {
+      "path": "figs/5Dcompare.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d92f1bd58bd28b1a839116eb5e88b3d9a67d566c",
+      "size": 1101382,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/d92f1bd58bd28b1a839116eb5e88b3d9a67d566c"
+    },
+    {
+      "path": "figs/5Dquant.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26abccc844319760c7c94dd50af5dcc95a743993",
+      "size": 189215,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/26abccc844319760c7c94dd50af5dcc95a743993"
+    },
+    {
+      "path": "figs/Robustness.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca24d337dd07106fa333999c51a4f0f1afa9c757",
+      "size": 185826,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/ca24d337dd07106fa333999c51a4f0f1afa9c757"
+    },
+    {
+      "path": "figs/WBvis.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "021a2548c0bb1559e07b7532e44a168d2f59eb01",
+      "size": 4686697,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/021a2548c0bb1559e07b7532e44a168d2f59eb01"
+    },
+    {
+      "path": "figs/WBvis1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "080031febc02275bbe5468118796cafe4bb86413",
+      "size": 864766,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/080031febc02275bbe5468118796cafe4bb86413"
+    },
+    {
+      "path": "figs/baryteaser.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d8ebdbf118874fb6d7c38da09e4347822bd3000",
+      "size": 1314925,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/1d8ebdbf118874fb6d7c38da09e4347822bd3000"
+    },
+    {
+      "path": "figs/pipeline.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90f34a77639a5445ed877e5eb748088db38bd4b9",
+      "size": 2930653,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/90f34a77639a5445ed877e5eb748088db38bd4b9"
+    },
+    {
+      "path": "figs/testvis.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "614c75f91da51e11503275b27d57dbd241468555",
+      "size": 3367966,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/614c75f91da51e11503275b27d57dbd241468555"
+    },
+    {
+      "path": "model_bary.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64b3c93de08a391e4a78e349ddb7ea16f1792a16",
+      "size": 60801,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/64b3c93de08a391e4a78e349ddb7ea16f1792a16"
+    },
+    {
+      "path": "pipeline.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90f34a77639a5445ed877e5eb748088db38bd4b9",
+      "size": 2930653,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/90f34a77639a5445ed877e5eb748088db38bd4b9"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92def1f83060041a5054a7aee57c6ab3e8ae838b",
+      "size": 16316,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/92def1f83060041a5054a7aee57c6ab3e8ae838b"
+    },
+    {
+      "path": "results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6f3509d2e315810edf1ca882fb2d676c830d19bf",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/6f3509d2e315810edf1ca882fb2d676c830d19bf"
+    },
+    {
+      "path": "results/deblur",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "762ac6d4efdb26a714090d7c8c4b2e4ad4794bf0",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/762ac6d4efdb26a714090d7c8c4b2e4ad4794bf0"
+    },
+    {
+      "path": "results/deblur/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "results/deblur/OUT",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fca5082c1afab5e4f05112e4c3604eb337d49489",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/fca5082c1afab5e4f05112e4c3604eb337d49489"
+    },
+    {
+      "path": "results/deblur/OUT/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "results/deblur/TAR",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fca5082c1afab5e4f05112e4c3604eb337d49489",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/fca5082c1afab5e4f05112e4c3604eb337d49489"
+    },
+    {
+      "path": "results/deblur/TAR/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "results/dehaze",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "results/dehaze/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "results/denoise",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "results/denoise/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "results/derain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "results/derain/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "results/lowlight",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "results/lowlight/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tester_bary.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "934a0a602aaab647c0bef63615083064dec03d84",
+      "size": 4912,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/934a0a602aaab647c0bef63615083064dec03d84"
+    },
+    {
+      "path": "train.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1444b8fd4118d559b853c184ab1b3459a54ae78f",
+      "size": 401,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/1444b8fd4118d559b853c184ab1b3459a54ae78f"
+    },
+    {
+      "path": "trainer_bary.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "381cbfd04aa1fef9471ab84323f482563e0e9383",
+      "size": 18192,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/381cbfd04aa1fef9471ab84323f482563e0e9383"
+    },
+    {
+      "path": "trainer_bary_ddp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "292bd5e8f2d853293703fe517a4a625c79aec578",
+      "size": 20769,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/292bd5e8f2d853293703fe517a4a625c79aec578"
+    },
+    {
+      "path": "util",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94d00b8c86dec4bafe3e0ffcd0e503d3ed7b22a7",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/94d00b8c86dec4bafe3e0ffcd0e503d3ed7b22a7"
+    },
+    {
+      "path": "util/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "util/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "31607e84773588e255fe565b89d9ff2e1ca7a587",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/31607e84773588e255fe565b89d9ff2e1ca7a587"
+    },
+    {
+      "path": "util/__pycache__/__init__.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d86cdec8c9aeb77fe2980a43849a9eab9cbee6ae",
+      "size": 129,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/d86cdec8c9aeb77fe2980a43849a9eab9cbee6ae"
+    },
+    {
+      "path": "util/__pycache__/__init__.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81c0d9ffa7eebb9f9687793ac0b664cf5aaf6330",
+      "size": 129,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/81c0d9ffa7eebb9f9687793ac0b664cf5aaf6330"
+    },
+    {
+      "path": "util/__pycache__/dataset_utils.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d26afd426c94929946e8eb9492bf0cbe9610ce0",
+      "size": 18835,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/2d26afd426c94929946e8eb9492bf0cbe9610ce0"
+    },
+    {
+      "path": "util/__pycache__/dataset_utils.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22a25b74d18faeadcf4e8288f53dd32875f3cc43",
+      "size": 18749,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/22a25b74d18faeadcf4e8288f53dd32875f3cc43"
+    },
+    {
+      "path": "util/__pycache__/degradation_utils.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b16af14e7d980e92d238fb68403afbb8c13450",
+      "size": 1983,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/08b16af14e7d980e92d238fb68403afbb8c13450"
+    },
+    {
+      "path": "util/__pycache__/degradation_utils.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9c77f40c4a0c3f1246b52c23426334b38404961",
+      "size": 1978,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/f9c77f40c4a0c3f1246b52c23426334b38404961"
+    },
+    {
+      "path": "util/__pycache__/image_io.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34b77e2044d365e7e816a1126350f3332589ff5f",
+      "size": 11131,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/34b77e2044d365e7e816a1126350f3332589ff5f"
+    },
+    {
+      "path": "util/__pycache__/image_io.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "308f4ffba9a2339d868295722de54c153efab72d",
+      "size": 11057,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/308f4ffba9a2339d868295722de54c153efab72d"
+    },
+    {
+      "path": "util/__pycache__/image_utils.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4abceef6535f00dfef10e4b33151155ebeae631",
+      "size": 7445,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/f4abceef6535f00dfef10e4b33151155ebeae631"
+    },
+    {
+      "path": "util/__pycache__/image_utils.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2c5d53fa91a82108e74aedc8834e3eb724fc546",
+      "size": 7410,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/f2c5d53fa91a82108e74aedc8834e3eb724fc546"
+    },
+    {
+      "path": "util/__pycache__/schedulers.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "964073e363c67ad8e8fc0832b5783aaa3480fac0",
+      "size": 13683,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/964073e363c67ad8e8fc0832b5783aaa3480fac0"
+    },
+    {
+      "path": "util/__pycache__/universal_dataset.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "296cd0850d43fec04b2ef552064d25d4d418530b",
+      "size": 19655,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/296cd0850d43fec04b2ef552064d25d4d418530b"
+    },
+    {
+      "path": "util/__pycache__/universal_dataset.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "403a896ad1d65955c08a7c27f3a0a0e203e1749f",
+      "size": 19554,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/403a896ad1d65955c08a7c27f3a0a0e203e1749f"
+    },
+    {
+      "path": "util/__pycache__/val_utils.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc8058657a25236592f3af4162463bcac8fc8587",
+      "size": 3300,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/dc8058657a25236592f3af4162463bcac8fc8587"
+    },
+    {
+      "path": "util/__pycache__/val_utils.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b9fce086cc87cd8773796b5b2c3374f6bb67705",
+      "size": 3246,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/8b9fce086cc87cd8773796b5b2c3374f6bb67705"
+    },
+    {
+      "path": "util/dataset_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ee2053ee8f24f804aebdc1650f2b2f9dad319bb",
+      "size": 20652,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/3ee2053ee8f24f804aebdc1650f2b2f9dad319bb"
+    },
+    {
+      "path": "util/degradation_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff2b24dcab62b543e07aa19bd66f00f0159bb74e",
+      "size": 2183,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/ff2b24dcab62b543e07aa19bd66f00f0159bb74e"
+    },
+    {
+      "path": "util/image_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddf360487707fae7351f0a24acdfea58a79afda0",
+      "size": 10873,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/ddf360487707fae7351f0a24acdfea58a79afda0"
+    },
+    {
+      "path": "util/image_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e327b36bc5194364da9df4ab28b8053943d4b81",
+      "size": 9364,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/0e327b36bc5194364da9df4ab28b8053943d4b81"
+    },
+    {
+      "path": "util/imresize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80cb1158b988fa496dab27054d14ad19ab28ccda",
+      "size": 12370,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/80cb1158b988fa496dab27054d14ad19ab28ccda"
+    },
+    {
+      "path": "util/loss_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac2b21c6e428300f8c0ddd4a5fab9b90668554a5",
+      "size": 1909,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/ac2b21c6e428300f8c0ddd4a5fab9b90668554a5"
+    },
+    {
+      "path": "util/pytorch_ssim",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "198f4550672aaa0090d1bdc859d6989d2595716e",
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/trees/198f4550672aaa0090d1bdc859d6989d2595716e"
+    },
+    {
+      "path": "util/pytorch_ssim/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b24134a65a803e405632e2a68198a8cdd14fcad6",
+      "size": 2798,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/b24134a65a803e405632e2a68198a8cdd14fcad6"
+    },
+    {
+      "path": "util/schedulers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21de310349fea2b8534b6fc5b52b818d218964ed",
+      "size": 13786,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/21de310349fea2b8534b6fc5b52b818d218964ed"
+    },
+    {
+      "path": "util/universal_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "944f3b4e3d0f81528b78f88792368d1a0cf4cc9a",
+      "size": 22345,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/944f3b4e3d0f81528b78f88792368d1a0cf4cc9a"
+    },
+    {
+      "path": "util/val_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc7c01d64ec97683df2dcee3f1fa47b224431d93",
+      "size": 2415,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/dc7c01d64ec97683df2dcee3f1fa47b224431d93"
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d09cb0566abbaead5d5bbd59c16b87a835a5ceef",
+      "size": 2398,
+      "url": "https://api.github.com/repos/xl-tang3/BaryIR/git/blobs/d09cb0566abbaead5d5bbd59c16b87a835a5ceef"
+    }
+  ],
+  "truncated": false
+}

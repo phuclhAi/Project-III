@@ -1,0 +1,287 @@
+{
+  "sha": "403a4779d85a2f4f5395e540b3d71d11c0630075",
+  "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/403a4779d85a2f4f5395e540b3d71d11c0630075",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7db0519fc1712c1b263149a28bb46d2c10f490e5",
+      "size": 3120,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/7db0519fc1712c1b263149a28bb46d2c10f490e5"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "222572e917c8fe7eccf84766c4fb0978d4a5bb1d",
+      "size": 9219,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/222572e917c8fe7eccf84766c4fb0978d4a5bb1d"
+    },
+    {
+      "path": "data_dir",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "827e7d7ec5d85c001a0ed5c7aaf393954ab74866",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/827e7d7ec5d85c001a0ed5c7aaf393954ab74866"
+    },
+    {
+      "path": "data_dir/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94da4ce6e81c72b21fb148bc668ed45ebb9edcd5",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/94da4ce6e81c72b21fb148bc668ed45ebb9edcd5"
+    },
+    {
+      "path": "data_dir/hazy/hazy_outside.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7359460304c8f56991b981269e7fd69bcc8cde75",
+      "size": 2431980,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/7359460304c8f56991b981269e7fd69bcc8cde75"
+    },
+    {
+      "path": "data_dir/noisy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "88658eaa2753e35ab59b1db44cc27b9e0b7f8917",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/88658eaa2753e35ab59b1db44cc27b9e0b7f8917"
+    },
+    {
+      "path": "data_dir/noisy/denoise.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dec0b25e3471547c1bc9789cb0cd5f559ece14ca",
+      "size": 52115,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/dec0b25e3471547c1bc9789cb0cd5f559ece14ca"
+    },
+    {
+      "path": "data_dir/rainy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9032b68d7216b790381476a35db3c1d60145af13",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/9032b68d7216b790381476a35db3c1d60145af13"
+    },
+    {
+      "path": "data_dir/rainy/rainTrain.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "023e88143888d3f0183c48472086a6a852331c25",
+      "size": 3691,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/023e88143888d3f0183c48472086a6a852331c25"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "373144d76ad800bf513fb9aa626b276bbac3be59",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/373144d76ad800bf513fb9aa626b276bbac3be59"
+    },
+    {
+      "path": "figs/framework.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf36adf91844e7cc6888db7d6e870c0510edc15d",
+      "size": 2505341,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/cf36adf91844e7cc6888db7d6e870c0510edc15d"
+    },
+    {
+      "path": "figs/teaser.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acb44f544a1e07ff80b81b805e609bfebc564512",
+      "size": 2886515,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/acb44f544a1e07ff80b81b805e609bfebc564512"
+    },
+    {
+      "path": "net",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e2cee3a5654a126d39de8d869ffb47551d5aed2c",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/e2cee3a5654a126d39de8d869ffb47551d5aed2c"
+    },
+    {
+      "path": "net/anyir.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5a9194299683323ba6eba08c783efbd3053738b",
+      "size": 20249,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/e5a9194299683323ba6eba08c783efbd3053738b"
+    },
+    {
+      "path": "options.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efe565a39f23c0883b3205232060ea71b477ff2b",
+      "size": 2924,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/efe565a39f23c0883b3205232060ea71b477ff2b"
+    },
+    {
+      "path": "requiements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dcc4351d4e08cbdb827f3e7a4fd2ec118c60345",
+      "size": 445,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/9dcc4351d4e08cbdb827f3e7a4fd2ec118c60345"
+    },
+    {
+      "path": "test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb53876613928e36dbd3fa3819999bb77c779a0d",
+      "size": 19549,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/eb53876613928e36dbd3fa3819999bb77c779a0d"
+    },
+    {
+      "path": "test_3deg.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00b54c5c771597801847dcf887ac86b5ebf8e1d1",
+      "size": 1918,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/00b54c5c771597801847dcf887ac86b5ebf8e1d1"
+    },
+    {
+      "path": "test_5deg.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0099c504ce0d37080b73a08b46e72f2481dfb9e",
+      "size": 1348,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/a0099c504ce0d37080b73a08b46e72f2481dfb9e"
+    },
+    {
+      "path": "test_cdd11.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4295ed90fc0862351d6b82a98bd0e195cb544703",
+      "size": 1260,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/4295ed90fc0862351d6b82a98bd0e195cb544703"
+    },
+    {
+      "path": "train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "163ce0f6dd60e914f7fd13d04e05c180cf5f7c4b",
+      "size": 3684,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/163ce0f6dd60e914f7fd13d04e05c180cf5f7c4b"
+    },
+    {
+      "path": "train_3deg.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f655fc19ffc9e99dd111aece2c2a396d1166b469",
+      "size": 1496,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/f655fc19ffc9e99dd111aece2c2a396d1166b469"
+    },
+    {
+      "path": "train_5deg.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e498653a369c87b0d31d6002a16c97609c901375",
+      "size": 1586,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/e498653a369c87b0d31d6002a16c97609c901375"
+    },
+    {
+      "path": "train_cdd.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32caa593a65c48f696cb795252de5d2e16c4f65b",
+      "size": 1232,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/32caa593a65c48f696cb795252de5d2e16c4f65b"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6922ac4e69ab01c8e0c866de224744965d054998",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/6922ac4e69ab01c8e0c866de224744965d054998"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "utils/dataset_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7eb3330061be85e978de3d39031e49259334c28e",
+      "size": 20615,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/7eb3330061be85e978de3d39031e49259334c28e"
+    },
+    {
+      "path": "utils/degradation_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "436101fc07e77691aeb660803ecf877e972a1bcf",
+      "size": 2184,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/436101fc07e77691aeb660803ecf877e972a1bcf"
+    },
+    {
+      "path": "utils/image_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddf360487707fae7351f0a24acdfea58a79afda0",
+      "size": 10873,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/ddf360487707fae7351f0a24acdfea58a79afda0"
+    },
+    {
+      "path": "utils/image_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e327b36bc5194364da9df4ab28b8053943d4b81",
+      "size": 9364,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/0e327b36bc5194364da9df4ab28b8053943d4b81"
+    },
+    {
+      "path": "utils/imresize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80cb1158b988fa496dab27054d14ad19ab28ccda",
+      "size": 12370,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/80cb1158b988fa496dab27054d14ad19ab28ccda"
+    },
+    {
+      "path": "utils/loss_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a48e44ea7979287c3162ee87e090c28d1e96923e",
+      "size": 5301,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/a48e44ea7979287c3162ee87e090c28d1e96923e"
+    },
+    {
+      "path": "utils/pytorch_ssim",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "198f4550672aaa0090d1bdc859d6989d2595716e",
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/trees/198f4550672aaa0090d1bdc859d6989d2595716e"
+    },
+    {
+      "path": "utils/pytorch_ssim/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b24134a65a803e405632e2a68198a8cdd14fcad6",
+      "size": 2798,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/b24134a65a803e405632e2a68198a8cdd14fcad6"
+    },
+    {
+      "path": "utils/schedulers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f8dc4c73f865715717455f7f6772097798163ea",
+      "size": 13787,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/5f8dc4c73f865715717455f7f6772097798163ea"
+    },
+    {
+      "path": "utils/val_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfbe8246f6c2a0d6690f7dac6e1b913d49696b59",
+      "size": 2510,
+      "url": "https://api.github.com/repos/Amazingren/AnyIR/git/blobs/cfbe8246f6c2a0d6690f7dac6e1b913d49696b59"
+    }
+  ],
+  "truncated": false
+}

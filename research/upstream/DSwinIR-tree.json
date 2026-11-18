@@ -1,0 +1,45 @@
+{
+  "sha": "f1036e36d776746fa8861b57c4260127c384cba3",
+  "url": "https://api.github.com/repos/Aitical/DSwinIR/git/trees/f1036e36d776746fa8861b57c4260127c384cba3",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e532ac88e3db000a3f2a59b4e76e58a16c40e573",
+      "size": 4115,
+      "url": "https://api.github.com/repos/Aitical/DSwinIR/git/blobs/e532ac88e3db000a3f2a59b4e76e58a16c40e573"
+    },
+    {
+      "path": "basicsr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "755717c9d3e1d88b811deb73e049c726637e9022",
+      "url": "https://api.github.com/repos/Aitical/DSwinIR/git/trees/755717c9d3e1d88b811deb73e049c726637e9022"
+    },
+    {
+      "path": "basicsr/archs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24ebddc15091267783fbd28f76fe45bc53d5a092",
+      "url": "https://api.github.com/repos/Aitical/DSwinIR/git/trees/24ebddc15091267783fbd28f76fe45bc53d5a092"
+    },
+    {
+      "path": "basicsr/archs/MSDeformableNAIR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f254f17d44f8f8c7f42a8dbc99f7eaa695a4f56",
+      "size": 13620,
+      "url": "https://api.github.com/repos/Aitical/DSwinIR/git/blobs/0f254f17d44f8f8c7f42a8dbc99f7eaa695a4f56"
+    },
+    {
+      "path": "basicsr/archs/deformable_self_attention.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7173749b3d758359105b8fa89c940796a2ab8f1",
+      "size": 17167,
+      "url": "https://api.github.com/repos/Aitical/DSwinIR/git/blobs/f7173749b3d758359105b8fa89c940796a2ab8f1"
+    }
+  ],
+  "truncated": false
+}

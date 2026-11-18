@@ -1,0 +1,482 @@
+{
+  "sha": "b9ba223d655d2c174507c83527ba3958dfb90f7d",
+  "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/b9ba223d655d2c174507c83527ba3958dfb90f7d",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82b5c0766e09b84588452b4df42aec129fa32d16",
+      "size": 3878,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/82b5c0766e09b84588452b4df42aec129fa32d16"
+    },
+    {
+      "path": "data_dir",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fd52cecddf371bbc6c852dacefa2b0ad47e09ab",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/7fd52cecddf371bbc6c852dacefa2b0ad47e09ab"
+    },
+    {
+      "path": "data_dir/gopro",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f100f9e26399cc1293f3a184d9802cf8055aa79",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/0f100f9e26399cc1293f3a184d9802cf8055aa79"
+    },
+    {
+      "path": "data_dir/gopro/train_gopro.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0365389acb13ad2881e76dfd3fdd7d7244ee80e",
+      "size": 54678,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/f0365389acb13ad2881e76dfd3fdd7d7244ee80e"
+    },
+    {
+      "path": "data_dir/hazy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ba83dd72d9d3476d53cfebbc4f724aa8d3da83d3",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/ba83dd72d9d3476d53cfebbc4f724aa8d3da83d3"
+    },
+    {
+      "path": "data_dir/hazy/hazy_outside-4w.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0cb822161fd05506c20836608e28ae71e4e2c30",
+      "size": 1108582,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/a0cb822161fd05506c20836608e28ae71e4e2c30"
+    },
+    {
+      "path": "data_dir/hazy/hazy_outside-6w.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44321a7c4fb31059c7b24f066540d5c6e745227b",
+      "size": 1662861,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/44321a7c4fb31059c7b24f066540d5c6e745227b"
+    },
+    {
+      "path": "data_dir/hazy/hazy_outside.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed8f2131ba768fcff12657e1a4461bf87c892d51",
+      "size": 1999170,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/ed8f2131ba768fcff12657e1a4461bf87c892d51"
+    },
+    {
+      "path": "data_dir/lol",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "910b44f3a0d884a7acf20f5fe7f39be7486cbcbf",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/910b44f3a0d884a7acf20f5fe7f39be7486cbcbf"
+    },
+    {
+      "path": "data_dir/lol/train_lol.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4040937042cef8ee6db4d6b1c3192bfb2baad7f3",
+      "size": 3803,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/4040937042cef8ee6db4d6b1c3192bfb2baad7f3"
+    },
+    {
+      "path": "data_dir/noisy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "88658eaa2753e35ab59b1db44cc27b9e0b7f8917",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/88658eaa2753e35ab59b1db44cc27b9e0b7f8917"
+    },
+    {
+      "path": "data_dir/noisy/denoise.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dec0b25e3471547c1bc9789cb0cd5f559ece14ca",
+      "size": 52115,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/dec0b25e3471547c1bc9789cb0cd5f559ece14ca"
+    },
+    {
+      "path": "data_dir/rainy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9032b68d7216b790381476a35db3c1d60145af13",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/9032b68d7216b790381476a35db3c1d60145af13"
+    },
+    {
+      "path": "data_dir/rainy/rainTrain.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "023e88143888d3f0183c48472086a6a852331c25",
+      "size": 3691,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/023e88143888d3f0183c48472086a6a852331c25"
+    },
+    {
+      "path": "fig",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d7701a5f7cca6cc093037254f05e74870d2f3c9f",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/d7701a5f7cca6cc093037254f05e74870d2f3c9f"
+    },
+    {
+      "path": "fig/3D.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2f469e6b182b5f5709d6d34ecf1311e1a83432",
+      "size": 103715,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/7f2f469e6b182b5f5709d6d34ecf1311e1a83432"
+    },
+    {
+      "path": "fig/5D.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6453e8fd3c6cab268e17c61637bbecd76dde9cd",
+      "size": 140565,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/e6453e8fd3c6cab268e17c61637bbecd76dde9cd"
+    },
+    {
+      "path": "fig/shuffle-fram.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf198e936ab7c68c91b247592d4d68103787340c",
+      "size": 953862,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/cf198e936ab7c68c91b247592d4d68103787340c"
+    },
+    {
+      "path": "logs_train",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "29410692bca05262c2fa0da8b1ac3a000d4e5411",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/29410692bca05262c2fa0da8b1ac3a000d4e5411"
+    },
+    {
+      "path": "logs_train/events.out.tfevents.1742547945.DESKTOP-KHGAEAE.12424.0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5473cb5d2fd203077f9e7e536c51f19b4b56f61e",
+      "size": 88,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/5473cb5d2fd203077f9e7e536c51f19b4b56f61e"
+    },
+    {
+      "path": "logs_train/events.out.tfevents.1742548152.DESKTOP-KHGAEAE.14803.0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92090ee51e489122c5eaeac61ff66b8036f99fd2",
+      "size": 88,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/92090ee51e489122c5eaeac61ff66b8036f99fd2"
+    },
+    {
+      "path": "logs_train/events.out.tfevents.1742548167.DESKTOP-KHGAEAE.15289.0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "369db4797945e2ac76eb6d0ec5091f7999fad919",
+      "size": 88,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/369db4797945e2ac76eb6d0ec5091f7999fad919"
+    },
+    {
+      "path": "logs_train/events.out.tfevents.1742548240.DESKTOP-KHGAEAE.16300.0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edf7bbca857b150c81fffa573bc1001c36d75fe8",
+      "size": 88,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/edf7bbca857b150c81fffa573bc1001c36d75fe8"
+    },
+    {
+      "path": "logs_train/events.out.tfevents.1742558787.DESKTOP-KHGAEAE.11963.0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dfb3043c97c08b63f7c3ce3b0787b0a6c7a0d6a",
+      "size": 88,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/4dfb3043c97c08b63f7c3ce3b0787b0a6c7a0d6a"
+    },
+    {
+      "path": "net",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "257b15ceff320714cbc3d1a86227bd371c3880d5",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/257b15ceff320714cbc3d1a86227bd371c3880d5"
+    },
+    {
+      "path": "net/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1fd97a063bc3a82e6f9994ce260fe5c7f215d419",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/1fd97a063bc3a82e6f9994ce260fe5c7f215d419"
+    },
+    {
+      "path": "net/__pycache__/Embedder.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7f9dd629ae602ac79d81281aa08b225d8fad761",
+      "size": 13726,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/a7f9dd629ae602ac79d81281aa08b225d8fad761"
+    },
+    {
+      "path": "net/__pycache__/OneRestore.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ad200a5a03b731d0a8bc30bffcfb704fc3d355e",
+      "size": 24043,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/3ad200a5a03b731d0a8bc30bffcfb704fc3d355e"
+    },
+    {
+      "path": "net/__pycache__/arch_util.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4c938152fc8e08d3f3bd790a74c9e5082f4c72a",
+      "size": 17448,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/f4c938152fc8e08d3f3bd790a74c9e5082f4c72a"
+    },
+    {
+      "path": "net/__pycache__/local_arch.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50ba029a97315aa00b1492daf6737ea155eba563",
+      "size": 7813,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/50ba029a97315aa00b1492daf6737ea155eba563"
+    },
+    {
+      "path": "net/__pycache__/model.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f63afa122c04f332f5688839d8ed35da873453b6",
+      "size": 49877,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/f63afa122c04f332f5688839d8ed35da873453b6"
+    },
+    {
+      "path": "net/arch_util.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe30fecce4fcd0bd7400b0d83594c6497cbac0a",
+      "size": 12052,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/cfe30fecce4fcd0bd7400b0d83594c6497cbac0a"
+    },
+    {
+      "path": "net/local_arch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc459c64a200b9af2870cc1f405fc1df17c6a83a",
+      "size": 4399,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/bc459c64a200b9af2870cc1f405fc1df17c6a83a"
+    },
+    {
+      "path": "net/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2d393b3795d5bb2038efd80eedd91b349f81ed2",
+      "size": 30228,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/a2d393b3795d5bb2038efd80eedd91b349f81ed2"
+    },
+    {
+      "path": "test_3D_DFPIR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "038a6a6a28a4821ebf2701a7eaf9bba51cb69894",
+      "size": 8388,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/038a6a6a28a4821ebf2701a7eaf9bba51cb69894"
+    },
+    {
+      "path": "test_5D_DFPIR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c273002fcb2b190ce52825df8473192a8252a59",
+      "size": 11223,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/4c273002fcb2b190ce52825df8473192a8252a59"
+    },
+    {
+      "path": "train_3D_DFPIR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff371d6957e0d33c4b9f1b46d87d6f65500898d1",
+      "size": 17064,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/ff371d6957e0d33c4b9f1b46d87d6f65500898d1"
+    },
+    {
+      "path": "train_5D_DFPIR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "561f3e1be39060d3c357326b499eb8f9443ad4f3",
+      "size": 20899,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/561f3e1be39060d3c357326b499eb8f9443ad4f3"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af6fd58f55be19c58d9c84dcc8b31bcad7cc836a",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/af6fd58f55be19c58d9c84dcc8b31bcad7cc836a"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "utils/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b1a6e4575acec8113201bfa609897efabb76185",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/5b1a6e4575acec8113201bfa609897efabb76185"
+    },
+    {
+      "path": "utils/__pycache__/__init__.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebf0fb91b88a5ad9d084907eb6c7f8b49c7b26bf",
+      "size": 157,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/ebf0fb91b88a5ad9d084907eb6c7f8b49c7b26bf"
+    },
+    {
+      "path": "utils/__pycache__/dataset_utils.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65fb6529dd98de2d84f9fb5a7fb6ad324703e41a",
+      "size": 51531,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/65fb6529dd98de2d84f9fb5a7fb6ad324703e41a"
+    },
+    {
+      "path": "utils/__pycache__/degradation_utils.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c3aad820a52fbe5ccf68003211facabc5cfca91",
+      "size": 3302,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/7c3aad820a52fbe5ccf68003211facabc5cfca91"
+    },
+    {
+      "path": "utils/__pycache__/image_io.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31e7fdad92eb909ec5494ceab407af9ca3a44bf0",
+      "size": 20581,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/31e7fdad92eb909ec5494ceab407af9ca3a44bf0"
+    },
+    {
+      "path": "utils/__pycache__/image_utils.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a06fda0e1df3b9b5ba822059e5a09366df487aab",
+      "size": 15436,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/a06fda0e1df3b9b5ba822059e5a09366df487aab"
+    },
+    {
+      "path": "utils/__pycache__/schedulers.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cf64a0bbe224bf5d33a3e45b8b93b9be7a8dfd6",
+      "size": 21252,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/9cf64a0bbe224bf5d33a3e45b8b93b9be7a8dfd6"
+    },
+    {
+      "path": "utils/__pycache__/utils.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60e0cf4fefe813e05e985605ec0f98c116b4dc8b",
+      "size": 16757,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/60e0cf4fefe813e05e985605ec0f98c116b4dc8b"
+    },
+    {
+      "path": "utils/__pycache__/utils_data.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4478d3df7198ca44b366c5481e5818632813ef03",
+      "size": 5802,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/4478d3df7198ca44b366c5481e5818632813ef03"
+    },
+    {
+      "path": "utils/__pycache__/utils_word_embedding.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5d4705079d20eb4ff09d168f06095dfec1b521c",
+      "size": 7857,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/c5d4705079d20eb4ff09d168f06095dfec1b521c"
+    },
+    {
+      "path": "utils/__pycache__/val_utils.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d753264219875254de9a304c3bb08cb0eb3389da",
+      "size": 6033,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/d753264219875254de9a304c3bb08cb0eb3389da"
+    },
+    {
+      "path": "utils/dataset_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d05785474bd84f7c701c0f37d408395214a66b74",
+      "size": 29242,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/d05785474bd84f7c701c0f37d408395214a66b74"
+    },
+    {
+      "path": "utils/degradation_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "436101fc07e77691aeb660803ecf877e972a1bcf",
+      "size": 2184,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/436101fc07e77691aeb660803ecf877e972a1bcf"
+    },
+    {
+      "path": "utils/image_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddf360487707fae7351f0a24acdfea58a79afda0",
+      "size": 10873,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/ddf360487707fae7351f0a24acdfea58a79afda0"
+    },
+    {
+      "path": "utils/image_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e327b36bc5194364da9df4ab28b8053943d4b81",
+      "size": 9364,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/0e327b36bc5194364da9df4ab28b8053943d4b81"
+    },
+    {
+      "path": "utils/imresize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80cb1158b988fa496dab27054d14ad19ab28ccda",
+      "size": 12370,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/80cb1158b988fa496dab27054d14ad19ab28ccda"
+    },
+    {
+      "path": "utils/loss_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac2b21c6e428300f8c0ddd4a5fab9b90668554a5",
+      "size": 1909,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/ac2b21c6e428300f8c0ddd4a5fab9b90668554a5"
+    },
+    {
+      "path": "utils/pytorch_ssim",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "198f4550672aaa0090d1bdc859d6989d2595716e",
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/trees/198f4550672aaa0090d1bdc859d6989d2595716e"
+    },
+    {
+      "path": "utils/pytorch_ssim/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b24134a65a803e405632e2a68198a8cdd14fcad6",
+      "size": 2798,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/b24134a65a803e405632e2a68198a8cdd14fcad6"
+    },
+    {
+      "path": "utils/schedulers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f8dc4c73f865715717455f7f6772097798163ea",
+      "size": 13787,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/5f8dc4c73f865715717455f7f6772097798163ea"
+    },
+    {
+      "path": "utils/val_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a65db9e5eebcd9163b4cea224d03a8db2fcb5ef",
+      "size": 2604,
+      "url": "https://api.github.com/repos/TxpHome/DFPIR/git/blobs/2a65db9e5eebcd9163b4cea224d03a8db2fcb5ef"
+    }
+  ],
+  "truncated": false
+}

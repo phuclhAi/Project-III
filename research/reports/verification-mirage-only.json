@@ -1,0 +1,18 @@
+{
+  "apk": "artifacts/ir-lab-mirage-debug.apk",
+  "apk_bytes": 70848815,
+  "apk_sha256": "3316f9b9e4d21f7e8dcdf10c53133e49ee6ec2bd75420ba1f9c91179abf2a81c",
+  "apk_signature_verified": true,
+  "bundled_model_sha256_matches": true,
+  "golden_output_finite": true,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "synthetic_parity_tests_passed": 3,
+  "additional_photo_parity_passed": true,
+  "max_absolute_error_all_checked_inputs": 1.0132789611816406e-06,
+  "android_lint": "0 errors, 3 warnings; see README for Kotlin library metadata diagnostic",
+  "physical_device_test": "not run: ADB has not detected the user phone"
+}

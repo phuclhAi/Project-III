@@ -1,0 +1,9 @@
+{
+  "repo": "jiachenjiang/Cat-AIR",
+  "revision": "a80057a7811dd2f73c9531d23b2e8c0b7e805ff0",
+  "checkpoint": "ckpt/epoch=71-step=228600.ckpt",
+  "bytes": 535261296,
+  "sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+  "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/ckpt/epoch=71-step=228600.ckpt",
+  "setting": "author public demo; exact Table III setting not yet verified"
+}

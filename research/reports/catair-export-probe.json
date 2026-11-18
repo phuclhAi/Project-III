@@ -1,0 +1,18 @@
+{
+  "model": "Cat-AIR official HF EMA demo",
+  "status": "blocked_export",
+  "table_iii_5d_checkpoint_verified": false,
+  "strict_checkpoint_loaded": true,
+  "source_sha256": "58d47c1efeac0fa55fd69519e626c2c82958444a624e5bf24d190040389bc324",
+  "checkpoint_sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+  "parameters": 33300711,
+  "pytorch_forward_passed": true,
+  "output_shape": [
+    1,
+    128,
+    128,
+    3
+  ],
+  "error_type": "GuardOnDataDependentSymNode",
+  "error": "Could not guard on data-dependent expression zuf0 (unhinted: zuf0).  (Size-like symbols: none)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: (_export/non_strict_utils.py:1066 in __torch_function__)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"zuf0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\n\nThe following call raised this error:\n  File \"/mnt/d/2026.1/Project3/third_party/Cat-AIR-HF/net/mask_spatial_mixer_channel_easyshallow_harddeep_twomore_prompt.py\", line 310, in forward\n    num_keep_node = min(int(N * r * 2 * self.ratio), N)\n\n\nThe error above occurred when calling torch.export.export. If you would like to view some more information about this error, and get a list of all other errors that may occur in your export call, you can replace your `export()` call with `draft_export()`."
+}

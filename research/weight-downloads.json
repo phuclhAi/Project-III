@@ -1,0 +1,79 @@
+{
+  "mirage-small-5d": {
+    "status": "downloaded",
+    "source": "https://drive.google.com/file/d/13C-eso1XB5VlTUCmubzrEAB4b_aSsHzb/view",
+    "files": [
+      {
+        "path": "models\\MIRAGE\\mirage_small_5d.ckpt",
+        "bytes": 117278366,
+        "sha256": "b47cab04960942e355f0414cf081b13e6ec1286b50001b70e7a12b5e92549f35"
+      }
+    ]
+  },
+  "mirage-tiny-5d": {
+    "status": "downloaded",
+    "source": "https://drive.google.com/file/d/1GNjqXsVE7uik5wWpnuPAzC-C05S9DpgO/view",
+    "files": [
+      {
+        "path": "models\\MIRAGE\\mirage_tiny_5d.ckpt",
+        "bytes": 75613121,
+        "sha256": "fe5d860a6412d20e4db29d98c6f67b45357f91d8e593b5e2748677d98a98f441"
+      }
+    ]
+  },
+  "baryir": {
+    "status": "downloaded",
+    "source": "https://drive.google.com/drive/folders/1OyGS4UNvLcVPmHPAKwkVw6ryBm9mRIuU",
+    "files": [
+      {
+        "path": "models\\BaryIR\\model_allBaryNet__61_1.0_5D.pt",
+        "bytes": 691290043,
+        "sha256": "d0e3b1e2bb7959e8c29aadf47118d6450d63902fda25bee67b60dc8a5d5d155e"
+      }
+    ]
+  },
+  "dfpir": {
+    "status": "downloaded",
+    "source": "https://drive.google.com/drive/folders/15bOk4xrsK1b3nIu3-OzUj4O_ZssdFN5Y",
+    "files": [
+      {
+        "path": "models\\DFPIR\\DFPIR-3D_p_n34.14-0.9354_31.47-0.8928_28.25-0.8059_p_r38.65-0.9821_p_h31.87-0.9800avr32.88-0.9192.pth.tar",
+        "bytes": 360083534,
+        "sha256": "ff379b50a2d9aa210ca484e1b645ac4eafdd81163315676697052ae4b1625cad"
+      },
+      {
+        "path": "models\\DFPIR\\DFPIR-3D-SP-p_n34.12-0.9348_31.45-0.8911_28.18-0.8009_p_r38.63-0.9821_p_h31.93-0.9805avr32.86-0.9179.pth.tar",
+        "bytes": 359657526,
+        "sha256": "2c4edeb7da6638654e62adbaf1d6ebbb2db8dcbd2c1a61d38afa7af621c0ed5b"
+      },
+      {
+        "path": "models\\DFPIR\\DFPIR-5D-pn31.29-0.8889_pr37.62-0.9779_ph31.64-0.9794_pb28.82-0.8734_pl23.82-0.8428_avr30.64-0.9125.pth.tar",
+        "bytes": 360096134,
+        "sha256": "db0b4130be59c83524a1385c5644a8ffe539abe88d90724eb71783bffd2690f5"
+      }
+    ]
+  },
+  "cyclicprompt": {
+    "status": "failed",
+    "source": "https://drive.google.com/file/d/1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg/view",
+    "error": "Failed to retrieve file url:\n\n\tCannot retrieve the public link of the file. You may need to change\n\tthe permission to 'Anyone with the link', or have had many accesses.\n\tCheck FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg\n\nbut Gdown can't. Please check connections and permissions."
+  },
+  "dswinir-single-rain": {
+    "status": "downloaded",
+    "source": "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view",
+    "files": [
+      {
+        "path": "models\\DSwinIR\\dswinir_single_rain.pth",
+        "bytes": 180648094,
+        "sha256": "02ab7327c7f6f11d0db0f5c657c31d59e1f6f4e6791bb77c6d52fbc214666645"
+      }
+    ]
+  },
+  "vlunet": {
+    "status": "deferred_large_archive",
+    "source": "https://drive.google.com/file/d/1214SfTO5LDMr3Ck_aVVUuZhuqhteMJ7P/view",
+    "format": "7z",
+    "archive_bytes_approx": 6550000000,
+    "reason": "Full archive download stopped to preserve working space; incomplete task-created file removed. No VLU-Net trained checkpoint extracted yet."
+  }
+}

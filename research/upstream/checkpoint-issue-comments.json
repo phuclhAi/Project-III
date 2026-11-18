@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "Amazingren/AnyIR",
+    "issue": 5,
+    "comments": [
+      {
+        "author": "Amazingren",
+        "body": "Dear @Max-Bin ,\n\nThank you for your interest in this work.\n\n'02/2026: Model release' currently indicates that the model's network, the training code, and the testing code are released. \n\nRegarding the ckpts and the main visual results, we will make them fully available roughly after ECCV DDL\n\nMeanwhile, we are still working on finalizing the entire work (project page, etc).\n\nThank you for your understanding.\n",
+        "url": "https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3954227786"
+      },
+      {
+        "author": "Max-Bin",
+        "body": "@Amazingren \nGot it. Thank you for sharing that. ",
+        "url": "https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3956269178"
+      }
+    ]
+  },
+  {
+    "repo": "Amazingren/AnyIR",
+    "issue": 7,
+    "comments": [
+      {
+        "author": "Amazingren",
+        "body": "您的来信已经收到，稍后进行回复，谢谢~",
+        "url": "https://github.com/Amazingren/AnyIR/issues/7#issuecomment-4114984824"
+      }
+    ]
+  },
+  {
+    "repo": "Amazingren/AnyIR",
+    "issue": 8,
+    "comments": []
+  },
+  {
+    "repo": "Amazingren/AnyIR",
+    "issue": 9,
+    "comments": []
+  },
+  {
+    "repo": "RongxinL/CyclicPrompt",
+    "issue": 6,
+    "comments": []
+  }
+]

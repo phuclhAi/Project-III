@@ -1,0 +1,31 @@
+{
+  "repo": "jiachenjiang/Cat-AIR",
+  "revision": "a80057a7811dd2f73c9531d23b2e8c0b7e805ff0",
+  "files": [
+    {
+      "path": "app.py",
+      "git_blob": "8be7905224d40bb84837bd35d1fee133557eba68",
+      "sha256": "dd9dd2a3b6fdb5a06c4aea3ee6e7a9167f1c638e22aeb9eb0676b4db2eb1b7fb"
+    },
+    {
+      "path": "app_cata.py",
+      "git_blob": "ee32887d8cfa8fa084e47ce02287d84dbf846051",
+      "sha256": "e4c5992494aa6aef78d8e07141c188b3ad5a949b102df88b431eb5227db40265"
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob": "cce8e52135f22e808ecff58a828fddd939c96b4e",
+      "sha256": "e1cac75605ca5ddef3e39f0dc9be915ec8841b0c0164800715b4339784740366"
+    },
+    {
+      "path": "net/cata_prompt_xrestormer.py",
+      "git_blob": "114b0a4a5bf7247109b083769c762685e6bd9156",
+      "sha256": "8c110a55601852061dc43931de9e4b0171157717aeaba31332aa206dd46d161b"
+    },
+    {
+      "path": "net/mask_spatial_mixer_channel_easyshallow_harddeep_twomore_prompt.py",
+      "git_blob": "717c7ca828e62adc5762322aabc87905acd230af",
+      "sha256": "58d47c1efeac0fa55fd69519e626c2c82958444a624e5bf24d190040389bc324"
+    }
+  ]
+}

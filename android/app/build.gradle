@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'vn.edu.ir.lab'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'vn.edu.ir.lab'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources { noCompress += ['tflite', 'f32'] }
+}
+dependencies { implementation 'com.google.ai.edge.litert:litert:2.1.6' }

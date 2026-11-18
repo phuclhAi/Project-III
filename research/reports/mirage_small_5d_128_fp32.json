@@ -1,0 +1,69 @@
+{
+  "model": "MIRAGE-small-5D",
+  "source": "third_party/MIRAGE/net/mirage_small.py",
+  "source_sha256": "e7a09e3054e4b984112082a38efa5731a2adf4f4deef273de0ad55698bfff463",
+  "checkpoint_sha256": "b47cab04960942e355f0414cf081b13e6ec1286b50001b70e7a12b5e92549f35",
+  "torch": "2.9.1+cpu",
+  "python": "3.11.14",
+  "parameters": 9678983,
+  "input_contract": {
+    "shape": [
+      1,
+      128,
+      128,
+      3
+    ],
+    "layout": "NHWC",
+    "dtype": "float32",
+    "color": "RGB",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "hardware": "CPU",
+  "parity_tests": [
+    {
+      "sample": 0,
+      "max_abs_error": 5.364418029785156e-07,
+      "mae": 8.87436399921171e-08,
+      "mse": 1.3142522552016256e-14,
+      "host_inference_seconds": 0.28877887900011956,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "max_abs_error": 7.748603820800781e-07,
+      "mae": 1.0366571956410553e-07,
+      "mse": 1.9097355600660067e-14,
+      "host_inference_seconds": 0.27438117099995907,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "max_abs_error": 7.94050265540136e-08,
+      "mae": 1.4047454754972932e-08,
+      "mse": 3.226068181125648e-16,
+      "host_inference_seconds": 0.27066193800010296,
+      "passed": true
+    }
+  ],
+  "status": "converted_and_parity_passed",
+  "litert_torch": "0.9.0",
+  "ai_edge_litert": "2.1.4",
+  "conversion_seconds": 109.83951672299986,
+  "tflite_input_shape": [
+    1,
+    128,
+    128,
+    3
+  ],
+  "tflite_output_shape": [
+    1,
+    128,
+    128,
+    3
+  ],
+  "bytes": 40745756,
+  "tflite_sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1"
+}

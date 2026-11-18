@@ -1,0 +1,102 @@
+[
+  {
+    "name": "DSwinIR",
+    "repo": "Aitical/DSwinIR",
+    "commit": "f1036e36d776746fa8861b57c4260127c384cba3",
+    "branch": "main",
+    "source_bytes": 8089,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "MIRAGE",
+    "repo": "Amazingren/MIRAGE",
+    "commit": "926dc83646272a0d99b36f4bff496985ab064795",
+    "branch": "main",
+    "source_bytes": 1046271,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "AnyIR",
+    "repo": "Amazingren/AnyIR",
+    "commit": "403a4779d85a2f4f5395e540b3d71d11c0630075",
+    "branch": "main",
+    "source_bytes": 5527975,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "Cat-AIR",
+    "repo": "kongwanbianjinyu/Cat-AIR",
+    "commit": "9f2094ea0a7c5865169ede6390fca2e344bb03cf",
+    "branch": "main",
+    "source_bytes": 3987917,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DFPIR",
+    "repo": "TxpHome/DFPIR",
+    "commit": "b9ba223d655d2c174507c83527ba3958dfb90f7d",
+    "branch": "main",
+    "source_bytes": 1536131,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "BaryIR",
+    "repo": "xl-tang3/BaryIR",
+    "commit": "af5cb9ac57d142874f08f267523f122fd927b86d",
+    "branch": "main",
+    "source_bytes": 17964723,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "CyclicPrompt",
+    "repo": "RongxinL/CyclicPrompt",
+    "commit": "19dc84706f2bbefb59a60b4b7d1f2deaac1cfd6f",
+    "branch": "main",
+    "source_bytes": 1098706,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "VLU-Net",
+    "repo": "xianggkl/VLU-Net",
+    "commit": "b714efc894e71a6aaf097b30689a376432a301de",
+    "branch": "master",
+    "source_bytes": 12463633,
+    "license": null,
+    "files": [
+      "README.md"
+    ]
+  }
+]

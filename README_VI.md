@@ -13,6 +13,11 @@ APK đầy đủ 2 mô hình khoảng 287,3 MB; APK MIRAGE nhẹ khoảng 70,8 M
 216,2 MB và đã đạt 3 mẫu đối chiếu PyTorch/TFLite.
 Chưa chạy thử trên điện thoại của bạn vì ADB chưa thấy thiết bị.
 
+Đã chuẩn bị [bản phát hành GitHub v0.1.0-demo](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.0-demo)
+gồm APK đầy đủ 2 mô hình, APK MIRAGE nhẹ và các file TFLite riêng. Repo riêng tư,
+cần đăng nhập tài khoản GitHub có quyền truy cập để tải. Trạng thái vẫn là bản
+thử 2/10, chưa hoàn thành toàn bộ danh sách thầy yêu cầu.
+
 ## 1. Kết nối điện thoại thật
 
 Ứng dụng thử yêu cầu Android 8.0 trở lên. Trên điện thoại:

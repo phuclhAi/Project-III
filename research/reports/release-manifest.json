@@ -1,0 +1,48 @@
+{
+  "tag": "v0.1.0-demo",
+  "converted_models": 2,
+  "requested_models": 10,
+  "physical_device_tested": false,
+  "assets": [
+    {
+      "name": "ir-lab-debug.apk",
+      "bytes": 287276933,
+      "sha256": "4907d8d366369977c6bb773999c399c16a19f42ee4c86348d155182977d90ec7"
+    },
+    {
+      "name": "ir-lab-mirage-debug.apk",
+      "bytes": 70848815,
+      "sha256": "3316f9b9e4d21f7e8dcdf10c53133e49ee6ec2bd75420ba1f9c91179abf2a81c"
+    },
+    {
+      "name": "mirage_small_5d_128_fp32.tflite",
+      "bytes": 40745756,
+      "sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1"
+    },
+    {
+      "name": "mirage_small_5d_128_fp32.tflite.output.f32",
+      "bytes": 196608,
+      "sha256": "743b0a18c1bb64b2cde6af8159f4998191eb5fc3c2cc04ee82045c73283bf219"
+    },
+    {
+      "name": "baryir_5d_128_fp32.tflite",
+      "bytes": 216231036,
+      "sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5"
+    },
+    {
+      "name": "baryir_5d_128_fp32.tflite.output.f32",
+      "bytes": 196608,
+      "sha256": "8e431bda8e527abd6f8ea2cd259ecd3a975fc313997d6b5cd26138b777a7c459"
+    },
+    {
+      "name": "colab-input.zip",
+      "bytes": 24666,
+      "sha256": "86023f794916223b740a692eaa7f00d9ee5fcd7ee9358f58708685348eb9b085"
+    },
+    {
+      "name": "verification.json",
+      "bytes": 766,
+      "sha256": "ae0aed764fb95c1bf58b905af2df7d52ca1703a50d410bae25a6801df0f393ef"
+    }
+  ]
+}

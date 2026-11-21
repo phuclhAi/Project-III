@@ -5,21 +5,39 @@ trang 12. Xem [bảng kiểm tra từng mô hình](research/MODELS.md) để bi�
 checkpoint, cấu hình và việc còn vướng. Mô hình thử đầu tiên là **MIRAGE Small
 5 tác vụ**, dùng checkpoint chính thức, không huấn luyện lại.
 
-Kết quả hiện có: **2/10 mô hình đã chuyển TFLite** (MIRAGE Small 5D và BaryIR 5D);
-checkpoint của 5 họ mô hình đã tải được, trong đó DSwinIR mới có bản single-task.
+Kết quả hiện có: **4/10 mô hình đã chuyển TFLite và PASS trên Galaxy A31**:
+MIRAGE Small 5D, BaryIR 5D, DFPIR 5D và VLU-Net 5D. DFPIR đã đạt đủ 7/7 prompt
+trên điện thoại; VLU-Net chạy đầy đủ nhánh CLIP theo ảnh và mạng khôi phục.
+Checkpoint của 6 họ mô hình đã tải được, trong đó DSwinIR mới có bản single-task.
 MIRAGE đã đạt 3 mẫu tổng hợp và 1 ảnh mờ sương trong đối chiếu PyTorch/TFLite.
 APK đầy đủ 2 mô hình khoảng 287,3 MB; APK MIRAGE nhẹ khoảng 70,8 MB ở
 `artifacts/ir-lab-mirage-debug.apk`. TFLite MIRAGE khoảng 40,7 MB; BaryIR khoảng
 216,2 MB và đã đạt 3 mẫu đối chiếu PyTorch/TFLite.
 Ngày 21/11/2026 đã cài và thử trên Samsung Galaxy A31 SM-A315G, Android 12 qua
-ADB Wi-Fi. Cả MIRAGE và BaryIR đều PASS so với golden output PyTorch. Lượt thử
-CPU 4 luồng, 128×128, app đang hiển thị: MIRAGE trung bình 3,88 giây/ảnh; BaryIR
-15,19 giây/ảnh. Mỗi kết quả gồm 1 warmup + 3 lượt đo trên một ảnh kiểm tra tổng hợp.
+ADB Wi-Fi. Cả bốn mô hình đều PASS so với golden output PyTorch. Lượt thử
+CPU 4 luồng, 128×128, app đang hiển thị: MIRAGE trung bình 4,15 giây/ảnh; BaryIR
+13,47 giây/ảnh. Mỗi kết quả gồm 1 warmup + 3 lượt đo trên một ảnh kiểm tra tổng hợp.
 
-Đã chuẩn bị [bản phát hành GitHub v0.1.1-demo](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.1-demo)
-gồm APK đầy đủ 2 mô hình và báo cáo A31. Bản v0.1.0-demo giữ APK MIRAGE nhẹ và các file TFLite riêng. Repo riêng tư,
+Đã chuẩn bị [bản GitHub v0.2.0-preview](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.0-preview)
+gồm APK có sẵn MIRAGE + BaryIR, gói DFPIR khoảng 117 MB và gói VLU-Net khoảng
+462 MB để nhập riêng. VLU-Net giữ đầy đủ CLIP theo ảnh; TFLite khoảng 498 MB.
+DFPIR giữ đúng 7 mô tả tác vụ của tác giả; CLIP text embedding được tính trước
+và không L2-normalize. Không hỗ trợ nhập câu mô tả tùy ý trong chế độ này.
+Repo riêng tư,
 cần đăng nhập tài khoản GitHub có quyền truy cập để tải. Trạng thái vẫn là bản
-thử 2/10, chưa hoàn thành toàn bộ danh sách thầy yêu cầu.
+thử đang hoàn thiện, chưa hoàn thành toàn bộ danh sách thầy yêu cầu.
+
+DFPIR đạt 21 mẫu trên PC cho cả XNNPACK và builtin. Trên A31, XNNPACK lệch ở
+σ50; đổi sang CPU builtin thì đủ **7/7 prompt đạt**, không đổi trọng số.
+Gói tự đặt builtin mặc định cho DFPIR. VLU-Net đạt khoảng 12,4 giây/ảnh 128×128;
+DFPIR khoảng 11,8 giây/ảnh. Báo cáo chi tiết và CSV ở
+`research/reports/galaxy-a31-v020.json` và `galaxy-a31-v020-benchmark.csv`.
+
+Để cài **không cần USB hoặc ADB**: đăng nhập GitHub trên điện thoại, tải APK và
+hai file `.model.zip` từ bản phát hành, cài APK, rồi trong IR Lab bấm **Nhập mô
+hình .tflite hoặc gói .model.zip** và chọn từng ZIP ở Download. Giữ nguyên ZIP;
+app tự kiểm tra SHA256 và nhập model, prompt, golden. Với DFPIR, chọn thêm tác
+vụ ở danh sách bên dưới tên mô hình trước khi chọn ảnh và bấm Khôi phục.
 
 ## 1. Kết nối điện thoại thật
 
@@ -84,11 +102,11 @@ Nếu đang cắm nhiều máy, thêm `-Serial SERIAL_CUA_MAY`. Có thể chọn
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\install_android.ps1 -SmokeTest -Model mirage_small_5d_128_fp32.tflite
 ```
 
-Ứng dụng không cần máy chủ hay quyền Internet. Hai mô hình đã thử trên A31;
-số đo và sai lệch có trong `research/reports/galaxy-a31-android12.json`.
-App v0.1.1 giữ màn hình sáng trong lúc chạy rồi trả về trạng thái bình thường.
-CSV giữ cả lượt MIRAGE ban đầu khi máy được phát hiện đang ngủ; bảng so sánh
-dùng hai lượt sau khi app hiển thị trên màn hình.
+Ứng dụng không cần máy chủ hay quyền Internet. Cả bốn mô hình đã thử trên A31;
+số đo và sai lệch có trong `research/reports/galaxy-a31-v020.json`.
+App giữ màn hình sáng trong lúc chạy rồi trả về trạng thái bình thường.
+CSV giữ cả lượt MIRAGE ban đầu khi máy đang ngủ và lượt DFPIR XNNPACK bị lệch.
+Báo cáo mới chọn các lượt cuối đã PASS trên APK 0.2.0, gồm đủ 7 prompt DFPIR.
 
 Để thu CSV và log của riêng IR Lab từ máy đang kết nối:
 
@@ -131,8 +149,8 @@ Notebook tạo Python 3.11 riêng, tải checkpoint MIRAGE Small 5D từ Drive c
 tác giả, chuyển trên **CPU**, kiểm tra kết quả rồi cho tải `MIRAGE_TFLite.zip`.
 Giải nén, chép `.tflite` sang thư mục Download của điện thoại và bấm **Nhập mô
 hình .tflite** trong IR Lab. Không phải build lại APK khi nhập file. File import
-được đặt tên theo SHA256; golden đối chiếu tự động chỉ có với model được đóng
-gói cùng APK, còn model import có thể thử ảnh và đo thời gian.
+được đặt tên theo SHA256. File `.tflite` nhập riêng chỉ cho thử ảnh và đo thời
+gian; gói `.model.zip` nhập cả golden và metadata để kiểm tra số bằng ADB.
 
 GPU không bắt buộc cho quy trình này. Keras cũng không bắt buộc: script dùng
 [LiteRT Torch của Google](https://github.com/google-ai-edge/litert-torch) để
@@ -161,6 +179,34 @@ Kiểm tra trạng thái `converted_and_parity_passed` trong JSON của model �
 hai biến thể MIRAGE, không được tính thành hai trong mười mô hình thầy yêu cầu.
 Muốn tăng 256×256 cần xuất lại, đối chiếu lại và đo lại; app chỉ nhận kích thước
 cố định hình vuông tối đa 512 trong bản thử này.
+
+Để tái lập thêm DFPIR và VLU-Net trên môi trường Linux đã chuẩn bị:
+
+```powershell
+python -m pip install --target .tools/python gdown==5.2.0
+python tools/fetch_sources.py --models DFPIR VLU-Net
+python tools/download_weights.py dfpir
+python tools/prepare_clip.py
+python tools/download_vlunet_archive.py --remove-archive
+wsl -d Ubuntu --exec sh /mnt/d/2026.1/Project3/tools/setup_conversion_linux.sh
+wsl -d Ubuntu --cd /mnt/d/2026.1/Project3 --exec /var/tmp/project3-ir-convert-20261118/env/bin/python tools/export_dfpir.py
+wsl -d Ubuntu --cd /mnt/d/2026.1/Project3 --exec /var/tmp/project3-ir-convert-20261118/env/bin/python tools/export_vlunet.py
+```
+
+Script VLU-Net cần khoảng 8,7 GB trống tạm trên ổ chứa Windows Temp để tải
+archive, rồi chỉ giải nén checkpoint 5 tác vụ và adapter. `--remove-archive`
+xóa đúng archive đã kiểm tra sau khi xác minh SHA256 các file cần dùng.
+Checkpoint 5 tác vụ chứa cả CLIP; không thay bằng CLIP OpenAI đã dùng cho DFPIR.
+Hai exporter tạo `.model.zip` trong `artifacts/`. VLU-Net đưa bicubic, chuẩn hóa,
+nhánh CLIP theo ảnh và mạng khôi phục vào cùng một đồ thị một đầu vào RGB.
+DFPIR dùng hai đầu vào RGB + embedding 512 chiều; app cung cấp đúng embedding
+cho prompt đã chọn và dùng backend builtin theo metadata của gói.
+
+Các phép đối chiếu đều dùng ngưỡng max error 0,002 và MAE 0,0005. DFPIR giữ
+top-k và routing theo prompt/ảnh; phép index kênh được viết lại bằng
+`index_select` tương đương cho batch 1, đã so với forward tác giả trên 21 mẫu.
+Thư mục `research/reports/` giữ cả lỗi XNNPACK trên A31 và bản thử Cat-AIR bị
+loại, để không nhầm bản đã tải/chạy PyTorch với bản đã chuyển và kiểm tra đạt.
 
 ## 6. Mở và sửa ứng dụng
 

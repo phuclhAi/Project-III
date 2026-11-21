@@ -1,0 +1,240 @@
+{
+  "model": "DFPIR-5D",
+  "status": "converted_and_parity_passed",
+  "mobile_mode": "Exact seven official CLIP text prompts, embeddings computed offline; image and text_code inputs remain separate",
+  "parity_tests": [
+    {
+      "task": 0,
+      "sample": 0,
+      "mae": 1.0878219569576686e-07,
+      "max_abs_error": 9.5367431640625e-07,
+      "passed": true
+    },
+    {
+      "task": 0,
+      "sample": 1,
+      "mae": 5.091660781886276e-08,
+      "max_abs_error": 4.3585896492004395e-07,
+      "passed": true
+    },
+    {
+      "task": 0,
+      "sample": 2,
+      "mae": 6.091515388106927e-06,
+      "max_abs_error": 1.652538776397705e-05,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 0,
+      "mae": 1.464809571416481e-07,
+      "max_abs_error": 1.6093254089355469e-06,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 1,
+      "mae": 6.82754190961532e-08,
+      "max_abs_error": 5.811452865600586e-07,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 2,
+      "mae": 2.739652472882881e-06,
+      "max_abs_error": 2.771243453025818e-05,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 0,
+      "mae": 2.11072645583954e-07,
+      "max_abs_error": 1.430511474609375e-06,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 1,
+      "mae": 1.1052725312765688e-07,
+      "max_abs_error": 7.748603820800781e-07,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 2,
+      "mae": 1.9736507965717465e-05,
+      "max_abs_error": 0.0001758607104420662,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 0,
+      "mae": 2.1798882698931266e-07,
+      "max_abs_error": 1.6689300537109375e-06,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 1,
+      "mae": 1.3542346266604e-07,
+      "max_abs_error": 1.1026859283447266e-06,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 2,
+      "mae": 3.440738146309741e-05,
+      "max_abs_error": 8.5487961769104e-05,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 0,
+      "mae": 1.730787744236295e-07,
+      "max_abs_error": 8.940696716308594e-07,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 1,
+      "mae": 4.110007978397334e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 2,
+      "mae": 3.6849899061053293e-06,
+      "max_abs_error": 3.7472695112228394e-05,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 0,
+      "mae": 2.6974362299370114e-07,
+      "max_abs_error": 1.2665987014770508e-06,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 1,
+      "mae": 1.513815561793308e-07,
+      "max_abs_error": 1.0728836059570312e-06,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 2,
+      "mae": 3.62692753697047e-06,
+      "max_abs_error": 9.73232090473175e-06,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 0,
+      "mae": 3.334944267407991e-07,
+      "max_abs_error": 1.5497207641601562e-06,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 1,
+      "mae": 1.6992134987958707e-07,
+      "max_abs_error": 9.5367431640625e-07,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 2,
+      "mae": 3.684538751258515e-05,
+      "max_abs_error": 0.00012295693159103394,
+      "passed": true
+    }
+  ],
+  "parameters": 31104773,
+  "source_sha256": "0e6d61a083621a0fdd839898d094857bfa115e09f365bce45213bc00e63dffc9",
+  "checkpoint_sha256": "db0b4130be59c83524a1385c5644a8ffe539abe88d90724eb71783bffd2690f5",
+  "prompts": [
+    "Gaussian noise with a standard deviation of 15",
+    "Gaussian noise with a standard deviation of 25",
+    "Gaussian noise with a standard deviation of 50",
+    "Rain degradation with rain lines",
+    "Hazy degradation with normal haze",
+    "Blur degradation with motion blur",
+    "Lowlight degradation"
+  ],
+  "prompt_source_sha256": "87ee69c59351158e6b790821f7c8b86a82270bc521710351b8a6f0ee708de371",
+  "clip": {
+    "repo": "openai/CLIP",
+    "commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+    "model": "ViT-B/32",
+    "model_url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+    "checkpoint": "models/CLIP/ViT-B-32.pt",
+    "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "bytes": 353976522
+  },
+  "legacy_unused_checkpoint_scalars": [
+    "encoder_shuffle_channel1.select_attn.attn1",
+    "encoder_shuffle_channel1.select_attn.attn2",
+    "encoder_shuffle_channel1.select_attn.attn3",
+    "encoder_shuffle_channel2.select_attn.attn1",
+    "encoder_shuffle_channel2.select_attn.attn2",
+    "encoder_shuffle_channel2.select_attn.attn3",
+    "encoder_shuffle_channel3.select_attn.attn1",
+    "encoder_shuffle_channel3.select_attn.attn2",
+    "encoder_shuffle_channel3.select_attn.attn3",
+    "latent_shuffle_channel.select_attn.attn1",
+    "latent_shuffle_channel.select_attn.attn2",
+    "latent_shuffle_channel.select_attn.attn3"
+  ],
+  "export_adaptation": {
+    "operation": "For fixed batch=1, replace advanced channel index with equivalent index_select; routing remains input dependent",
+    "pytorch_reference_max_abs_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "conversion_seconds": 71.69279695300003,
+  "input_contract": [
+    {
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "<class 'numpy.float32'>",
+      "name": "serving_default_args_0"
+    },
+    {
+      "shape": [
+        1,
+        512
+      ],
+      "dtype": "<class 'numpy.float32'>",
+      "name": "serving_default_args_1"
+    }
+  ],
+  "bytes": 126558752,
+  "tflite_sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+  "embeddings_sha256": "e6850579fffb5a2ce559f2eece019c9719849f2616e40ee01c87c6e5ac536dac"
+}

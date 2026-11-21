@@ -1,0 +1,32 @@
+{
+  "model": "Cat-AIR official HF EMA demo",
+  "table_iii_5d_checkpoint_verified": false,
+  "status": "blocked_export",
+  "mode": "CPU seed 0 stochastic inference, public demo mirror padding; tensor routing with dense attention",
+  "adaptation_tests": [
+    {
+      "sample": 0,
+      "mae": 5.193396646063775e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 4.4685901201546585e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 0.00044401679770089686,
+      "max_abs_error": 0.004340096842497587,
+      "passed": false
+    }
+  ],
+  "parity_tests": [],
+  "source_sha256": "58d47c1efeac0fa55fd69519e626c2c82958444a624e5bf24d190040389bc324",
+  "checkpoint_sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+  "parameters": 33300711,
+  "error_type": "RuntimeError",
+  "error": "Dense seeded rewrite is not equivalent; do not export"
+}

@@ -1,0 +1,126 @@
+{
+  "checked_on": "2026-11-21",
+  "scope": "Public official repository/paper/issue/Hugging Face searches; no author was contacted",
+  "interpretation": "Searches found no verified official public checkpoint for the blocked models. Candidate links are heuristic URL matches and may be documentation, not weights.",
+  "repository_last_push_rechecked": {
+    "Amazingren/AnyIR": "2026-02-24T19:27:44Z",
+    "Aitical/DSwinIR": "2025-12-16T13:37:21Z",
+    "RongxinL/CyclicPrompt": "2025-03-18T07:26:31Z",
+    "kongwanbianjinyu/Cat-AIR": "2026-09-29T18:12:03Z"
+  },
+  "additional_primary_sources": [
+    "https://github.com/Aitical/DSwinIR/issues/1",
+    "https://github.com/Aitical/DSwinIR/issues/3",
+    "https://arxiv.org/html/2502.19068v2",
+    "https://link.springer.com/article/10.1007/s10489-024-06226-y"
+  ],
+  "findings": [
+    {
+      "query": "RamIR restoration",
+      "count": 0,
+      "repositories": []
+    },
+    {
+      "query": "\"Dynamic Degradation Decomposition\"",
+      "count": 0,
+      "repositories": []
+    },
+    {
+      "query": "D3Net degradation",
+      "count": 0,
+      "repositories": []
+    },
+    {
+      "repo": "Amazingren/AnyIR",
+      "checkpoint_issues": [
+        {
+          "issue": 9,
+          "title": "Requesting release of official reported checkpoints for AnyIR evaluation",
+          "url": "https://github.com/Amazingren/AnyIR/issues/9",
+          "comments": 0,
+          "candidate_links": []
+        },
+        {
+          "issue": 8,
+          "title": "Request for official pre-trained checkpoints for evaluation",
+          "url": "https://github.com/Amazingren/AnyIR/issues/8",
+          "comments": 0,
+          "candidate_links": []
+        },
+        {
+          "issue": 7,
+          "title": "Fantastic work! When will the  pretraind models be released?",
+          "url": "https://github.com/Amazingren/AnyIR/issues/7",
+          "comments": 1,
+          "candidate_links": []
+        },
+        {
+          "issue": 6,
+          "title": "Release AnyIR model checkpoints on Hugging Face",
+          "url": "https://github.com/Amazingren/AnyIR/issues/6",
+          "comments": 0,
+          "candidate_links": [
+            "https://huggingface.co/papers/submit.",
+            "https://huggingface.co/models?",
+            "https://huggingface.co/docs/hub/models-uploading",
+            "https://huggingface.co/docs/huggingface_hub/package_reference/mixins#huggingface_hub.PyTorchModelHubMixin",
+            "https://huggingface.co/docs/huggingface_hub/en/guides/download#download-a-single-file",
+            "https://huggingface.co/docs/hub/en/model-cards#linking-a-paper",
+            "https://huggingface.co/spaces",
+            "https://huggingface.co/docs/hub/en/spaces-gpus#community-gpu-grants"
+          ]
+        },
+        {
+          "issue": 5,
+          "title": "Model Release",
+          "url": "https://github.com/Amazingren/AnyIR/issues/5",
+          "comments": 2,
+          "candidate_links": []
+        }
+      ]
+    },
+    {
+      "repo": "RongxinL/CyclicPrompt",
+      "checkpoint_issues": [
+        {
+          "issue": 6,
+          "title": "Great Works. Would it be possible to re-upload or update the model weight link？",
+          "url": "https://github.com/RongxinL/CyclicPrompt/issues/6",
+          "comments": 0,
+          "candidate_links": []
+        },
+        {
+          "issue": 5,
+          "title": "Release CyclicPrompt on Hugging Face",
+          "url": "https://github.com/RongxinL/CyclicPrompt/issues/5",
+          "comments": 0,
+          "candidate_links": [
+            "https://huggingface.co/papers/submit.",
+            "https://huggingface.co/models?",
+            "https://huggingface.co/docs/hub/models-uploading",
+            "https://huggingface.co/docs/huggingface_hub/package_reference/mixins#huggingface_hub.PyTorchModelHubMixin",
+            "https://huggingface.co/docs/huggingface_hub/en/guides/download#download-a-single-file",
+            "https://huggingface.co/docs/hub/en/model-cards#linking-a-paper",
+            "https://huggingface.co/spaces",
+            "https://huggingface.co/docs/hub/en/spaces-gpus#community-gpu-grants"
+          ]
+        },
+        {
+          "issue": 3,
+          "title": "Inference Step",
+          "url": "https://github.com/RongxinL/CyclicPrompt/issues/3",
+          "comments": 3,
+          "candidate_links": []
+        }
+      ]
+    },
+    {
+      "huggingface_search": "AnyIR",
+      "models": []
+    },
+    {
+      "huggingface_search": "CyclicPrompt",
+      "models": []
+    }
+  ]
+}

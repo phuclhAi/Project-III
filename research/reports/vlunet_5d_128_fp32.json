@@ -1,0 +1,76 @@
+{
+  "model": "VLU-Net-5D",
+  "status": "converted_and_parity_passed",
+  "parity_tests": [
+    {
+      "sample": 0,
+      "mae": 1.242193974348993e-07,
+      "max_abs_error": 8.940696716308594e-07,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 9.717435744960312e-08,
+      "max_abs_error": 7.152557373046875e-07,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 3.3650692330411403e-06,
+      "max_abs_error": 1.7557293176651e-05,
+      "passed": true
+    }
+  ],
+  "mode": "Complete image-dependent OpenCLIP ViT-B-32 + learned image adapter + VLUNet(7)",
+  "preprocessing": "RGB float32 NHWC [0,1]; square patch; CLIP bicubic antialias resize to 224 and official mean/std inside model",
+  "checkpoint_sha256": "ee5dce278d1e5ca7a69a300b5258f919de77555e478cc28bb2cebeb78d17e3f3",
+  "parameters": 188212421,
+  "restoration_parameters": 35353028,
+  "open_clip_version": "2.24.0",
+  "normalization_rewrite_reference_max_abs_errors": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bicubic_rewrite": {
+    "method": "Separable fixed-size matrix coefficients obtained from official PyTorch bicubic antialias resize of basis vectors",
+    "preprocessing_max_abs_errors": [
+      1.1920928955078125e-07,
+      1.1920928955078125e-07,
+      0.0
+    ],
+    "full_pipeline_tests": [
+      {
+        "sample": 0,
+        "mae": 6.05359673500061e-08,
+        "max_abs_error": 4.172325134277344e-07
+      },
+      {
+        "sample": 1,
+        "mae": 4.4109885521947945e-08,
+        "max_abs_error": 3.8743019104003906e-07
+      },
+      {
+        "sample": 2,
+        "mae": 0.0,
+        "max_abs_error": 0.0
+      }
+    ]
+  },
+  "conversion_seconds": 102.55478715699996,
+  "bytes": 498385412,
+  "tflite_sha256": "4468b25c3dedb111c81f256449dd4a945ef2c849da8b786808ce8223f6a2de78",
+  "source_files_sha256": {
+    "third_party/VLU-Net/net/Final.py": "a544ab2304d83b66de0249917c6a734c0e88af31f8599bb32e86515e3c0204e4",
+    "third_party/VLU-Net/net/clip.py": "150c203530c0e4b3cae32bdd59345fdfca5c148d7080c34323e3e82565a1b40a",
+    "third_party/VLU-Net/test.py": "2bb6ee090344c6e199759981b226a61dd4775cb929d292cf762c2d2ba500acf1",
+    "third_party/VLU-Net/utils/dataset_utils_clip.py": "e298c4c3a58d8710918e64d8a7a34f30a82992018fa27710954c36cec644957c"
+  },
+  "clip_configuration": {
+    "architecture": "ViT-B-32",
+    "author_pretrained_tag": "laion2b_s34b_b79k",
+    "activation": "GELU",
+    "full_weights_from_author_five_task_checkpoint": true
+  },
+  "android_bundle": "vlunet_5d_128_fp32.model.zip"
+}

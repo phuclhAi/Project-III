@@ -1,0 +1,50 @@
+{
+  "release_tag": "v0.2.0-preview",
+  "app_version": "0.2.0",
+  "apk_signature_verified": true,
+  "lint": "0 errors, 3 warnings",
+  "model_assets_and_bundles_match_validated_conversions": [
+    {
+      "stem": "mirage_small_5d_128_fp32",
+      "delivery": "bundled APK",
+      "tflite_sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1"
+    },
+    {
+      "stem": "baryir_5d_128_fp32",
+      "delivery": "bundled APK",
+      "tflite_sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5"
+    },
+    {
+      "stem": "dfpir_5d_128_fp32",
+      "delivery": "dfpir_5d_128_fp32.model.zip",
+      "tflite_sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711"
+    },
+    {
+      "stem": "vlunet_5d_128_fp32",
+      "delivery": "vlunet_5d_128_fp32.model.zip",
+      "tflite_sha256": "4468b25c3dedb111c81f256449dd4a945ef2c849da8b786808ce8223f6a2de78"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "ir-lab-debug.apk",
+      "bytes": 287267668,
+      "sha256": "d4e670ee8a897c735538dc16dbb83b3a139294b78dd6f2ce39a61cf3c94d7b9c"
+    },
+    {
+      "name": "dfpir_5d_128_fp32.model.zip",
+      "bytes": 117032359,
+      "sha256": "c1db99a95f65791a16022760884a350b1fd763e3d160caf0f526bf069ea55d96"
+    },
+    {
+      "name": "vlunet_5d_128_fp32.model.zip",
+      "bytes": 462012101,
+      "sha256": "d7d4aec240ec9149810b24b8824856fed5d4b6d6f6393806e4adfcf1fdf645d3"
+    }
+  ],
+  "device_report": "galaxy-a31-v020.json",
+  "physical_device_models_passed": 4,
+  "physical_device": "Samsung SM-A315G, Android 12",
+  "dfpir_all_seven_prompts_passed": true,
+  "installed_apk_hash_matches_release": true
+}

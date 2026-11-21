@@ -1,0 +1,20 @@
+{
+  "status": "downloaded_and_extracted",
+  "source": "https://drive.google.com/file/d/1214SfTO5LDMr3Ck_aVVUuZhuqhteMJ7P/view",
+  "archive_bytes": 6548860079,
+  "archive_sha256": "921d99d786b6a71449712370dc30386db69495c0fe94bd37fe316efcbc23c077",
+  "files": [
+    {
+      "path": "models/VLU-Net/pretrained_ckpt/5task_vlunet.ckpt",
+      "bytes": 1036607978,
+      "sha256": "ee5dce278d1e5ca7a69a300b5258f919de77555e478cc28bb2cebeb78d17e3f3"
+    },
+    {
+      "path": "models/VLU-Net/pretrained_ckpt/clip_tuned.pth",
+      "bytes": 19007501,
+      "sha256": "4e34bdbe20964d04c8e0b80e597828c291a058c80602d30c81152c001c21c6a2"
+    }
+  ],
+  "setting": "official five-task checkpoint; de_dim=7; full CLIP and image/text adapters are included in the Lightning state_dict",
+  "archive_cleanup": "Large task-created archive removed after 7z CRC and extracted file SHA256 verification; checkpoints retained"
+}

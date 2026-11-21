@@ -1,0 +1,244 @@
+{
+  "tested_on": "2026-11-21",
+  "app_version": "0.2.0",
+  "apk_sha256": "d4e670ee8a897c735538dc16dbb83b3a139294b78dd6f2ce39a61cf3c94d7b9c",
+  "installed_apk_hash_matches_release": true,
+  "device": {
+    "ro.product.manufacturer": "samsung",
+    "ro.product.model": "SM-A315G",
+    "ro.build.version.release": "12",
+    "ro.build.version.sdk": "31",
+    "ro.product.cpu.abilist": "arm64-v8a,armeabi-v7a,armeabi"
+  },
+  "connection": "ADB over Wi-Fi",
+  "ready_models": 4,
+  "requested_models": 10,
+  "models": [
+    "MIRAGE Small 5D",
+    "BaryIR 5D",
+    "VLU-Net 5D",
+    "DFPIR 5D"
+  ],
+  "all_selected_golden_tests_passed": true,
+  "measurement_scope": "CPU, 1 warmup and 3 timed inferences; excludes loading/preprocessing; one deterministic RGB golden input; PSS is whole app, not peak memory; parity values rounded by app",
+  "backend": "MIRAGE/BaryIR/VLU-Net: XNNPACK CPU; DFPIR: builtin CPU, no XNNPACK; all four threads",
+  "selected_foreground_runs": [
+    {
+      "timestamp_ms": 1795262861167,
+      "model": "mirage_small_5d_128_fp32.tflite",
+      "sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+      "prompt": null,
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        4057.831,
+        4209.732,
+        4196.212
+      ],
+      "mean_inference_ms": 4154.591666666667,
+      "min_inference_ms": 4057.831,
+      "app_pss_kb_at_report": 267878,
+      "golden_mae_rounded": 1e-07,
+      "golden_max_abs_error_rounded": 7e-07,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262919315,
+      "model": "baryir_5d_128_fp32.tflite",
+      "sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5",
+      "prompt": null,
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        13474.855,
+        13466.683,
+        13481.071
+      ],
+      "mean_inference_ms": 13474.203,
+      "min_inference_ms": 13466.683,
+      "app_pss_kb_at_report": 697696,
+      "golden_mae_rounded": 6e-07,
+      "golden_max_abs_error_rounded": 2.2e-06,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262499181,
+      "model": "pack_d7d4aec240ec9149/vlunet_5d_128_fp32.tflite",
+      "sha256": "4468b25c3dedb111c81f256449dd4a945ef2c849da8b786808ce8223f6a2de78",
+      "prompt": null,
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11807.61,
+        12432.348,
+        12932.415
+      ],
+      "mean_inference_ms": 12390.791,
+      "min_inference_ms": 11807.61,
+      "app_pss_kb_at_report": 1273879,
+      "golden_mae_rounded": 1e-07,
+      "golden_max_abs_error_rounded": 7e-07,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262548327,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử nhiễu σ15: Gaussian noise with a standard deviation of 15",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11775.77,
+        11673.737,
+        11775.736
+      ],
+      "mean_inference_ms": 11741.747666666668,
+      "min_inference_ms": 11673.737,
+      "app_pss_kb_at_report": 322481,
+      "golden_mae_rounded": 3.7e-06,
+      "golden_max_abs_error_rounded": 2.51e-05,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262596667,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử nhiễu σ25: Gaussian noise with a standard deviation of 25",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11802.082,
+        11763.284,
+        11755.457
+      ],
+      "mean_inference_ms": 11773.607666666669,
+      "min_inference_ms": 11755.457,
+      "app_pss_kb_at_report": 424282,
+      "golden_mae_rounded": 1.1e-06,
+      "golden_max_abs_error_rounded": 6.4e-06,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262645385,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử nhiễu σ50: Gaussian noise with a standard deviation of 50",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11799.534,
+        11756.304,
+        11795.131
+      ],
+      "mean_inference_ms": 11783.656333333332,
+      "min_inference_ms": 11756.304,
+      "app_pss_kb_at_report": 323048,
+      "golden_mae_rounded": 9e-07,
+      "golden_max_abs_error_rounded": 4.3e-06,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262694429,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử mưa: Rain degradation with rain lines",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11968.302,
+        11811.387,
+        11964.596
+      ],
+      "mean_inference_ms": 11914.761666666667,
+      "min_inference_ms": 11811.387,
+      "app_pss_kb_at_report": 424459,
+      "golden_mae_rounded": 4.7e-06,
+      "golden_max_abs_error_rounded": 2.29e-05,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262743536,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử sương mù: Hazy degradation with normal haze",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11866.339,
+        11741.191,
+        11881.801
+      ],
+      "mean_inference_ms": 11829.777,
+      "min_inference_ms": 11741.191,
+      "app_pss_kb_at_report": 323378,
+      "golden_mae_rounded": 2e-07,
+      "golden_max_abs_error_rounded": 1.4e-06,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262793022,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Khử nhòe chuyển động: Blur degradation with motion blur",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11889.048,
+        11715.695,
+        11810.48
+      ],
+      "mean_inference_ms": 11805.074333333332,
+      "min_inference_ms": 11715.695,
+      "app_pss_kb_at_report": 424568,
+      "golden_mae_rounded": 2.2e-06,
+      "golden_max_abs_error_rounded": 7.6e-06,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795262841524,
+      "model": "pack_c1db99a95f65791a/dfpir_5d_128_fp32.tflite",
+      "sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+      "prompt": "Backend=builtin CPU Prompt=Tăng sáng: Lowlight degradation",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        11858.765,
+        11627.688,
+        11715.115
+      ],
+      "mean_inference_ms": 11733.856,
+      "min_inference_ms": 11627.688,
+      "app_pss_kb_at_report": 323309,
+      "golden_mae_rounded": 4.2e-06,
+      "golden_max_abs_error_rounded": 6e-06,
+      "golden_parity_passed": true
+    }
+  ],
+  "dfpir_all_seven_prompts_passed": true,
+  "excluded_historical_runs_count": 7,
+  "historical_xnnpack_dfpir_failure_retained": true,
+  "raw_csv": "galaxy-a31-v020-benchmark.csv",
+  "remaining_models": [
+    "RamIR",
+    "D3Net",
+    "Cat-AIR",
+    "DSwinIR",
+    "AnyIR",
+    "CyclicPrompt"
+  ],
+  "limitations": [
+    "One synthetic golden input on one device, 128x128; implementation parity, not dataset PSNR/SSIM evaluation.",
+    "PSS is whole application at reporting time, not peak memory.",
+    "Timings are successive CPU tests; thermal state was not controlled."
+  ]
+}

@@ -39,11 +39,12 @@ def main():
             raise ValueError('Invalid timing row')
         parity = re.search(r'Golden MAE=([0-9.eE+-]+), max=([0-9.eE+-]+), (PASS|FAIL)', row['parity'])
         mae, maximum = (float(parity[1]), float(parity[2])) if parity else (None, None)
-        expected_path = ROOT / 'research/reports' / (row['model'].removesuffix('.tflite') + '.json')
+        expected_path = ROOT / 'research/reports' / (Path(row['model']).name.removesuffix('.tflite') + '.json')
         expected = json.loads(expected_path.read_text(encoding='utf-8')) if expected_path.exists() else {}
         hash_matches = row['sha256'] == expected.get('tflite_sha256')
         metrics.append({
             'timestamp_ms': int(row['timestamp_ms']), 'model': row['model'], 'sha256': row['sha256'],
+            'prompt': row['parity'].split('Golden MAE=')[0].strip() if 'Prompt=' in row['parity'] else None,
             'known_validated_model_hash_matches': hash_matches,
             'input_size': int(row['input_size']), 'threads': int(row['threads']),
             'inference_ms': times, 'mean_inference_ms': sum(times) / len(times),

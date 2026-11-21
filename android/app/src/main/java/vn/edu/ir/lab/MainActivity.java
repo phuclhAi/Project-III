@@ -27,7 +27,8 @@ public class MainActivity extends Activity {
     private static final int PICK_IMAGE = 1, PICK_MODEL = 2, SAVE_IMAGE = 3, SAVE_CSV = 4;
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private final List<String> models = new ArrayList<>();
-    private Spinner modelPicker;
+    private Spinner modelPicker, taskPicker;
+    private ModelFiles modelFiles;
     private TextView status;
     private ImageView before, after;
     private Button runButton, imageButton, modelButton;
@@ -36,6 +37,7 @@ public class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        modelFiles = new ModelFiles(this);
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setPadding(24, 20, 24, 30);
@@ -51,7 +53,12 @@ public class MainActivity extends Activity {
         description.setText("Chạy trên điện thoại bằng CPU, 4 luồng. Ảnh thử được cắt vuông ở giữa rồi thu về kích thước mô hình.\nKết quả này dùng để kiểm tra triển khai; chưa thay thế đánh giá trên bộ dữ liệu chuẩn.");
         page.addView(description);
         modelPicker = new Spinner(this); page.addView(modelPicker);
-        modelButton = button(page, "Nhập mô hình .tflite", v -> openFile(PICK_MODEL, "*/*"));
+        taskPicker = new Spinner(this); taskPicker.setVisibility(View.GONE); page.addView(taskPicker);
+        modelPicker.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+            @Override public void onItemSelected(AdapterView<?> parent, View view, int position, long id) { updateTasks(); }
+            @Override public void onNothingSelected(AdapterView<?> parent) { taskPicker.setVisibility(View.GONE); }
+        });
+        modelButton = button(page, "Nhập mô hình .tflite hoặc gói .model.zip", v -> openFile(PICK_MODEL, "*/*"));
         imageButton = button(page, "Chọn ảnh để thử", v -> openFile(PICK_IMAGE, "image/*"));
         runButton = button(page, "Khôi phục và đo thời gian", v -> runSelected(false));
         status = new TextView(this); status.setTextIsSelectable(true); page.addView(status);
@@ -82,6 +89,8 @@ public class MainActivity extends Activity {
     private void openFile(int code, String mime) {
         if (busy) return;
         Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT).setType(mime).addCategory(Intent.CATEGORY_OPENABLE);
+        if (code == PICK_MODEL) intent.putExtra(android.provider.DocumentsContract.EXTRA_INITIAL_URI,
+                Uri.parse("content://com.android.externalstorage.documents/document/primary%3ADownload"));
         startActivityForResult(intent, code);
     }
     private void saveAs(int code, String mime, String name) {
@@ -96,12 +105,29 @@ public class MainActivity extends Activity {
         } catch (IOException e) { Log.w(TAG, "Cannot list assets", e); }
         File directory = new File(getFilesDir(), "models");
         File[] local = directory.listFiles();
-        if (local != null) for (File f : local) if (f.getName().endsWith(".tflite") && !models.contains(f.getName())) models.add(f.getName());
+        if (local != null) for (File f : local) {
+            if (f.isFile() && f.getName().endsWith(".tflite") && !models.contains(f.getName())) models.add(f.getName());
+            if (f.isDirectory() && f.getName().startsWith("pack_")) {
+                File[] packed = f.listFiles();
+                if (packed != null) for (File p : packed) if (p.isFile() && p.getName().endsWith(".tflite")) models.add(f.getName() + "/" + p.getName());
+            }
+        }
         Collections.sort(models);
         modelPicker.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_spinner_dropdown_item, models));
         int initialModel = models.indexOf("mirage_small_5d_128_fp32.tflite");
         if (initialModel >= 0) modelPicker.setSelection(initialModel);
         runButton.setEnabled(!models.isEmpty());
+    }
+    private void updateTasks() {
+        try {
+            int index = modelPicker.getSelectedItemPosition();
+            ModelFiles.Config config = index < 0 ? null : modelFiles.configuration(models.get(index));
+            taskPicker.setVisibility(config == null || !config.hasText ? View.GONE : View.VISIBLE);
+            if (config != null && config.hasText) {
+                taskPicker.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_spinner_dropdown_item, config.labels));
+                taskPicker.setSelection(Math.min(1, config.labels.length - 1));
+            }
+        } catch (Exception e) { taskPicker.setVisibility(View.GONE); show("Lỗi metadata: " + e.getMessage()); }
     }
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
@@ -136,12 +162,19 @@ public class MainActivity extends Activity {
         File directory = new File(getFilesDir(), "models"); directory.mkdirs();
         File temporary = new File(directory, "import.tmp");
         try {
-            try (InputStream in = getContentResolver().openInputStream(uri); OutputStream out = new FileOutputStream(temporary)) { copy(in, out); }
-            try (Interpreter interpreter = new Interpreter(temporary)) { validate(interpreter); }
-            String name = "import_" + sha256(temporary).substring(0, 12) + ".tflite";
-            File destination = new File(directory, name);
-            if (destination.exists()) temporary.delete();
-            else if (!temporary.renameTo(destination)) throw new IOException("Không lưu được mô hình.");
+            try (InputStream in = getContentResolver().openInputStream(uri); OutputStream out = new FileOutputStream(temporary)) { ModelFiles.copyLimited(in, out, 1500000000L); }
+            boolean zipped;
+            try (InputStream in = new FileInputStream(temporary)) { zipped = in.read() == 'P' && in.read() == 'K'; }
+            String name;
+            if (zipped) {
+                name = modelFiles.importBundle(temporary); temporary.delete();
+            } else {
+                try (Interpreter interpreter = new Interpreter(temporary)) { ModelFiles.validate(interpreter, null); }
+                name = "import_" + sha256(temporary).substring(0, 12) + ".tflite";
+                File destination = new File(directory, name);
+                if (destination.exists()) temporary.delete();
+                else if (!temporary.renameTo(destination)) throw new IOException("Không lưu được mô hình.");
+            }
             runOnUiThread(() -> { reloadModels(); modelPicker.setSelection(models.indexOf(name)); show("Đã nhập " + name); setBusy(false); });
         } catch (Exception e) {
             temporary.delete();
@@ -157,6 +190,7 @@ public class MainActivity extends Activity {
         else getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         busy = value; runButton.setEnabled(!value && !models.isEmpty()); imageButton.setEnabled(!value);
         modelButton.setEnabled(!value); modelPicker.setEnabled(!value);
+        taskPicker.setEnabled(!value);
     }
     private File modelFile(String name) throws IOException {
         File local = new File(new File(getFilesDir(), "models"), name);
@@ -165,34 +199,25 @@ public class MainActivity extends Activity {
         if (!out.exists()) try (InputStream in = getAssets().open("models/" + name); OutputStream stream = new FileOutputStream(out)) { copy(in, stream); }
         return out;
     }
-    private static int[] validate(Interpreter interpreter) {
-        if (interpreter.getInputTensorCount() != 1 || interpreter.getOutputTensorCount() != 1)
-            throw new IllegalArgumentException("Ứng dụng cần mô hình một đầu vào và một đầu ra RGB.");
-        if (interpreter.getInputTensor(0).dataType() != DataType.FLOAT32 || interpreter.getOutputTensor(0).dataType() != DataType.FLOAT32)
-            throw new IllegalArgumentException("Bản thử này cần đầu vào/đầu ra float32 RGB trong [0,1].");
-        int[] s = interpreter.getInputTensor(0).shape();
-        int[] signature = interpreter.getInputTensor(0).shapeSignature();
-        for (int dim : signature) if (dim < 0) throw new IllegalArgumentException("Cần xuất mô hình có kích thước cố định.");
-        if (s.length != 4 || s[0] != 1 || s[3] != 3 || s[1] != s[2] || s[1] < 8 || s[1] > 512)
-            throw new IllegalArgumentException("Cần đầu vào NHWC [1,S,S,3], S từ 8 đến 512.");
-        if (!Arrays.equals(s, interpreter.getOutputTensor(0).shape()))
-            throw new IllegalArgumentException("Kích thước ảnh đầu ra phải bằng đầu vào.");
-        return s;
-    }
     private void runSelected(boolean smoke) {
         if (busy) return;
         if (models.isEmpty()) { show("Chưa có mô hình .tflite. Hãy chuyển đổi hoặc nhập mô hình trước."); return; }
         if (!smoke && inputImage == null) { show("Hãy chọn ảnh trước."); return; }
         String name = models.get(modelPicker.getSelectedItemPosition());
+        int task = smoke ? getIntent().getIntExtra("task", 1) : Math.max(0, taskPicker.getSelectedItemPosition());
         Bitmap selectedImage = inputImage;
         setBusy(true); show("Đang chạy " + name + ". Một lần làm nóng và ba lần đo…");
         worker.execute(() -> {
             try {
                 File model = modelFile(name);
                 String hash = sha256(model);
-                Interpreter.Options options = new Interpreter.Options().setNumThreads(4);
+                ModelFiles.Config config = modelFiles.configuration(name);
+                if (config != null && !hash.equals(config.hash)) throw new IOException("SHA256 mô hình không khớp metadata.");
+                boolean xnnpack = getIntent().getBooleanExtra("xnnpack", config == null || config.useXnnpack);
+                Interpreter.Options options = new Interpreter.Options().setNumThreads(4).setUseXNNPACK(xnnpack);
                 try (Interpreter interpreter = new Interpreter(model, options)) {
-                    int size = validate(interpreter)[1];
+                    ModelFiles.Contract contract = ModelFiles.validate(interpreter, config);
+                    int size = contract.size;
                     Bitmap sample;
                     if (smoke) {
                         sample = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
@@ -209,18 +234,24 @@ public class MainActivity extends Activity {
                     ByteBuffer output = ByteBuffer.allocateDirect(input.capacity()).order(ByteOrder.nativeOrder());
                     int[] pixels = new int[size * size]; sample.getPixels(pixels, 0, size, 0, 0, size, size);
                     for (int p : pixels) { input.putFloat(Color.red(p) / 255f); input.putFloat(Color.green(p) / 255f); input.putFloat(Color.blue(p) / 255f); }
-                    input.rewind(); interpreter.run(input, output);
+                    ByteBuffer text = config == null || !config.hasText ? null : modelFiles.embedding(name, config, task);
+                    Object[] inputs = new Object[interpreter.getInputTensorCount()];
+                    inputs[contract.image] = input;
+                    if (text != null) inputs[contract.text] = text;
+                    Map<Integer, Object> outputs = Collections.singletonMap(0, output);
+                    input.rewind(); interpreter.runForMultipleInputsOutputs(inputs, outputs);
                     double[] times = new double[3];
                     for (int i = 0; i < times.length; i++) {
-                        input.rewind(); output.rewind(); long start = System.nanoTime();
-                        interpreter.run(input, output); times[i] = (System.nanoTime() - start) / 1e6;
+                        input.rewind(); output.rewind(); if (text != null) text.rewind(); long start = System.nanoTime();
+                        interpreter.runForMultipleInputsOutputs(inputs, outputs); times[i] = (System.nanoTime() - start) / 1e6;
                     }
                     output.rewind();
                     float[] raw = new float[size * size * 3];
                     output.asFloatBuffer().get(raw);
                     for (int i = 0; i < pixels.length; i++) pixels[i] = Color.rgb(channel(raw[i * 3]), channel(raw[i * 3 + 1]), channel(raw[i * 3 + 2]));
                     Bitmap restored = Bitmap.createBitmap(pixels, size, size, Bitmap.Config.ARGB_8888);
-                    String parity = smoke ? compareGolden(name, raw) : "";
+                    String prompt = config == null || !config.hasText ? "" : "\nPrompt=" + config.labels[task] + ": " + config.prompts[task];
+                    String parity = "\nBackend=" + (xnnpack ? "XNNPACK CPU" : "builtin CPU") + prompt + (smoke ? compareGolden(name, config, task, raw) : "");
                     String message = String.format(Locale.US, "%s · %d×%d\nTrung bình %.1f ms; nhỏ nhất %.1f ms\nPSS toàn ứng dụng: %d KB\nSHA256: %s%s", name, size, size,
                             Arrays.stream(times).average().orElse(0), Arrays.stream(times).min().orElse(0), Debug.getPss(), hash.substring(0, 16), parity);
                     appendCsv(name, hash, size, times, parity);
@@ -234,17 +265,18 @@ public class MainActivity extends Activity {
             }
         });
     }
-    private String compareGolden(String name, float[] actual) throws IOException {
+    private String compareGolden(String name, ModelFiles.Config config, int task, float[] actual) throws IOException {
         // Absence of a golden file must never be reported as a numerical pass.
-        try (InputStream stream = getAssets().open("models/" + name + ".output.f32")) {
+        String golden = config == null ? name + ".output.f32" : ModelFiles.sibling(name, config.goldens[config.hasText ? task : 0]);
+        try (InputStream stream = modelFiles.open(golden)) {
             ByteArrayOutputStream collected = new ByteArrayOutputStream();
             copy(stream, collected);
             byte[] bytes = collected.toByteArray();
             if (bytes.length != actual.length * 4) throw new IOException("Sai kích thước golden output.");
             FloatBuffer expected = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN).asFloatBuffer();
             double max = 0, sum = 0;
-            for (float v : actual) { float reference = expected.get(); if (!Float.isFinite(v)) throw new IOException("Đầu ra NaN/Inf."); double delta = Math.abs(v - reference); max = Math.max(max, delta); sum += delta; }
-            String result = String.format(Locale.US, "\nGolden MAE=%.7f, max=%.7f, %s", sum / actual.length, max, max <= 0.002 ? "PASS" : "FAIL");
+            for (float v : actual) { float reference = expected.get(); if (!Float.isFinite(v) || !Float.isFinite(reference)) throw new IOException("Đầu ra/golden NaN/Inf."); double delta = Math.abs(v - reference); max = Math.max(max, delta); sum += delta; }
+            String result = String.format(Locale.US, "\nGolden MAE=%.7f, max=%.7f, %s", sum / actual.length, max, max <= 0.002 && sum / actual.length <= 0.0005 ? "PASS" : "FAIL");
             Log.i(TAG, "PARITY" + result); return result;
         } catch (FileNotFoundException e) { return "\nKhông có golden output để đối chiếu."; }
     }

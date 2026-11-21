@@ -1,0 +1,33 @@
+{
+  "model": "DFPIR-5D",
+  "device": "Samsung Galaxy A31 SM-A315G, Android 12",
+  "tested_on": "2026-11-21",
+  "status": "resolved_using_builtin_cpu_all_seven_prompts_passed",
+  "model_sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+  "input": "Deterministic golden RGB 128x128, exact author CLIP prompt",
+  "threads": 4,
+  "protocol": "1 warmup and 3 timed inferences; foreground app; excludes loading/preprocessing",
+  "xnnpack": {
+    "sigma15_passed": true,
+    "sigma25_passed": true,
+    "sigma50_passed": false,
+    "sigma50_mae": 0.0011142,
+    "sigma50_max_abs_error": 0.0074228
+  },
+  "builtin_cpu": {
+    "sigma50_passed": true,
+    "sigma50_mae": 9e-07,
+    "sigma50_max_abs_error": 4.5e-06,
+    "sigma50_inference_ms": [
+      11749.737,
+      11896.319,
+      11499.032
+    ],
+    "sigma50_app_pss_kb": 327394,
+    "evidence": "test_android_model.py verified the device CSV against model SHA256, prompt and golden thresholds. The final collected CSV and all seven prompt results are retained in galaxy-a31-v020-benchmark.csv and galaxy-a31-v020.json.",
+    "all_seven_prompts_passed": true
+  },
+  "decision": "The Android model bundle defaults to builtin CPU. Do not count all seven prompt modes as device validated until their builtin CPU tests complete.",
+  "remaining": "None for the seven official prompt modes on this device.",
+  "final_device_report": "galaxy-a31-v020.json"
+}

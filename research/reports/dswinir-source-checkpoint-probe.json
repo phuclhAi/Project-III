@@ -1,0 +1,684 @@
+{
+  "model": "DSwinIR",
+  "status": "blocked_missing_matching_five_task_release",
+  "available_checkpoint_setting": "single-task Rain100L",
+  "checkpoint_sha256": "02ab7327c7f6f11d0db0f5c657c31d59e1f6f4e6791bb77c6d52fbc214666645",
+  "checkpoint_bytes": 180648094,
+  "checkpoint_top_keys": [
+    "params",
+    "params_ema"
+  ],
+  "parameters_or_buffers": 1110,
+  "sample_shapes": {
+    "patch_embed.proj.weight": [
+      48,
+      3,
+      3,
+      3
+    ],
+    "encoder_level1.0.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.0.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.0.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "encoder_level1.1.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.1.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.1.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "encoder_level1.2.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.2.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.2.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "encoder_level1.3.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.3.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "encoder_level1.3.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "encoder_level2.0.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.0.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.0.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level2.1.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.1.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.1.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level2.2.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.2.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.2.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level2.3.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.3.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.3.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level2.4.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.4.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.4.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level2.5.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.5.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "encoder_level2.5.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "encoder_level3.0.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.0.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.0.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "encoder_level3.1.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.1.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.1.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "encoder_level3.2.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.2.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.2.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "encoder_level3.3.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.3.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.3.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "encoder_level3.4.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.4.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.4.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "encoder_level3.5.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.5.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "encoder_level3.5.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.0.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.0.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.0.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.1.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.1.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.1.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.2.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.2.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.2.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.3.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.3.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.3.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.4.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.4.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.4.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.5.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.5.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.5.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.6.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.6.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.6.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "latent.7.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "latent.7.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "latent.7.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.0.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.0.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.0.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.1.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.1.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.1.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.2.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.2.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.2.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.3.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.3.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.3.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.4.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.4.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.4.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level3.5.attn.rpb_h1": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.5.attn.rpb_h2": [
+      4,
+      13,
+      13
+    ],
+    "decoder_level3.5.attn.rpb_h3": [
+      4,
+      17,
+      17
+    ],
+    "decoder_level2.0.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.0.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.0.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level2.1.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.1.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.1.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level2.2.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.2.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.2.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level2.3.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.3.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.3.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level2.4.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.4.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.4.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level2.5.attn.rpb_h1": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.5.attn.rpb_h2": [
+      2,
+      13,
+      13
+    ],
+    "decoder_level2.5.attn.rpb_h3": [
+      2,
+      17,
+      17
+    ],
+    "decoder_level1.0.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.0.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.0.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "decoder_level1.1.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.1.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.1.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "decoder_level1.2.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.2.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.2.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "decoder_level1.3.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.3.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "decoder_level1.3.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "refinement.0.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "refinement.0.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "refinement.0.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "refinement.1.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "refinement.1.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "refinement.1.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "refinement.2.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "refinement.2.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "refinement.2.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ],
+    "refinement.3.attn.rpb_h1": [
+      1,
+      13,
+      13
+    ],
+    "refinement.3.attn.rpb_h2": [
+      1,
+      13,
+      13
+    ],
+    "refinement.3.attn.rpb_h3": [
+      1,
+      17,
+      17
+    ]
+  },
+  "notes": [
+    "The public README explicitly labels this checkpoint single-task Rain100L. It is not a replacement for the five-task Table III checkpoint.",
+    "The public source imports missing basicsr.archs.arch_util.LayerNorm2d and requires NATTEN kernels. No dummy attention is used for deployment."
+  ]
+}

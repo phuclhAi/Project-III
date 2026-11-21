@@ -1,0 +1,9 @@
+{
+  "repo": "openai/CLIP",
+  "commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "model": "ViT-B/32",
+  "model_url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+  "checkpoint": "models/CLIP/ViT-B-32.pt",
+  "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "bytes": 353976522
+}

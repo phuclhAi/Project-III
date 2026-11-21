@@ -8,12 +8,17 @@ cài và chạy trên điện thoại.**
   3 mẫu tổng hợp và 1 ảnh mờ sương. Mô hình và golden output đi kèm mã Android.
 - **BaryIR 5D**: đã chuyển TFLite FP32 128×128 và đạt cả 3 phép đối chiếu với
   PyTorch. Mô hình có trong APK đầy đủ cục bộ; file TFLite 216 MB được giữ ngoài Git.
+- **VLU-Net 5D**: đã chuyển toàn bộ nhánh OpenCLIP theo ảnh, adapter và mạng
+  khôi phục. Cả 3 mẫu đối chiếu và kiểm tra trên A31 đều đạt; khoảng 12,4 giây/ảnh.
+- **DFPIR 5D**: đã đạt 21/21 phép đối chiếu trên PC với 7 prompt chính thức.
+  **Đủ 7/7 prompt PASS trên A31** bằng CPU builtin, khoảng 11,8 giây/ảnh.
+  Gói tự chọn backend này vì XNNPACK trên A31 gây lệch ở σ50.
 - **APK thử nghiệm**: build và ký debug thành công; cho chọn ảnh, so trước/sau,
   đo suy luận CPU và xuất CSV.
-- **Thiết bị thật**: MIRAGE và BaryIR đều PASS trên Samsung Galaxy A31 SM-A315G,
-  Android 12. Lượt thử CPU 4 luồng, 128×128: MIRAGE khoảng 3,88 giây/ảnh,
-  BaryIR khoảng 15,19 giây/ảnh; mỗi mô hình 1 warmup + 3 lượt đo.
-- **8 mô hình khác**: đang chuyển đổi hoặc thiếu checkpoint/code đúng cấu hình;
+- **Thiết bị thật**: cả 4 mô hình đều PASS trên Samsung Galaxy A31 SM-A315G,
+  Android 12. Lượt thử CPU 4 luồng, 128×128: MIRAGE khoảng 4,15 giây/ảnh,
+  BaryIR khoảng 13,47 giây/ảnh; mỗi mô hình 1 warmup + 3 lượt đo.
+- **6 mô hình còn lại**: đang vướng routing hoặc thiếu checkpoint/code đúng cấu hình;
   xem trạng thái từng mô hình bên dưới.
 
 [Hướng dẫn cài và sử dụng bằng tiếng Việt](README_VI.md) ·
@@ -21,6 +26,16 @@ cài và chạy trên điện thoại.**
 [Notebook Colab](colab/MIRAGE_to_TFLite.ipynb)
 
 ## Tải APK
+
+[Bản v0.2.0-preview — 4/10 mô hình đã PASS trên A31](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.0-preview)
+
+- [APK IR Lab: có sẵn MIRAGE + BaryIR](https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/ir-lab-debug.apk)
+- [Gói DFPIR, gồm 7 prompt và golden](https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/dfpir_5d_128_fp32.model.zip)
+- [Gói VLU-Net, gồm cả CLIP theo ảnh và golden](https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/vlunet_5d_128_fp32.model.zip)
+
+Trên điện thoại, cài APK rồi mở **Nhập mô hình .tflite hoặc gói .model.zip**,
+chọn từng gói trong Download. Giữ nguyên file ZIP để ứng dụng tự nhập đủ mô hình,
+prompt và golden. Không cần USB để tải/cài theo cách này.
 
 [Bản phát hành v0.1.1-demo — 2/10 mô hình đã thử trên Galaxy A31](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.1-demo)
 

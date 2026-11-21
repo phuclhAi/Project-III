@@ -1,0 +1,155 @@
+{
+  "model": "DFPIR-5D",
+  "backend": "builtin CPU, four threads, no default delegates",
+  "model_sha256": "f48d01339f4874f9211e177e90ff63a3a2a255523be0ba07d9d3d01f2abf3711",
+  "parity_tests": [
+    {
+      "task": 0,
+      "sample": 0,
+      "mae": 3.733687435669708e-06,
+      "max_abs_error": 2.473592758178711e-05,
+      "passed": true
+    },
+    {
+      "task": 0,
+      "sample": 1,
+      "mae": 7.269602519954788e-08,
+      "max_abs_error": 5.364418029785156e-07,
+      "passed": true
+    },
+    {
+      "task": 0,
+      "sample": 2,
+      "mae": 2.2938635083846748e-05,
+      "max_abs_error": 6.519164890050888e-05,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 0,
+      "mae": 8.482700764034234e-07,
+      "max_abs_error": 4.0531158447265625e-06,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 1,
+      "mae": 9.967030933921706e-08,
+      "max_abs_error": 9.313225746154785e-07,
+      "passed": true
+    },
+    {
+      "task": 1,
+      "sample": 2,
+      "mae": 4.594775418809149e-06,
+      "max_abs_error": 5.901232361793518e-05,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 0,
+      "mae": 7.530159678026394e-07,
+      "max_abs_error": 3.159046173095703e-06,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 1,
+      "mae": 2.476872396073304e-07,
+      "max_abs_error": 1.3709068298339844e-06,
+      "passed": true
+    },
+    {
+      "task": 2,
+      "sample": 2,
+      "mae": 4.561105924949516e-06,
+      "max_abs_error": 2.820882946252823e-05,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 0,
+      "mae": 2.92796812573215e-06,
+      "max_abs_error": 1.4185905456542969e-05,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 1,
+      "mae": 2.798766729483759e-07,
+      "max_abs_error": 2.652406692504883e-06,
+      "passed": true
+    },
+    {
+      "task": 3,
+      "sample": 2,
+      "mae": 0.00013124075485393405,
+      "max_abs_error": 0.00020997226238250732,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 0,
+      "mae": 1.4273358317495877e-07,
+      "max_abs_error": 1.1920928955078125e-06,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 1,
+      "mae": 6.306874666961448e-08,
+      "max_abs_error": 5.364418029785156e-07,
+      "passed": true
+    },
+    {
+      "task": 4,
+      "sample": 2,
+      "mae": 1.1524353794811759e-05,
+      "max_abs_error": 7.2527676820755e-05,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 0,
+      "mae": 1.208592948387377e-06,
+      "max_abs_error": 3.606081008911133e-06,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 1,
+      "mae": 3.334207860916649e-07,
+      "max_abs_error": 1.9073486328125e-06,
+      "passed": true
+    },
+    {
+      "task": 5,
+      "sample": 2,
+      "mae": 9.873286217043642e-06,
+      "max_abs_error": 3.518909215927124e-05,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 0,
+      "mae": 2.6961472485709237e-06,
+      "max_abs_error": 4.410743713378906e-06,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 1,
+      "mae": 2.2147135325667477e-07,
+      "max_abs_error": 1.9073486328125e-06,
+      "passed": true
+    },
+    {
+      "task": 6,
+      "sample": 2,
+      "mae": 3.653008388937451e-05,
+      "max_abs_error": 7.499009370803833e-05,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

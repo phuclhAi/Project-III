@@ -10,7 +10,9 @@ cài và chạy trên điện thoại.**
   PyTorch. Mô hình có trong APK đầy đủ cục bộ; file TFLite 216 MB được giữ ngoài Git.
 - **APK thử nghiệm**: build và ký debug thành công; cho chọn ảnh, so trước/sau,
   đo suy luận CPU và xuất CSV.
-- **Thiết bị thật**: chưa kiểm tra; cần điện thoại Android 8 trở lên.
+- **Thiết bị thật**: MIRAGE và BaryIR đều PASS trên Samsung Galaxy A31 SM-A315G,
+  Android 12. Lượt thử CPU 4 luồng, 128×128: MIRAGE khoảng 3,88 giây/ảnh,
+  BaryIR khoảng 15,19 giây/ảnh; mỗi mô hình 1 warmup + 3 lượt đo.
 - **8 mô hình khác**: đang chuyển đổi hoặc thiếu checkpoint/code đúng cấu hình;
   xem trạng thái từng mô hình bên dưới.
 
@@ -20,14 +22,16 @@ cài và chạy trên điện thoại.**
 
 ## Tải APK
 
-[Bản phát hành v0.1.0-demo — mới hoàn thành 2/10 mô hình](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.0-demo)
+[Bản phát hành v0.1.1-demo — 2/10 mô hình đã thử trên Galaxy A31](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.1-demo)
 
-- [APK đầy đủ: MIRAGE + BaryIR, khoảng 287 MB](https://github.com/phuclhAi/Project-III/releases/download/v0.1.0-demo/ir-lab-debug.apk)
-- [APK nhẹ: chỉ MIRAGE, khoảng 71 MB](https://github.com/phuclhAi/Project-III/releases/download/v0.1.0-demo/ir-lab-mirage-debug.apk)
+- [APK đầy đủ v0.1.1: MIRAGE + BaryIR, khoảng 287 MB](https://github.com/phuclhAi/Project-III/releases/download/v0.1.1-demo/ir-lab-debug.apk)
+- [APK nhẹ v0.1.0: chỉ MIRAGE, khoảng 71 MB](https://github.com/phuclhAi/Project-III/releases/download/v0.1.0-demo/ir-lab-mirage-debug.apk)
 
 Repo riêng tư: cần đăng nhập GitHub bằng tài khoản có quyền truy cập để tải.
-Các file TFLite riêng, golden output, bundle Colab và SHA256 cũng nằm trong bản
-phát hành. Đây là APK debug để thử nghiệm, chưa kiểm tra trên điện thoại thật.
+Các file TFLite riêng, golden output và bundle Colab nằm trong bản phát hành
+v0.1.0-demo. Bản v0.1.1 có APK giữ màn hình sáng khi suy luận và báo cáo thử
+Galaxy A31. Đây là kiểm tra triển khai trên một thiết bị, một ảnh golden tổng
+hợp; đánh giá chất lượng trên benchmark và các điện thoại khác còn là bước riêng.
 
 ## Chạy bản thử
 

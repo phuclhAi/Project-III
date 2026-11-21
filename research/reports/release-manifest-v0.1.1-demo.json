@@ -1,0 +1,28 @@
+{
+  "tag": "v0.1.1-demo",
+  "converted_models": 2,
+  "requested_models": 10,
+  "physical_device_tested": true,
+  "assets": [
+    {
+      "name": "ir-lab-debug.apk",
+      "bytes": 287246122,
+      "sha256": "a484ab0c295977fdfbae8ce58bc370200b629adf585afe31008d35f9779f4708"
+    },
+    {
+      "name": "galaxy-a31-android12.json",
+      "bytes": 3017,
+      "sha256": "b17266dbc989dda8e052409003c13530fe8ec5df74f2d9650c9170bd652da42f"
+    },
+    {
+      "name": "galaxy-a31-benchmark.csv",
+      "bytes": 760,
+      "sha256": "067f7ea4f159522aae694d12e920e457825111bdf476503d0b033e3a9ae0de89"
+    },
+    {
+      "name": "verification.json",
+      "bytes": 692,
+      "sha256": "5e550e99b47b8321180f047a83aabc8f3e7ad7a899743dde01b93928652c885f"
+    }
+  ]
+}

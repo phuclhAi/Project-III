@@ -1,0 +1,87 @@
+{
+  "tested_on": "2026-11-21",
+  "app_version": "0.1.1",
+  "device": {
+    "ro.product.manufacturer": "samsung",
+    "ro.product.model": "SM-A315G",
+    "ro.build.version.release": "12",
+    "ro.build.version.sdk": "31",
+    "ro.product.cpu.abilist": "arm64-v8a,armeabi-v7a,armeabi"
+  },
+  "connection": "ADB over Wi-Fi",
+  "input": "one deterministic synthetic RGB golden image, 128x128, float32",
+  "hardware": "CPU, 4 threads",
+  "protocol": "1 warmup plus 3 timed inferences; includes only interpreter execution; parity values rounded by app",
+  "all_selected_golden_tests_passed": true,
+  "selected_foreground_runs": [
+    {
+      "timestamp_ms": 1795258522813,
+      "model": "mirage_small_5d_128_fp32.tflite",
+      "sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        3834.456,
+        3896.782,
+        3917.166
+      ],
+      "mean_inference_ms": 3882.8013333333333,
+      "min_inference_ms": 3834.456,
+      "app_pss_kb_at_report": 266028,
+      "golden_mae_rounded": 1e-07,
+      "golden_max_abs_error_rounded": 7e-07,
+      "golden_parity_passed": true
+    },
+    {
+      "timestamp_ms": 1795258440188,
+      "model": "baryir_5d_128_fp32.tflite",
+      "sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        13715.314,
+        13627.096,
+        18225.119
+      ],
+      "mean_inference_ms": 15189.176333333331,
+      "min_inference_ms": 13627.096,
+      "app_pss_kb_at_report": 685408,
+      "golden_mae_rounded": 6e-07,
+      "golden_max_abs_error_rounded": 2.2e-06,
+      "golden_parity_passed": true
+    }
+  ],
+  "baseline_run": {
+    "run": {
+      "timestamp_ms": 1795257890391,
+      "model": "mirage_small_5d_128_fp32.tflite",
+      "sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+      "known_validated_model_hash_matches": true,
+      "input_size": 128,
+      "threads": 4,
+      "inference_ms": [
+        7588.612,
+        8771.4,
+        10859.294
+      ],
+      "mean_inference_ms": 9073.102,
+      "min_inference_ms": 7588.612,
+      "app_pss_kb_at_report": 237473,
+      "golden_mae_rounded": 1e-07,
+      "golden_max_abs_error_rounded": 7e-07,
+      "golden_parity_passed": true
+    },
+    "note": "Initial MIRAGE run; phone observed Dozing at collection; excluded from selected comparison"
+  },
+  "conditions_at_baryir_collection": {
+    "wakefulness_at_collection": "Awake",
+    "app_has_window_focus_at_collection": true
+  },
+  "conditions_at_mirage_collection": {
+    "wakefulness_at_collection": "Awake",
+    "app_has_window_focus_at_collection": true
+  },
+  "limits": "Single device and golden image; not PSNR/SSIM quality evaluation or a peak-memory benchmark."
+}

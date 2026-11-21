@@ -11,6 +11,7 @@ import android.os.Bundle;
 import android.os.Debug;
 import android.util.Log;
 import android.view.View;
+import android.view.WindowManager;
 import android.widget.*;
 import org.tensorflow.lite.DataType;
 import org.tensorflow.lite.Interpreter;
@@ -152,6 +153,8 @@ public class MainActivity extends Activity {
         while ((count = in.read(buffer)) != -1) out.write(buffer, 0, count);
     }
     private void setBusy(boolean value) {
+        if (value) getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        else getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         busy = value; runButton.setEnabled(!value && !models.isEmpty()); imageButton.setEnabled(!value);
         modelButton.setEnabled(!value); modelPicker.setEnabled(!value);
     }

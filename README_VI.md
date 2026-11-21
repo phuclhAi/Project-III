@@ -11,16 +11,41 @@ MIRAGE đã đạt 3 mẫu tổng hợp và 1 ảnh mờ sương trong đối ch
 APK đầy đủ 2 mô hình khoảng 287,3 MB; APK MIRAGE nhẹ khoảng 70,8 MB ở
 `artifacts/ir-lab-mirage-debug.apk`. TFLite MIRAGE khoảng 40,7 MB; BaryIR khoảng
 216,2 MB và đã đạt 3 mẫu đối chiếu PyTorch/TFLite.
-Chưa chạy thử trên điện thoại của bạn vì ADB chưa thấy thiết bị.
+Ngày 21/11/2026 đã cài và thử trên Samsung Galaxy A31 SM-A315G, Android 12 qua
+ADB Wi-Fi. Cả MIRAGE và BaryIR đều PASS so với golden output PyTorch. Lượt thử
+CPU 4 luồng, 128×128, app đang hiển thị: MIRAGE trung bình 3,88 giây/ảnh; BaryIR
+15,19 giây/ảnh. Mỗi kết quả gồm 1 warmup + 3 lượt đo trên một ảnh kiểm tra tổng hợp.
 
-Đã chuẩn bị [bản phát hành GitHub v0.1.0-demo](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.0-demo)
-gồm APK đầy đủ 2 mô hình, APK MIRAGE nhẹ và các file TFLite riêng. Repo riêng tư,
+Đã chuẩn bị [bản phát hành GitHub v0.1.1-demo](https://github.com/phuclhAi/Project-III/releases/tag/v0.1.1-demo)
+gồm APK đầy đủ 2 mô hình và báo cáo A31. Bản v0.1.0-demo giữ APK MIRAGE nhẹ và các file TFLite riêng. Repo riêng tư,
 cần đăng nhập tài khoản GitHub có quyền truy cập để tải. Trạng thái vẫn là bản
 thử 2/10, chưa hoàn thành toàn bộ danh sách thầy yêu cầu.
 
 ## 1. Kết nối điện thoại thật
 
-Ứng dụng thử yêu cầu Android 8.0 trở lên. Trên điện thoại:
+Ứng dụng thử yêu cầu Android 8.0 trở lên. Có thể kết nối qua Wi-Fi trên Android
+11 trở lên, như Galaxy A31 Android 12 đã thử:
+
+1. Điện thoại và máy tính dùng cùng Wi-Fi.
+2. Bật tùy chọn nhà phát triển, mở **Gỡ lỗi không dây**.
+3. Mở **Ghép đôi thiết bị bằng mã ghép nối**; giữ hộp thoại mở.
+4. Dùng IP:cổng ở hộp thoại để ghép đôi, nhập mã khi ADB hỏi. Sau đó dùng
+   IP:cổng ở màn hình chính Gỡ lỗi không dây để kết nối; hai cổng có thể khác nhau.
+
+```powershell
+cd D:\2026.1\Project3
+$env:ANDROID_USER_HOME = Join-Path (Get-Location) '.tools\android-user'
+$phoneAdb = '.\.tools\android-sdk\platform-tools\adb.exe'
+& $phoneAdb pair IP:PAIR_PORT
+& $phoneAdb connect IP:CONNECT_PORT
+& $phoneAdb devices -l
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\install_android.ps1 -Serial IP:CONNECT_PORT -SmokeTest
+```
+
+Thay các IP:cổng bằng giá trị trên điện thoại. Nếu ADB hiển thị cùng điện thoại
+qua cả IP và mDNS, dùng `-Serial` để chọn một kết nối cụ thể.
+
+Với cáp USB, trên điện thoại:
 
 1. Mở **Cài đặt → Giới thiệu điện thoại → Số bản dựng**, chạm 7 lần để bật
    tùy chọn nhà phát triển (tên mục có thể khác theo hãng).
@@ -59,9 +84,17 @@ Nếu đang cắm nhiều máy, thêm `-Serial SERIAL_CUA_MAY`. Có thể chọn
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\install_android.ps1 -SmokeTest -Model mirage_small_5d_128_fp32.tflite
 ```
 
-Ứng dụng không cần máy chủ hay quyền Internet. Trong lần kiểm tra ban đầu của
-dự án, ADB chưa thấy thiết bị; **chưa có số đo từ điện thoại của bạn**. File
-APK build được và suy luận trên PC không thay thế thử nghiệm thiết bị thật.
+Ứng dụng không cần máy chủ hay quyền Internet. Hai mô hình đã thử trên A31;
+số đo và sai lệch có trong `research/reports/galaxy-a31-android12.json`.
+App v0.1.1 giữ màn hình sáng trong lúc chạy rồi trả về trạng thái bình thường.
+CSV giữ cả lượt MIRAGE ban đầu khi máy được phát hiện đang ngủ; bảng so sánh
+dùng hai lượt sau khi app hiển thị trên màn hình.
+
+Để thu CSV và log của riêng IR Lab từ máy đang kết nối:
+
+```powershell
+python tools/collect_android_results.py --serial IP:CONNECT_PORT --label galaxy-a31
+```
 
 ## 3. Chọn ảnh thật và lưu số đo
 

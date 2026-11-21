@@ -1,0 +1,25 @@
+{
+  "apk": "artifacts/ir-lab-debug.apk",
+  "apk_bytes": 287276933,
+  "apk_sha256": "4907d8d366369977c6bb773999c399c16a19f42ee4c86348d155182977d90ec7",
+  "bundled_models": [
+    {
+      "model": "MIRAGE-small-5D",
+      "bytes": 40745756,
+      "sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+      "synthetic_parity_tests": 3
+    },
+    {
+      "model": "BaryIR-5D",
+      "bytes": 216231036,
+      "sha256": "2f8a70a9f7b0299e9a154078354350364dfa636130bada7faf5e2668792a43e5",
+      "synthetic_parity_tests": 3
+    }
+  ],
+  "all_bundled_hashes_match_validated_models": true,
+  "all_golden_outputs_finite": true,
+  "physical_device_test": "not run; user cannot connect phone yet",
+  "apk_signature_verified": true,
+  "release_tag": "v0.1.0-demo",
+  "local_archived_apk": "artifacts/ir-lab-v0.1.0-demo.apk"
+}

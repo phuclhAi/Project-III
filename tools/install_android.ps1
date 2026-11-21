@@ -8,7 +8,7 @@ $adbArgs = @()
 if ($Serial) { $adbArgs = @('-s', $Serial) }
 & $adb devices -l
 $devices = @(& $adb devices | Where-Object { $_ -match '\sdevice$' })
-if (-not $Serial -and $devices.Count -ne 1) { throw 'Connect one phone and authorize USB debugging, or pass -Serial.' }
+if (-not $Serial -and $devices.Count -ne 1) { throw 'Pass -Serial to select one ADB transport; a Wi-Fi phone may have both IP and mDNS entries.' }
 $apk = Join-Path $projectRoot 'artifacts\ir-lab-debug.apk'
 if (-not (Test-Path -LiteralPath $apk)) { throw 'Build artifacts/ir-lab-debug.apk first.' }
 & $adb @adbArgs install -r $apk

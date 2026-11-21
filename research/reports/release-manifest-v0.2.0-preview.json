@@ -1,0 +1,76 @@
+{
+  "release_tag": "v0.2.0-preview",
+  "url": "https://github.com/phuclhAi/Project-III/releases/tag/v0.2.0-preview",
+  "target_commit": "806207f76d7fbad8e10c416529048a67a37e0292",
+  "prerelease": true,
+  "published_at": "2026-11-21T12:15:12Z",
+  "all_server_checksums_verified": true,
+  "assets": [
+    {
+      "name": "ir-lab-debug.apk",
+      "bytes": 287267668,
+      "sha256": "d4e670ee8a897c735538dc16dbb83b3a139294b78dd6f2ce39a61cf3c94d7b9c",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/ir-lab-debug.apk"
+    },
+    {
+      "name": "dfpir_5d_128_fp32.model.zip",
+      "bytes": 117032359,
+      "sha256": "c1db99a95f65791a16022760884a350b1fd763e3d160caf0f526bf069ea55d96",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/dfpir_5d_128_fp32.model.zip"
+    },
+    {
+      "name": "vlunet_5d_128_fp32.model.zip",
+      "bytes": 462012101,
+      "sha256": "d7d4aec240ec9149810b24b8824856fed5d4b6d6f6393806e4adfcf1fdf645d3",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/vlunet_5d_128_fp32.model.zip"
+    },
+    {
+      "name": "galaxy-a31-v020.json",
+      "bytes": 8723,
+      "sha256": "5e0f2bebc4bee1a2121137203eb1c5c676ae6a6dcf65b2c88149592c561c80bf",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/galaxy-a31-v020.json"
+    },
+    {
+      "name": "galaxy-a31-v020-benchmark.csv",
+      "bytes": 5015,
+      "sha256": "46c3fcb651415af6d995211902e257125e042070c9b35a660dda1861bde1fb72",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/galaxy-a31-v020-benchmark.csv"
+    },
+    {
+      "name": "verification-v0.2.0-preview.json",
+      "bytes": 1706,
+      "sha256": "a61a4a2005081dea3067bd18c81365c96fa9bbd24204b7edd2b38510edb3c8cd",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/verification-v0.2.0-preview.json"
+    },
+    {
+      "name": "dfpir_5d_128_fp32.json",
+      "bytes": 6128,
+      "sha256": "5a0744235cad67dcfc7a400bb1fc1877e00b4c0adbe29a16cb064fba189dc5d3",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/dfpir_5d_128_fp32.json"
+    },
+    {
+      "name": "vlunet_5d_128_fp32.json",
+      "bytes": 2589,
+      "sha256": "24bcaff9b14834552b4cdd41756268e4723ecb0262d73926188ba92b1af3b352",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/vlunet_5d_128_fp32.json"
+    },
+    {
+      "name": "dfpir-builtin-pc-parity.json",
+      "bytes": 3417,
+      "sha256": "f08924c6f8d784e0501efa6622351b4097ab97a3b339ba801cdfd48f05ac6f67",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/dfpir-builtin-pc-parity.json"
+    },
+    {
+      "name": "dfpir-a31-backend-probe.json",
+      "bytes": 1459,
+      "sha256": "08c6524163eb51281a0143b8e5b7a3646b4cad2a52d2756760c0ce7a4f750741",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/dfpir-a31-backend-probe.json"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 933,
+      "sha256": "81b4ea39abf4f3d554a0e17dbc31a6752b175ec6e677dff60196b0cfe06a5625",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/v0.2.0-preview/SHA256SUMS"
+    }
+  ]
+}

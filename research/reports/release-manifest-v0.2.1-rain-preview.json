@@ -1,0 +1,59 @@
+{
+  "release_tag": "v0.2.1-rain-preview",
+  "url": "https://github.com/phuclhAi/Project-III/releases/tag/v0.2.1-rain-preview",
+  "target_commit": "54601b9375a6919050dcca5468293606511c4a48",
+  "prerelease": true,
+  "published_at": "2026-11-22T08:47:56Z",
+  "all_server_checksums_verified": true,
+  "scope": "Four verified five-task models plus one verified Rain100L-only DSwinIR variant; list of ten still incomplete.",
+  "assets": [
+    {
+      "name": "dswinir_single_rain_128_fp32.model.zip",
+      "bytes": 90746626,
+      "sha256": "fe6a2d44bc14090f2d85f44e607f77ce31f00246462df27e6ffb7c89a83db073",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/dswinir_single_rain_128_fp32.model.zip"
+    },
+    {
+      "name": "dswinir_single_rain_128_fp32.json",
+      "bytes": 4808,
+      "sha256": "cbfd101be0547f73f51ebfd87a19897773bdadb77a219d6c1ed44b3cbc1fd734",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/dswinir_single_rain_128_fp32.json"
+    },
+    {
+      "name": "remaining-deployment-recheck-20261121.json",
+      "bytes": 6299,
+      "sha256": "f5b0d32064ac6d803c6369f236bbd675501c61513dcfb38b6832ad646bd6d621",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/remaining-deployment-recheck-20261121.json"
+    },
+    {
+      "name": "catair-galaxy-a31-diagnostic.json",
+      "bytes": 914,
+      "sha256": "af8f4bd073935463dc90414e622ede5b980fe2dda814b8d085fbc4c7735e2601",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/catair-galaxy-a31-diagnostic.json"
+    },
+    {
+      "name": "verification-v0.2.1-rain-preview.json",
+      "bytes": 1028,
+      "sha256": "eba0da6e8de0d43917723c073472119897754f3a1b6cfdbc2718f86a058a262d",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/verification-v0.2.1-rain-preview.json"
+    },
+    {
+      "name": "dswinir-galaxy-a31.json",
+      "bytes": 1723,
+      "sha256": "49f8dd0371e6741eb9547ccb0a64671a968e899a001fbd6c183807cfc9211c6f",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/dswinir-galaxy-a31.json"
+    },
+    {
+      "name": "galaxy-a31-recheck-20261122-benchmark.csv",
+      "bytes": 5558,
+      "sha256": "d52571b30d25d52706c91c31b89147419136c292c7efa83dce8bfb177a4c843c",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/galaxy-a31-recheck-20261122-benchmark.csv"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 723,
+      "sha256": "afaaffad381793bcc404e1b8df110197d33ac3a710488052203bba0480c29114",
+      "url": "https://github.com/phuclhAi/Project-III/releases/download/untagged-2528d72790e359bde38c/SHA256SUMS"
+    }
+  ]
+}

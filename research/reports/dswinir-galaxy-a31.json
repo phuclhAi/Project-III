@@ -1,0 +1,42 @@
+{
+  "model": "DSwinIR Rain100L single-task",
+  "status": "android_golden_parity_passed",
+  "table_iii_five_task_checkpoint": false,
+  "previously_verified_five_task_models": 4,
+  "device": {
+    "ro.product.manufacturer": "samsung",
+    "ro.product.model": "SM-A315G",
+    "ro.build.version.release": "12",
+    "ro.build.version.sdk": "31",
+    "ro.product.cpu.abilist": "arm64-v8a,armeabi-v7a,armeabi"
+  },
+  "collected_at": "2026-11-22T15:40:54.654950+07:00",
+  "measurement_scope": "CPU, 1 warmup and 3 timed inferences; excludes loading/preprocessing; one deterministic RGB golden input; PSS is whole app, not peak memory; parity values rounded by app",
+  "run": {
+    "timestamp_ms": 1795336813547,
+    "model": "pack_fe6a2d44bc14090f/dswinir_single_rain_128_fp32.tflite",
+    "sha256": "2eb942c3bcd367ef825eefda2d5a71f177923dbbce0d554ef73dbe4cb8acc07e",
+    "prompt": null,
+    "known_validated_model_hash_matches": true,
+    "input_size": 128,
+    "threads": 4,
+    "inference_ms": [
+      41678.068,
+      40103.96,
+      39309.836
+    ],
+    "mean_inference_ms": 40363.954666666665,
+    "min_inference_ms": 39309.836,
+    "app_pss_kb_at_report": 2548532,
+    "golden_mae_rounded": 3e-07,
+    "golden_max_abs_error_rounded": 3.3e-06,
+    "golden_parity_passed": true
+  },
+  "app_foreground": true,
+  "phone_awake": true,
+  "installed_apk_matches_v020_release": true,
+  "installed_apk_sha256": "d4e670ee8a897c735538dc16dbb83b3a139294b78dd6f2ce39a61cf3c94d7b9c",
+  "pc_report": "dswinir_single_rain_128_fp32.json",
+  "raw_csv": "galaxy-a31-recheck-20261122-benchmark.csv",
+  "scope_limit": "Rain removal only. This does not complete the missing five-task DSwinIR setting."
+}

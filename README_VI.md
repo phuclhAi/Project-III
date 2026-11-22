@@ -5,12 +5,13 @@ trang 12. Xem [bảng kiểm tra từng mô hình](research/MODELS.md) để bi�
 checkpoint, cấu hình và việc còn vướng. Mô hình thử đầu tiên là **MIRAGE Small
 5 tác vụ**, dùng checkpoint chính thức, không huấn luyện lại.
 
-Kết quả hiện có: **4/10 mô hình đã chuyển TFLite và PASS trên Galaxy A31**:
+Kết quả hiện có: **4 bản đủ 5 tác vụ đã chuyển TFLite và PASS trên Galaxy A31**:
 MIRAGE Small 5D, BaryIR 5D, DFPIR 5D và VLU-Net 5D. DFPIR đã đạt đủ 7/7 prompt
 trên điện thoại; VLU-Net chạy đầy đủ nhánh CLIP theo ảnh và mạng khôi phục.
 Checkpoint của 6 họ mô hình đã tải được, trong đó DSwinIR mới có bản single-task.
-DSwinIR Rain100L hiện đã chuyển TFLite, đạt 3/3 mẫu so PyTorch trên PC và có gói
-nhập khoảng 90,7 MB; còn chờ kiểm tra A31. Bản này chỉ khử mưa, không thay thế bản
+DSwinIR Rain100L đã chuyển TFLite, đạt 3/3 mẫu so PyTorch trên PC và **PASS trên
+A31**, khoảng **40,36 giây/ảnh 128×128**, max error 0,0000033. Gói nhập khoảng
+90,7 MB. Bản này chỉ khử mưa, không thay thế bản
 5 tác vụ thầy yêu cầu. Cat-AIR đã chạy thử trên A31 khoảng 23,6 giây/ảnh nhưng
 FAIL đối chiếu số; gói UNVERIFIED đã được ẩn khỏi danh sách dùng thường.
 Gói DSwinIR và báo cáo PC có ở [v0.2.1-rain-preview](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.1-rain-preview).
@@ -107,8 +108,9 @@ Nếu đang cắm nhiều máy, thêm `-Serial SERIAL_CUA_MAY`. Có thể chọn
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\install_android.ps1 -SmokeTest -Model mirage_small_5d_128_fp32.tflite
 ```
 
-Ứng dụng không cần máy chủ hay quyền Internet. Cả bốn mô hình đã thử trên A31;
-số đo và sai lệch có trong `research/reports/galaxy-a31-v020.json`.
+Ứng dụng không cần máy chủ hay quyền Internet. Bốn bản 5D đã thử trên A31;
+số đo và sai lệch có trong `research/reports/galaxy-a31-v020.json`. Bản DSwinIR
+chỉ khử mưa có báo cáo riêng ở `research/reports/dswinir-galaxy-a31.json`.
 App giữ màn hình sáng trong lúc chạy rồi trả về trạng thái bình thường.
 CSV giữ cả lượt MIRAGE ban đầu khi máy đang ngủ và lượt DFPIR XNNPACK bị lệch.
 Báo cáo mới chọn các lượt cuối đã PASS trên APK 0.2.0, gồm đủ 7 prompt DFPIR.

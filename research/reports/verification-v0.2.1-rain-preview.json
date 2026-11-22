@@ -2,7 +2,7 @@
   "release_tag": "v0.2.1-rain-preview",
   "scope": "DSwinIR Rain100L single-task; not the Table III five-task model",
   "previously_verified_five_task_model_count": 4,
-  "dswinir_android_status": "pending_unlock_and_physical_test",
+  "dswinir_android_status": "golden_passed_on_galaxy_a31",
   "pc_tflite_checks_passed": 3,
   "pc_native_rewrite_checks_passed": 3,
   "native_natten_operator_checks_passed": 3,
@@ -12,5 +12,9 @@
   "tflite_sha256": "2eb942c3bcd367ef825eefda2d5a71f177923dbbce0d554ef73dbe4cb8acc07e",
   "reuses_apk_release": "v0.2.0-preview",
   "reuses_apk_sha256": "d4e670ee8a897c735538dc16dbb83b3a139294b78dd6f2ce39a61cf3c94d7b9c",
-  "cat_air_android_status": "runs_but_golden_parity_failed_and_pack_hidden"
+  "cat_air_android_status": "runs_but_golden_parity_failed_and_pack_hidden",
+  "dswinir_android_mean_inference_ms": 40363.954666666665,
+  "dswinir_android_golden_max_abs_error": 3.3e-06,
+  "installed_apk_hash_verified": true,
+  "verified_single_task_variant_count": 1
 }

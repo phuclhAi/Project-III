@@ -1,6 +1,12 @@
 {
   "checked_on": "2026-11-21",
-  "previously_verified_on_galaxy_a31": ["MIRAGE Small 5D", "BaryIR 5D", "VLU-Net 5D", "DFPIR 5D"],
+  "deployment_updated_on": "2026-11-22",
+  "previously_verified_on_galaxy_a31": [
+    "MIRAGE Small 5D",
+    "BaryIR 5D",
+    "VLU-Net 5D",
+    "DFPIR 5D"
+  ],
   "scope": "Recheck the six remaining models, including repository trees/releases/issues, official Drive links, small public fork networks and Hugging Face search candidates. Search is evidence of what was found, not proof that no private/unindexed release exists.",
   "models": [
     {
@@ -16,7 +22,11 @@
       "commit": "87a8c2b950578d710628d47b42e7c55379f19c15",
       "status": "matching_title_code_found_checkpoint_missing",
       "reason": "The repository matching the restoration paper title contains training/testing/model code; ckpt contains only a 57-byte README. No released weights found. codeshop715/D3Net redirects to this repository; README clone origin Anonymous0515/D3Net returns 404. Repository authorship is not independently verified.",
-      "excluded_candidates": ["subatomicseer/D3Net: audio vocals model", "gmsjzyq123/D3Net: hyperspectral classification", "juncheolShin/DLP-D3NET-SIDL: student adaptation to dirty-lens images, not the original five-task checkpoint"],
+      "excluded_candidates": [
+        "subatomicseer/D3Net: audio vocals model",
+        "gmsjzyq123/D3Net: hyperspectral classification",
+        "juncheolShin/DLP-D3NET-SIDL: student adaptation to dirty-lens images, not the original five-task checkpoint"
+      ],
       "required_next_input": "The original paper's trained restoration checkpoint and matching configuration.",
       "additional_conversion_work_visible_in_candidate_code": "models/base_model.py forward copies x to CPU NumPy and runs NumPy FFT preprocessing. Even after weights are supplied, this path must be expressed as exportable tensor operations and numerically checked."
     },
@@ -56,13 +66,17 @@
     {
       "model": "DSwinIR",
       "source": "https://github.com/Aitical/DSwinIR",
-      "status": "single_rain_converted_pc_passed_pending_android_test",
+      "status": "rain100l_variant_passed_pc_and_android",
       "checkpoint_sha256": "02ab7327c7f6f11d0db0f5c657c31d59e1f6f4e6791bb77c6d52fbc214666645",
-      "reason": "The downloadable checkpoint is single-task Rain100L; the other official result links contain PNG images, not trained weights. Official NATTEN 0.17.1 CPU kernels were built, mobile neighborhood ops and three full-network cases pass native parity, and reflect padding to a multiple of 16 matches the author's published output within PNG comparison tolerance. TFLite passes all three PC checks. The Android bundle was verified and copied to the A31 Download folder; importing and physical testing still require the phone to be unlocked.",
+      "reason": "Official Rain100L-only checkpoint strictly loaded. Native NATTEN operator and whole-network comparisons passed; reflect padding to a multiple of 16 matched the published author PNG. TFLite passed all three PC checks, and the imported bundle passed the real Galaxy A31 golden check. Five-task weights remain unavailable.",
       "tflite_sha256": "2eb942c3bcd367ef825eefda2d5a71f177923dbbce0d554ef73dbe4cb8acc07e",
       "bundle_sha256": "fe6a2d44bc14090f2d85f44e607f77ce31f00246462df27e6ffb7c89a83db073",
       "pc_report": "dswinir_single_rain_128_fp32.json",
-      "scope_limit": "Rain100L-only trial is distinct from the missing Table III five-task checkpoint."
+      "scope_limit": "Rain100L-only trial is distinct from the missing Table III five-task checkpoint.",
+      "device_report": "dswinir-galaxy-a31.json",
+      "android_mean_inference_ms": 40363.954666666665,
+      "android_golden_mae": 3e-07,
+      "android_golden_max_abs_error": 3.3e-06
     }
   ],
   "evidence": [

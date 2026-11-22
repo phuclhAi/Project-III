@@ -1,0 +1,226 @@
+[
+  {
+    "layer": 0,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 149,
+    "tflite_keep": 149,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 1,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 143,
+    "tflite_keep": 143,
+    "selected_window_differences": 2
+  },
+  {
+    "layer": 2,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 34,
+    "tflite_keep": 34,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 3,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 47,
+    "tflite_keep": 47,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 4,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 31,
+    "tflite_keep": 31,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 5,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 109,
+    "tflite_keep": 109,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 6,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 26,
+    "tflite_keep": 26,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 7,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 27,
+    "tflite_keep": 27,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 8,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 29,
+    "tflite_keep": 29,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 9,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 25,
+    "tflite_keep": 25,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 10,
+    "windows": 9,
+    "hard_mask_differences": 0,
+    "native_keep": 4,
+    "tflite_keep": 4,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 11,
+    "windows": 9,
+    "hard_mask_differences": 0,
+    "native_keep": 2,
+    "tflite_keep": 2,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 12,
+    "windows": 9,
+    "hard_mask_differences": 0,
+    "native_keep": 5,
+    "tflite_keep": 5,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 13,
+    "windows": 9,
+    "hard_mask_differences": 0,
+    "native_keep": 6,
+    "tflite_keep": 6,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 14,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 29,
+    "tflite_keep": 29,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 15,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 26,
+    "tflite_keep": 26,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 16,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 25,
+    "tflite_keep": 25,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 17,
+    "windows": 36,
+    "hard_mask_differences": 0,
+    "native_keep": 18,
+    "tflite_keep": 18,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 18,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 99,
+    "tflite_keep": 99,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 19,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 108,
+    "tflite_keep": 108,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 20,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 101,
+    "tflite_keep": 101,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 21,
+    "windows": 144,
+    "hard_mask_differences": 0,
+    "native_keep": 108,
+    "tflite_keep": 108,
+    "selected_window_differences": 2
+  },
+  {
+    "layer": 22,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 165,
+    "tflite_keep": 165,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 23,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 159,
+    "tflite_keep": 159,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 24,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 160,
+    "tflite_keep": 160,
+    "selected_window_differences": 4
+  },
+  {
+    "layer": 25,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 151,
+    "tflite_keep": 151,
+    "selected_window_differences": 0
+  },
+  {
+    "layer": 26,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 432,
+    "tflite_keep": 432,
+    "selected_window_differences": 16
+  },
+  {
+    "layer": 27,
+    "windows": 576,
+    "hard_mask_differences": 0,
+    "native_keep": 420,
+    "tflite_keep": 420,
+    "selected_window_differences": 100
+  }
+]

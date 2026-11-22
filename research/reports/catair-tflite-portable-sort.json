@@ -1,0 +1,207 @@
+{
+  "model": "Cat-AIR official HF EMA demo",
+  "table_iii_5d_checkpoint_verified": false,
+  "mode": "CPU seed 0 stochastic inference, public demo mirror padding; tensor routing with dense attention",
+  "adaptation_tests": [
+    {
+      "sample": 0,
+      "mae": 5.222439725116601e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 4.588552471318508e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 9.266841516364366e-09,
+      "max_abs_error": 5.681067705154419e-08,
+      "passed": true
+    }
+  ],
+  "source_sha256": "58d47c1efeac0fa55fd69519e626c2c82958444a624e5bf24d190040389bc324",
+  "checkpoint_sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+  "parameters": 33300711,
+  "relative_logits_rewrite_errors": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "status": "blocked_export",
+  "parity_tests": [
+    {
+      "backend": "xnnpack",
+      "sample": 0,
+      "mae": 0.0006605270318686962,
+      "max_abs_error": 0.011189460754394531,
+      "seconds": 3.351056729999982,
+      "passed": false
+    },
+    {
+      "backend": "xnnpack",
+      "sample": 1,
+      "mae": 6.215276516741142e-05,
+      "max_abs_error": 0.014641106128692627,
+      "seconds": 3.2748232530002497,
+      "passed": false
+    },
+    {
+      "backend": "xnnpack",
+      "sample": 2,
+      "mae": 0.0008462080731987953,
+      "max_abs_error": 0.004638574086129665,
+      "seconds": 3.3174333290003233,
+      "passed": false
+    },
+    {
+      "backend": "builtin",
+      "sample": 0,
+      "mae": 0.0006605281378142536,
+      "max_abs_error": 0.011189460754394531,
+      "seconds": 11.23027053900023,
+      "passed": false
+    },
+    {
+      "backend": "builtin",
+      "sample": 1,
+      "mae": 6.215085159055889e-05,
+      "max_abs_error": 0.014641523361206055,
+      "seconds": 8.676227195000138,
+      "passed": false
+    },
+    {
+      "backend": "builtin",
+      "sample": 2,
+      "mae": 0.0008673787233419716,
+      "max_abs_error": 0.00464479997754097,
+      "seconds": 9.183931682000093,
+      "passed": false
+    }
+  ],
+  "sort_rewrite": {
+    "input_sha256": "2253195ae669e068ce3e60cfaf16cd704b108bbd77153c1f886ef3abdd684dc8",
+    "output_sha256": "ded220d2e85f9dad2c1ececca631f93012da73e77a6f57a50ffaeefb965d3455",
+    "sort_replacements": {
+      "ascending_float": 28,
+      "ascending_permutation": 56
+    },
+    "requires_native_parity_validation": true,
+    "tie_note": "TOPK uses its runtime tie order; PyTorch argsort is unstable. Full output checks are required, including zero input."
+  },
+  "tflite_sha256": "ded220d2e85f9dad2c1ececca631f93012da73e77a6f57a50ffaeefb965d3455",
+  "bytes": 138076868,
+  "error_type": "RuntimeError",
+  "error": "Portable graph failed original PyTorch parity on both CPU backends"
+}

@@ -1,0 +1,1672 @@
+{
+  "checked_at": "2026-11-21T22:24:28.462713+07:00",
+  "repositories": [
+    {
+      "model": "Cat-AIR",
+      "repository": "kongwanbianjinyu/Cat-AIR",
+      "metadata_http_ok": true,
+      "default_branch": "main",
+      "pushed_at": "2026-09-29T18:12:03Z",
+      "created_at": "2025-03-21T04:41:42Z",
+      "description": null,
+      "commit": "9f2094ea0a7c5865169ede6390fca2e344bb03cf",
+      "files": [
+        {
+          "path": ".DS_Store",
+          "bytes": 6148
+        },
+        {
+          "path": ".gitattributes",
+          "bytes": 66
+        },
+        {
+          "path": "README.md",
+          "bytes": 881
+        },
+        {
+          "path": "index.html",
+          "bytes": 50505
+        },
+        {
+          "path": "static/.DS_Store",
+          "bytes": 10244
+        },
+        {
+          "path": "static/css/style.css",
+          "bytes": 20614
+        },
+        {
+          "path": "static/images/.DS_Store",
+          "bytes": 8196
+        },
+        {
+          "path": "static/images/compare/haze-rain_cart.jpg",
+          "bytes": 44734
+        },
+        {
+          "path": "static/images/compare/haze-rain_gt.jpg",
+          "bytes": 45697
+        },
+        {
+          "path": "static/images/compare/haze-rain_input.jpg",
+          "bytes": 44657
+        },
+        {
+          "path": "static/images/compare/haze-rain_moceir.jpg",
+          "bytes": 46780
+        },
+        {
+          "path": "static/images/compare/haze-rain_onerestore.jpg",
+          "bytes": 47171
+        },
+        {
+          "path": "static/images/compare/haze_cart.jpg",
+          "bytes": 65740
+        },
+        {
+          "path": "static/images/compare/haze_gt.jpg",
+          "bytes": 65831
+        },
+        {
+          "path": "static/images/compare/haze_input.jpg",
+          "bytes": 45361
+        },
+        {
+          "path": "static/images/compare/haze_moceir.jpg",
+          "bytes": 68010
+        },
+        {
+          "path": "static/images/compare/haze_onerestore.jpg",
+          "bytes": 72927
+        },
+        {
+          "path": "static/images/compare/low-haze-rain_cart.jpg",
+          "bytes": 110666
+        },
+        {
+          "path": "static/images/compare/low-haze-rain_gt.jpg",
+          "bytes": 112784
+        },
+        {
+          "path": "static/images/compare/low-haze-rain_input.jpg",
+          "bytes": 65160
+        },
+        {
+          "path": "static/images/compare/low-haze-rain_moceir.jpg",
+          "bytes": 92854
+        },
+        {
+          "path": "static/images/compare/low-haze-rain_onerestore.jpg",
+          "bytes": 95030
+        },
+        {
+          "path": "static/images/degradation.jpg",
+          "bytes": 166836
+        },
+        {
+          "path": "static/images/favicon.svg",
+          "bytes": 327
+        },
+        {
+          "path": "static/images/flops.png",
+          "bytes": 161276
+        },
+        {
+          "path": "static/images/network.png",
+          "bytes": 364679
+        },
+        {
+          "path": "static/images/og-image.jpg",
+          "bytes": 101103
+        },
+        {
+          "path": "static/images/pca.png",
+          "bytes": 425224
+        },
+        {
+          "path": "static/images/routing_channel.png",
+          "bytes": 278454
+        },
+        {
+          "path": "static/images/routing_spatial.png",
+          "bytes": 169347
+        },
+        {
+          "path": "static/images/teaser.jpg",
+          "bytes": 173829
+        },
+        {
+          "path": "static/images/visual_compare.jpg",
+          "bytes": 1186465
+        },
+        {
+          "path": "static/js/main.js",
+          "bytes": 7850
+        }
+      ],
+      "readme_sha256": "cd2c5a94091d56f85ad61f9eeaebd590fc128182463da264af4c19fa3c278f17",
+      "readme_urls": [
+        "http://localhost:8000.",
+        "https://arxiv.org/abs/2503.17915",
+        "https://kongwanbianjinyu.github.io/Cat-AIR/"
+      ],
+      "releases": [],
+      "relevant_issues": []
+    },
+    {
+      "model": "CyclicPrompt",
+      "repository": "RongxinL/CyclicPrompt",
+      "metadata_http_ok": true,
+      "default_branch": "main",
+      "pushed_at": "2025-03-18T07:26:31Z",
+      "created_at": "2025-02-19T10:50:40Z",
+      "description": null,
+      "commit": "19dc84706f2bbefb59a60b4b7d1f2deaac1cfd6f",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 4450
+        },
+        {
+          "path": "asserts/network.png",
+          "bytes": 793068
+        },
+        {
+          "path": "asserts/network2.pdf",
+          "bytes": 108221
+        },
+        {
+          "path": "basicsr/__init__.py",
+          "bytes": 112
+        },
+        {
+          "path": "basicsr/archs/__init__.py",
+          "bytes": 1196
+        },
+        {
+          "path": "basicsr/archs/cyclicPrompt_arch.py",
+          "bytes": 22105
+        },
+        {
+          "path": "basicsr/archs/restormer_arch.py",
+          "bytes": 68773
+        },
+        {
+          "path": "basicsr/data/__init__.py",
+          "bytes": 5050
+        },
+        {
+          "path": "basicsr/data/csv_uni_dataset.py",
+          "bytes": 6113
+        },
+        {
+          "path": "basicsr/data/data_sampler.py",
+          "bytes": 1652
+        },
+        {
+          "path": "basicsr/data/prefetch_dataloader.py",
+          "bytes": 3156
+        },
+        {
+          "path": "basicsr/data/transforms.py",
+          "bytes": 8944
+        },
+        {
+          "path": "basicsr/losses/__init__.py",
+          "bytes": 299
+        },
+        {
+          "path": "basicsr/losses/loss_util.py",
+          "bytes": 2903
+        },
+        {
+          "path": "basicsr/losses/losses.py",
+          "bytes": 4145
+        },
+        {
+          "path": "basicsr/metrics/__init__.py",
+          "bytes": 153
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/__init__.cpython-37.pyc",
+          "bytes": 320
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/__init__.cpython-38.pyc",
+          "bytes": 322
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/metric_util.cpython-37.pyc",
+          "bytes": 1513
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/metric_util.cpython-38.pyc",
+          "bytes": 1526
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/niqe.cpython-37.pyc",
+          "bytes": 6464
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/niqe.cpython-38.pyc",
+          "bytes": 6502
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/psnr_ssim.cpython-37.pyc",
+          "bytes": 7678
+        },
+        {
+          "path": "basicsr/metrics/__pycache__/psnr_ssim.cpython-38.pyc",
+          "bytes": 7626
+        },
+        {
+          "path": "basicsr/metrics/metric_util.py",
+          "bytes": 1313
+        },
+        {
+          "path": "basicsr/metrics/niqe.py",
+          "bytes": 8325
+        },
+        {
+          "path": "basicsr/metrics/niqe_pris_params.npz",
+          "bytes": 11850
+        },
+        {
+          "path": "basicsr/metrics/psnr_ssim.py",
+          "bytes": 10377
+        },
+        {
+          "path": "basicsr/models/__init__.py",
+          "bytes": 1114
+        },
+        {
+          "path": "basicsr/models/__pycache__/__init__.cpython-37.pyc",
+          "bytes": 1248
+        },
+        {
+          "path": "basicsr/models/__pycache__/__init__.cpython-38.pyc",
+          "bytes": 1266
+        },
+        {
+          "path": "basicsr/models/__pycache__/base_model.cpython-37.pyc",
+          "bytes": 13478
+        },
+        {
+          "path": "basicsr/models/__pycache__/base_model.cpython-38.pyc",
+          "bytes": 20832
+        },
+        {
+          "path": "basicsr/models/__pycache__/example_model.cpython-37.pyc",
+          "bytes": 2833
+        },
+        {
+          "path": "basicsr/models/__pycache__/example_model.cpython-38.pyc",
+          "bytes": 2874
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_dec_feat_vis_model.cpython-38.pyc",
+          "bytes": 9980
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_featvis_model.cpython-38.pyc",
+          "bytes": 8128
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_gradient_acc_model.cpython-38.pyc",
+          "bytes": 2847
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_model.cpython-37.pyc",
+          "bytes": 11332
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_model.cpython-38.pyc",
+          "bytes": 36084
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_time_model.cpython-38.pyc",
+          "bytes": 1936
+        },
+        {
+          "path": "basicsr/models/__pycache__/image_restoration_tsnevis_model.cpython-38.pyc",
+          "bytes": 8877
+        },
+        {
+          "path": "basicsr/models/__pycache__/lr_scheduler.cpython-37.pyc",
+          "bytes": 8919
+        },
+        {
+          "path": "basicsr/models/__pycache__/lr_scheduler.cpython-38.pyc",
+          "bytes": 8475
+        },
+        {
+          "path": "basicsr/models/__pycache__/restormer_model.cpython-37.pyc",
+          "bytes": 9210
+        },
+        {
+          "path": "basicsr/models/__pycache__/restormer_model.cpython-38.pyc",
+          "bytes": 9295
+        },
+        {
+          "path": "basicsr/models/base_model.py",
+          "bytes": 30452
+        },
+        {
+          "path": "basicsr/models/image_restoration_model.py",
+          "bytes": 17973
+        },
+        {
+          "path": "basicsr/models/lr_scheduler.py",
+          "bytes": 8238
+        },
+        {
+          "path": "basicsr/test.py",
+          "bytes": 2720
+        },
+        {
+          "path": "basicsr/train.py",
+          "bytes": 10966
+        },
+        {
+          "path": "basicsr/utils/__init__.py",
+          "bytes": 1384
+        },
+        {
+          "path": "basicsr/utils/__pycache__/__init__.cpython-37.pyc",
+          "bytes": 1179
+        },
+        {
+          "path": "basicsr/utils/__pycache__/__init__.cpython-38.pyc",
+          "bytes": 1355
+        },
+        {
+          "path": "basicsr/utils/__pycache__/color_util.cpython-38.pyc",
+          "bytes": 7650
+        },
+        {
+          "path": "basicsr/utils/__pycache__/create_lmdb.cpython-37.pyc",
+          "bytes": 3874
+        },
+        {
+          "path": "basicsr/utils/__pycache__/create_lmdb.cpython-38.pyc",
+          "bytes": 3846
+        },
+        {
+          "path": "basicsr/utils/__pycache__/dist_util.cpython-37.pyc",
+          "bytes": 2592
+        },
+        {
+          "path": "basicsr/utils/__pycache__/dist_util.cpython-38.pyc",
+          "bytes": 2620
+        },
+        {
+          "path": "basicsr/utils/__pycache__/file_client.cpython-37.pyc",
+          "bytes": 6566
+        },
+        {
+          "path": "basicsr/utils/__pycache__/file_client.cpython-38.pyc",
+          "bytes": 6580
+        },
+        {
+          "path": "basicsr/utils/__pycache__/img_util.cpython-37.pyc",
+          "bytes": 6843
+        },
+        {
+          "path": "basicsr/utils/__pycache__/img_util.cpython-38.pyc",
+          "bytes": 6458
+        },
+        {
+          "path": "basicsr/utils/__pycache__/lmdb_util.cpython-37.pyc",
+          "bytes": 6401
+        },
+        {
+          "path": "basicsr/utils/__pycache__/lmdb_util.cpython-38.pyc",
+          "bytes": 6366
+        },
+        {
+          "path": "basicsr/utils/__pycache__/logger.cpython-37.pyc",
+          "bytes": 6931
+        },
+        {
+          "path": "basicsr/utils/__pycache__/logger.cpython-38.pyc",
+          "bytes": 6979
+        },
+        {
+          "path": "basicsr/utils/__pycache__/matlab_functions.cpython-37.pyc",
+          "bytes": 10546
+        },
+        {
+          "path": "basicsr/utils/__pycache__/matlab_functions.cpython-38.pyc",
+          "bytes": 10534
+        },
+        {
+          "path": "basicsr/utils/__pycache__/misc.cpython-37.pyc",
+          "bytes": 5373
+        },
+        {
+          "path": "basicsr/utils/__pycache__/misc.cpython-38.pyc",
+          "bytes": 5364
+        },
+        {
+          "path": "basicsr/utils/__pycache__/options.cpython-37.pyc",
+          "bytes": 5483
+        },
+        {
+          "path": "basicsr/utils/__pycache__/options.cpython-38.pyc",
+          "bytes": 5521
+        },
+        {
+          "path": "basicsr/utils/bundle_submissions.py",
+          "bytes": 3589
+        },
+        {
+          "path": "basicsr/utils/color_util.py",
+          "bytes": 7981
+        },
+        {
+          "path": "basicsr/utils/create_lmdb.py",
+          "bytes": 4992
+        },
+        {
+          "path": "basicsr/utils/dist_util.py",
+          "bytes": 2617
+        },
+        {
+          "path": "basicsr/utils/download_util.py",
+          "bytes": 2124
+        },
+        {
+          "path": "basicsr/utils/face_util.py",
+          "bytes": 9590
+        },
+        {
+          "path": "basicsr/utils/file_client.py",
+          "bytes": 6364
+        },
+        {
+          "path": "basicsr/utils/flow_util.py",
+          "bytes": 6335
+        },
+        {
+          "path": "basicsr/utils/img_util.py",
+          "bytes": 7478
+        },
+        {
+          "path": "basicsr/utils/lmdb_util.py",
+          "bytes": 7286
+        },
+        {
+          "path": "basicsr/utils/logger.py",
+          "bytes": 7196
+        },
+        {
+          "path": "basicsr/utils/matlab_functions.py",
+          "bytes": 13747
+        },
+        {
+          "path": "basicsr/utils/misc.py",
+          "bytes": 6134
+        },
+        {
+          "path": "basicsr/utils/options.py",
+          "bytes": 6997
+        },
+        {
+          "path": "basicsr/version.py",
+          "bytes": 128
+        },
+        {
+          "path": "options/test_allweather.yml",
+          "bytes": 2249
+        },
+        {
+          "path": "options/train_allweather.yml",
+          "bytes": 2619
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 251
+        },
+        {
+          "path": "scripts/get_caption.py",
+          "bytes": 1593
+        }
+      ],
+      "readme_sha256": "0fecd3287d03bccf43bb454cbe2c7b7acf7a5ffdbc70a258e48c83922ec15173",
+      "readme_urls": [
+        "https://daooshee.github.io/BMVC2018website/",
+        "https://drive.google.com/file/d/1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg/view?usp=drive_link",
+        "https://github.com/RongxinL/CyclicPrompt.git",
+        "https://github.com/XPixelGroup/BasicSR",
+        "https://github.com/jeya-maria-jose/TransWeather",
+        "https://github.com/liruoteng/HeavyRainRemoval",
+        "https://github.com/rui1996/DeRaindrop",
+        "https://github.com/swz30/Restormer",
+        "https://seungjunnah.github.io/Datasets/gopro.html",
+        "https://sites.google.com/view/reside-dehaze-datasets/reside-v0",
+        "https://sites.google.com/view/yunfuliu/desnownet",
+        "https://www.arxiv.org/abs/2503.09013",
+        "https://www.icst.pku.edu.cn/struct/Projects/joint_rain_removal.html",
+        "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/"
+      ],
+      "releases": [],
+      "relevant_issues": [
+        {
+          "number": 6,
+          "title": "Great Works. Would it be possible to re-upload or update the model weight link？",
+          "url": "https://github.com/RongxinL/CyclicPrompt/issues/6",
+          "comments": [],
+          "body_sha256": "f1489bfd09ed49fb96be3f0cbe5127a54e5771156f06ab75ddd4a408e2b2d119",
+          "body_characters": 197
+        },
+        {
+          "number": 5,
+          "title": "Release CyclicPrompt on Hugging Face",
+          "url": "https://github.com/RongxinL/CyclicPrompt/issues/5",
+          "comments": [],
+          "body_sha256": "94b7231e735d210f6ea4c6054d8e5f1b5b0d70d531dd0f2cdf0389976be6ee64",
+          "body_characters": 2006
+        }
+      ]
+    },
+    {
+      "model": "D3Net-readme-origin",
+      "repository": "Anonymous0515/D3Net",
+      "metadata_http_ok": false,
+      "error": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/repos#get-a-repository",
+        "status": "404"
+      }
+    },
+    {
+      "model": "DSwinIR",
+      "repository": "Aitical/DSwinIR",
+      "metadata_http_ok": true,
+      "default_branch": "main",
+      "pushed_at": "2025-12-16T13:37:21Z",
+      "created_at": "2024-11-15T07:01:12Z",
+      "description": "DSwinIR: Rethinking Window-based Attention for Image Restoration",
+      "commit": "f1036e36d776746fa8861b57c4260127c384cba3",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 4115
+        },
+        {
+          "path": "basicsr/archs/MSDeformableNAIR.py",
+          "bytes": 13620
+        },
+        {
+          "path": "basicsr/archs/deformable_self_attention.py",
+          "bytes": 17167
+        }
+      ],
+      "readme_sha256": "3591125de990781f52b29a78b65cf7d687feba6b760b234afed705fb4c79fe44",
+      "readme_urls": [
+        "http://homepage.hit.edu.cn/jiangjunjun",
+        "http://homepage.hit.edu.cn/xmliu",
+        "http://ivc.uwaterloo.ca/database/WaterlooExploration/exploration_database_and_code.rar",
+        "https://drive.google.com/drive/folders/1-_Tw-LHJF4vh8fpogKgZx1EQ9MhsJI_f?usp=sharing",
+        "https://drive.google.com/drive/folders/1V6V4jcnyUeUE_iqF0JDbQsT0Fd4Dm-ee?usp=sharing",
+        "https://drive.google.com/file/d/1Djxn_lmiHQxKmAISvwVjHok_Pyvpk9z9/view?usp=drive_link",
+        "https://drive.google.com/file/d/1PZWUX_4-JS7L-GXySRira2vwygdPFpXV/view?usp=sharing",
+        "https://drive.google.com/file/d/1YeeWm88cZzpZylffmzGCQISfXg5wDlkT/view?usp=sharing",
+        "https://drive.google.com/file/d/1idKFDkAHJGAFDn1OyXZxsTbOSBx9GS8N/view?usp=sharing",
+        "https://drive.google.com/file/d/1jCBqB3C32OfqyOyfUYYAd7asUisfl_Ox/view?usp=sharing",
+        "https://drive.google.com/file/d/1qj2RkgTSDnA_1a-jzztvdVd4gavDb-3B/view?usp=sharing",
+        "https://drive.google.com/file/d/1qp8-o8v0kCvDjFZVcvOYzl7vVLDeXZ1a/view?usp=drive_link",
+        "https://drive.google.com/file/d/1te6KZA789jXTW_DlQEAGKsTCoPBucRDg/view?usp=drive_link",
+        "https://drive.google.com/file/d/1tfeBnjZX1wIhIFPl6HOzzOKOyo0GdGHl/view?usp=sharing",
+        "https://drive.google.com/file/d/1vSjVgUgYM77K-lcekgWFtMfmfbmeghap/view?usp=drive_link",
+        "https://drive.google.com/file/d/1xCEfy8W-nUwvn5eFO5BFSfEWUxTXvFLm/view?usp=drive_link",
+        "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view?usp=sharing",
+        "https://drive.google.com/file/d/1z11FkQ7rY3AYpQyv3IdNWyD8ZX4PJylK/view?usp=drive_link",
+        "https://github.com/XLearning-SCU/2022-CVPR-AirNet",
+        "https://github.com/XPixelGroup/BasicSR",
+        "https://github.com/cschenxiang/DRSformer?tab=readme-ov-file",
+        "https://github.com/jeya-maria-jose/TransWeather",
+        "https://github.com/sunshangquan/Histoformer/tree/main",
+        "https://homepage.hit.edu.cn/jiangkui",
+        "https://liqiangnie.github.io/",
+        "https://scholar.google.com/citations?user=JSqb7QIAAAAJ",
+        "https://sites.google.com/view/reside-dehaze-datasets/reside-v0"
+      ],
+      "releases": [],
+      "relevant_issues": [
+        {
+          "number": 8,
+          "title": "关于训练代码开源",
+          "url": "https://github.com/Aitical/DSwinIR/issues/8",
+          "comments": [],
+          "body_sha256": "e1775900a3ee08eec404196279cbfd4cc09bd8619ee14aede7c82e33d06f7aef",
+          "body_characters": 178
+        },
+        {
+          "number": 4,
+          "title": "Could you make the model training code public?",
+          "url": "https://github.com/Aitical/DSwinIR/issues/4",
+          "comments": [],
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "body_characters": 0
+        },
+        {
+          "number": 3,
+          "title": "Missing File for Imported LayerNorm2d",
+          "url": "https://github.com/Aitical/DSwinIR/issues/3",
+          "comments": [
+            {
+              "author": "vitwei",
+              "url": "https://github.com/Aitical/DSwinIR/issues/3#issuecomment-2801450779",
+              "body_sha256": "90a6b0a76809b14edfbd8426a0da39b9b1b7a2d537402a139228f90cacec68d3",
+              "body_characters": 33
+            },
+            {
+              "author": "SadInSummer",
+              "url": "https://github.com/Aitical/DSwinIR/issues/3#issuecomment-2837897871",
+              "body_sha256": "4b9ec7fc378c9fc79442334adedb97a41dd6657b636a7db597915550cedc44bf",
+              "body_characters": 151
+            },
+            {
+              "author": "Flulike",
+              "url": "https://github.com/Aitical/DSwinIR/issues/3#issuecomment-2892814022",
+              "body_sha256": "debab1ed5da69d586c52a7286ab5f8d608e52b5f1667917b73602c250226b191",
+              "body_characters": 10
+            },
+            {
+              "author": "cyx1c1c",
+              "url": "https://github.com/Aitical/DSwinIR/issues/3#issuecomment-3774200630",
+              "body_sha256": "0ef7190524a612313e12b444c188bf23c723f8f81d8d2685465bc9b850204809",
+              "body_characters": 493
+            }
+          ],
+          "body_sha256": "2afa907d7050d3f84c0aad8d2c88279635cf58aa2ca9ee90a1805cb756813878",
+          "body_characters": 243
+        },
+        {
+          "number": 1,
+          "title": "Release DSwinIR checkpoints and AllWeather dataset on Hugging Face",
+          "url": "https://github.com/Aitical/DSwinIR/issues/1",
+          "comments": [],
+          "body_sha256": "ec9840b4033c5f3fc4eaa344997838e42cb379d2d4907b234f8e5de494d1c27d",
+          "body_characters": 2103
+        }
+      ]
+    },
+    {
+      "model": "AnyIR",
+      "repository": "Amazingren/AnyIR",
+      "metadata_http_ok": true,
+      "default_branch": "main",
+      "pushed_at": "2026-02-24T19:27:44Z",
+      "created_at": "2024-07-18T09:50:41Z",
+      "description": "(TMLR 2026) The official Pytorch Implementation of AnyIR for All in One Image Restoration",
+      "commit": "403a4779d85a2f4f5395e540b3d71d11c0630075",
+      "files": [
+        {
+          "path": ".gitignore",
+          "bytes": 3120
+        },
+        {
+          "path": "README.md",
+          "bytes": 9219
+        },
+        {
+          "path": "data_dir/hazy/hazy_outside.txt",
+          "bytes": 2431980
+        },
+        {
+          "path": "data_dir/noisy/denoise.txt",
+          "bytes": 52115
+        },
+        {
+          "path": "data_dir/rainy/rainTrain.txt",
+          "bytes": 3691
+        },
+        {
+          "path": "figs/framework.png",
+          "bytes": 2505341
+        },
+        {
+          "path": "figs/teaser.png",
+          "bytes": 2886515
+        },
+        {
+          "path": "net/anyir.py",
+          "bytes": 20249
+        },
+        {
+          "path": "options.py",
+          "bytes": 2924
+        },
+        {
+          "path": "requiements.txt",
+          "bytes": 445
+        },
+        {
+          "path": "test.py",
+          "bytes": 19549
+        },
+        {
+          "path": "test_3deg.sh",
+          "bytes": 1918
+        },
+        {
+          "path": "test_5deg.sh",
+          "bytes": 1348
+        },
+        {
+          "path": "test_cdd11.sh",
+          "bytes": 1260
+        },
+        {
+          "path": "train.py",
+          "bytes": 3684
+        },
+        {
+          "path": "train_3deg.sh",
+          "bytes": 1496
+        },
+        {
+          "path": "train_5deg.sh",
+          "bytes": 1586
+        },
+        {
+          "path": "train_cdd.sh",
+          "bytes": 1232
+        },
+        {
+          "path": "utils/__init__.py",
+          "bytes": 0
+        },
+        {
+          "path": "utils/dataset_utils.py",
+          "bytes": 20615
+        },
+        {
+          "path": "utils/degradation_utils.py",
+          "bytes": 2184
+        },
+        {
+          "path": "utils/image_io.py",
+          "bytes": 10873
+        },
+        {
+          "path": "utils/image_utils.py",
+          "bytes": 9364
+        },
+        {
+          "path": "utils/imresize.py",
+          "bytes": 12370
+        },
+        {
+          "path": "utils/loss_utils.py",
+          "bytes": 5301
+        },
+        {
+          "path": "utils/pytorch_ssim/__init__.py",
+          "bytes": 2798
+        },
+        {
+          "path": "utils/schedulers.py",
+          "bytes": 13787
+        },
+        {
+          "path": "utils/val_utils.py",
+          "bytes": 2510
+        }
+      ],
+      "readme_sha256": "35a5b28a7bbc4785329eb8c035f5e5c5a69d8561198a68b499c9a61ea358311a",
+      "readme_urls": [
+        "https://amazingren.github.io/",
+        "https://amazingren.github.io/AnyIR/",
+        "https://arxiv.org/abs/2504.14249",
+        "https://eduardzamfir.github.io",
+        "https://github.com/Amazingren/AnyIR.",
+        "https://github.com/XLearning-SCU/2022-CVPR-AirNet",
+        "https://github.com/va1shn9v/PromptIR",
+        "https://img.shields.io/badge/Project-Page-16a34a.svg",
+        "https://img.shields.io/badge/PyTorch-Lightning-792ee5",
+        "https://img.shields.io/badge/Task-All--in--One%20IR-0ea5e9",
+        "https://img.shields.io/badge/arXiv-2504.14249-b31b1b.svg",
+        "https://liyidi.github.io/",
+        "https://people.ee.ethz.ch/~paudeld/",
+        "https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en",
+        "https://scholar.google.com/citations?user=p9-ohHsAAAAJ&hl=en",
+        "https://scholar.google.com/citations?user=stFCYOAAAAAJ&hl=en",
+        "https://sites.google.com/view/zwwu/accueil",
+        "https://www.informatik.uni-wuerzburg.de/computervision/",
+        "https://yaweili.bitbucket.io/"
+      ],
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "assets": [
+            {
+              "name": "AnyIR_3Deg_dehaze_visual_results.zip",
+              "bytes": 191038038,
+              "url": "https://github.com/Amazingren/AnyIR/releases/download/v1.0.0/AnyIR_3Deg_dehaze_visual_results.zip"
+            },
+            {
+              "name": "AnyIR_3Deg_denoising_visual_results.zip",
+              "bytes": 47770142,
+              "url": "https://github.com/Amazingren/AnyIR/releases/download/v1.0.0/AnyIR_3Deg_denoising_visual_results.zip"
+            },
+            {
+              "name": "AnyIR_3Deg_deraining_visual_results.zip",
+              "bytes": 26790383,
+              "url": "https://github.com/Amazingren/AnyIR/releases/download/v1.0.0/AnyIR_3Deg_deraining_visual_results.zip"
+            }
+          ]
+        }
+      ],
+      "relevant_issues": [
+        {
+          "number": 9,
+          "title": "Requesting release of official reported checkpoints for AnyIR evaluation",
+          "url": "https://github.com/Amazingren/AnyIR/issues/9",
+          "comments": [],
+          "body_sha256": "50e01e7191a0ccf7031f7e8c8f5f413702dd3ac6d78668ed48a8e87c6522259c",
+          "body_characters": 616
+        },
+        {
+          "number": 8,
+          "title": "Request for official pre-trained checkpoints for evaluation",
+          "url": "https://github.com/Amazingren/AnyIR/issues/8",
+          "comments": [],
+          "body_sha256": "1df1f06179c0fb3bbf7cdd5a1746179a8b853dc517ce97d7ca5e405c8aa05ffa",
+          "body_characters": 735
+        },
+        {
+          "number": 7,
+          "title": "Fantastic work! When will the  pretraind models be released?",
+          "url": "https://github.com/Amazingren/AnyIR/issues/7",
+          "comments": [
+            {
+              "author": "Amazingren",
+              "url": "https://github.com/Amazingren/AnyIR/issues/7#issuecomment-4114984824",
+              "body_sha256": "81d655e4e0e6748dd3622a23000f2d607f73958d40637daa49db719d76f587ba",
+              "body_characters": 19
+            }
+          ],
+          "body_sha256": "e9ae120d2d8464b3c998cfd7b03651b99856bfa160d914cf6105b2a1b7a66adf",
+          "body_characters": 60
+        },
+        {
+          "number": 6,
+          "title": "Release AnyIR model checkpoints on Hugging Face",
+          "url": "https://github.com/Amazingren/AnyIR/issues/6",
+          "comments": [],
+          "body_sha256": "8a324c7746cd70e47a7ece768194ab31fde083b647b7524feb1a69c14d0af6c3",
+          "body_characters": 2103
+        },
+        {
+          "number": 5,
+          "title": "Model Release",
+          "url": "https://github.com/Amazingren/AnyIR/issues/5",
+          "comments": [
+            {
+              "author": "Amazingren",
+              "url": "https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3954227786",
+              "body_sha256": "c9371b710633f8b4213295bbae7cd974a3a7a66d0699b9522e864ae87178acbf",
+              "body_characters": 412
+            },
+            {
+              "author": "Max-Bin",
+              "url": "https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3956269178",
+              "body_sha256": "e6663e8221fea002024eebc13e298587a31747e21662aa75f89630d58c9cf13f",
+              "body_characters": 49
+            }
+          ],
+          "body_sha256": "86b8d94d7d7e9ae40c4bedf971397e59bcdcd984eadef0497fec2266c29e065b",
+          "body_characters": 198
+        }
+      ]
+    },
+    {
+      "model": "D3Net-candidate",
+      "repository": "MingC715/D3Net",
+      "metadata_http_ok": true,
+      "default_branch": "main",
+      "pushed_at": "2023-12-11T04:12:56Z",
+      "created_at": "2023-12-11T04:25:10Z",
+      "description": null,
+      "commit": "87a8c2b950578d710628d47b42e7c55379f19c15",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 2732
+        },
+        {
+          "path": "ckpt/README.md",
+          "bytes": 57
+        },
+        {
+          "path": "data/README.md",
+          "bytes": 690
+        },
+        {
+          "path": "images/README.md",
+          "bytes": 179
+        },
+        {
+          "path": "models/arch_part.py",
+          "bytes": 2170
+        },
+        {
+          "path": "models/base_model.py",
+          "bytes": 15013
+        },
+        {
+          "path": "models/gumbel.py",
+          "bytes": 1049
+        },
+        {
+          "path": "models/norm_part.py",
+          "bytes": 1513
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 1664
+        },
+        {
+          "path": "test.py",
+          "bytes": 6070
+        },
+        {
+          "path": "train.py",
+          "bytes": 9421
+        },
+        {
+          "path": "utils/dataloader.py",
+          "bytes": 7937
+        },
+        {
+          "path": "utils/lmdb_data.py",
+          "bytes": 1828
+        },
+        {
+          "path": "utils/metrics.py",
+          "bytes": 4328
+        }
+      ],
+      "readme_sha256": "7b70ffa60c53f68dd3c9403f05785c24ab03c9a027e3e25cc9898b1fa3620bb7",
+      "readme_urls": [
+        "https://daooshee.github.io/BMVC2018website/",
+        "https://docs.conda.io/en/latest/miniconda.html",
+        "https://drive.google.com/file/d/1idKFDkAHJGAFDn1OyXZxsTbOSBx9GS8N/view?usp=sharing",
+        "https://ece.uwaterloo.ca/~k29ma/exploration/",
+        "https://github.com/Anonymous0515/D3Net",
+        "https://github.com/XPixelGroup/BasicSR/tree/master",
+        "https://github.com/raoyongming/HorNet",
+        "https://github.com/yulunzhang/RDN",
+        "https://seungjunnah.github.io/Datasets/gopro",
+        "https://sites.google.com/view/reside-dehaze-datasets/reside-v0",
+        "https://www.anaconda.com/download/#linux",
+        "https://www.icst.pku.edu.cn/struct/Projects/joint_rain_removal.html"
+      ],
+      "releases": [],
+      "relevant_issues": []
+    }
+  ],
+  "http_links": [
+    {
+      "url": "https://arxiv.org/abs/2502.19068",
+      "status": 206,
+      "final_url": "https://arxiv.org/abs/2502.19068",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "41820",
+      "title": "[2502.19068] Dynamic Degradation Decomposition Network for All-in-One Image Restoration",
+      "elapsed_seconds": 1.09,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Djxn_lmiHQxKmAISvwVjHok_Pyvpk9z9/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1Djxn_lmiHQxKmAISvwVjHok_Pyvpk9z9/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "3task_rain.zip - Google Drive",
+      "elapsed_seconds": 1.22,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1V6V4jcnyUeUE_iqF0JDbQsT0Fd4Dm-ee?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/drive/folders/1V6V4jcnyUeUE_iqF0JDbQsT0Fd4Dm-ee?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "AllWeather - Google Drive",
+      "elapsed_seconds": 1.23,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1PZWUX_4-JS7L-GXySRira2vwygdPFpXV/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1PZWUX_4-JS7L-GXySRira2vwygdPFpXV/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "3task_noise15.zip - Google Drive",
+      "elapsed_seconds": 1.27,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1-_Tw-LHJF4vh8fpogKgZx1EQ9MhsJI_f?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/drive/folders/1-_Tw-LHJF4vh8fpogKgZx1EQ9MhsJI_f?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "Derain - Google Drive",
+      "elapsed_seconds": 1.41,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg/view",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "elapsed_seconds": 0.77
+    },
+    {
+      "url": "https://drive.google.com/file/d/1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg/view?usp=drive_link",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "elapsed_seconds": 0.63
+    },
+    {
+      "url": "https://drive.google.com/file/d/1idKFDkAHJGAFDn1OyXZxsTbOSBx9GS8N/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1idKFDkAHJGAFDn1OyXZxsTbOSBx9GS8N/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "BSD400.zip - Google Drive",
+      "elapsed_seconds": 0.64,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1jCBqB3C32OfqyOyfUYYAd7asUisfl_Ox/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1jCBqB3C32OfqyOyfUYYAd7asUisfl_Ox/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "Rain100L.zip - Google Drive",
+      "elapsed_seconds": 0.57,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1YeeWm88cZzpZylffmzGCQISfXg5wDlkT/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1YeeWm88cZzpZylffmzGCQISfXg5wDlkT/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "weatherbench_snow.zip - Google Drive",
+      "elapsed_seconds": 0.93,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1qp8-o8v0kCvDjFZVcvOYzl7vVLDeXZ1a/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1qp8-o8v0kCvDjFZVcvOYzl7vVLDeXZ1a/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "3task_haze.zip - Google Drive",
+      "elapsed_seconds": 0.59,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1qj2RkgTSDnA_1a-jzztvdVd4gavDb-3B/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1qj2RkgTSDnA_1a-jzztvdVd4gavDb-3B/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "SPA.zip - Google Drive",
+      "elapsed_seconds": 0.63,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1te6KZA789jXTW_DlQEAGKsTCoPBucRDg/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1te6KZA789jXTW_DlQEAGKsTCoPBucRDg/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "3task_noise50.zip - Google Drive",
+      "elapsed_seconds": 0.66,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1tfeBnjZX1wIhIFPl6HOzzOKOyo0GdGHl/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1tfeBnjZX1wIhIFPl6HOzzOKOyo0GdGHl/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "allweather.zip - Google Drive",
+      "elapsed_seconds": 0.65,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1vSjVgUgYM77K-lcekgWFtMfmfbmeghap/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1vSjVgUgYM77K-lcekgWFtMfmfbmeghap/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "weatherbench_haze.zip - Google Drive",
+      "elapsed_seconds": 0.81,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1xCEfy8W-nUwvn5eFO5BFSfEWUxTXvFLm/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1xCEfy8W-nUwvn5eFO5BFSfEWUxTXvFLm/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "3task_noise25.zip - Google Drive",
+      "elapsed_seconds": 0.74,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "DSwinIR_Rain100L.pth - Google Drive",
+      "elapsed_seconds": 0.73,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1z11FkQ7rY3AYpQyv3IdNWyD8ZX4PJylK/view?usp=drive_link",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1z11FkQ7rY3AYpQyv3IdNWyD8ZX4PJylK/view?usp=drive_link",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "weatherbench_rain.zip - Google Drive",
+      "elapsed_seconds": 0.66,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view?usp=sharing",
+      "status": 200,
+      "final_url": "https://drive.google.com/file/d/1yQcnuRUepg9NW5DVh3MmBFlA-H1r7y7E/view?usp=sharing",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": null,
+      "title": "DSwinIR_Rain100L.pth - Google Drive",
+      "elapsed_seconds": 0.75,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://drive.usercontent.google.com/download?id=1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg&export=download&confirm=t",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "elapsed_seconds": 0.45
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=jiachenjiang",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/models?author=jiachenjiang",
+      "content_type": "application/json; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "1928",
+      "elapsed_seconds": 0.3,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://huggingface.co/api/collections/jiachenjiang/cat-air-6703f63c41373954c1f36aa0",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/collections/jiachenjiang/cat-air-6703f63c41373954c1f36aa0",
+      "content_type": "application/json; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "624",
+      "elapsed_seconds": 0.33,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://huggingface.co/api/spaces/jiachenjiang/Cat-AIR",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/spaces/jiachenjiang/Cat-AIR",
+      "content_type": "application/json; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "2722",
+      "elapsed_seconds": 0.31,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s10489-024-06226-y",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1007/s10489-024-06226-y",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "3038",
+      "title": "Client Challenge",
+      "elapsed_seconds": 0.28,
+      "response_contains_checkpoint_bytes": false
+    },
+    {
+      "url": "https://kongwanbianjinyu.github.io/Cat-AIR/",
+      "status": 206,
+      "final_url": "https://kongwanbianjinyu.github.io/Cat-AIR/",
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "content_length": "50505",
+      "title": "CART · Learning Where and What to Restore for Composite Image Restoration (NeurIPS 2026)",
+      "elapsed_seconds": 0.51,
+      "response_contains_checkpoint_bytes": false
+    }
+  ],
+  "huggingface_searches": [
+    {
+      "query": "RamIR",
+      "kind": "models",
+      "ids": [
+        "Ramiro195/Ramigaspa",
+        "Rami/results",
+        "Ramirex/dino",
+        "avalentina1-ramirez/taxi",
+        "newmanbb/distilroberta-base-mrpc-glue-jhon-ramirez",
+        "newmanbb/distilroberta-base-mrpc-glue-jhon-ramirez-nuevo",
+        "Ramirezkine/CarlosMaslaton",
+        "leomc1323/RamirezSTW",
+        "rnicor/clasificacion-DBpedia-ruben-ramirez",
+        "plaguecure/Ramirez",
+        "Ramiris/Fanny",
+        "professionalballer440/Ramirez",
+        "agusroccohd/ramiro-marra",
+        "agusroccohd/ramiromarra",
+        "ramij01/Ramiro",
+        "ramirces/intel-image-classification",
+        "ramirces/blindnessdataset",
+        "ramirces/mbart-neutralization",
+        "ramirces/clasificador-dair-ai-emotion",
+        "ramirces/anomalydataset",
+        "ramirces/anomalydetectiondataset",
+        "ramirces/anomalydetectiondataset1",
+        "aquillesdaamizade/Tater-Ramirez-Humphrey",
+        "aquillesdaamizade/Nellie-Ramirez-Humphrey",
+        "JFernandoGRE/bert_mlm_SANCHEZ_RAMIREZ_JORGE_LUIS",
+        "JFernandoGRE/bert_mlm_JORGE_LUIS_SANCHEZ_RAMIREZ",
+        "impossiblecommute/Ava_Ramirez",
+        "impossiblecommute/Evelyn_Ramirez",
+        "impossiblecommute/Michael_Ramirez",
+        "Ramir0/oma-lora",
+        "RamiroHoqui/SDLX-Realism",
+        "BEA-ramirez/Mobilnet",
+        "Ramirospy1/herrero",
+        "Ramirospy1/Da_nt_e_v1",
+        "Ramires4271488/Kostya_flux",
+        "Ramiro87/Mmm",
+        "ramiro000/llll",
+        "RamiroHoqui/Loras-pod-comunitaria",
+        "RamiroHoqui/daio.lora",
+        "Ramirez25/rr25",
+        "RamireddyGujjula/_fineTune_nutrient_base",
+        "LHRuig/ramirolozanosx",
+        "RamiroHoqui/safari",
+        "Ramiro93/Nome",
+        "RamiroHoqui/migracion-loras-comunitaria.28-4",
+        "Andre019/Ramiro",
+        "Ramiro81/Lambert",
+        "Ramirez12345/cartoon",
+        "ramirjf/medgemma-4b-it-sft-lora-crc100k",
+        "RamiroHoqui/font-rizadas",
+        "ramirjf/medgemma-4b-it-sft-lora-crc100k-lightning",
+        "RamiroVS95/valeria",
+        "RamiroHoqui/pod-premium-24.6.25",
+        "RamiroHoqui/index",
+        "Staubsaugerbeutl/Mia_ramirez",
+        "RamiroHoqui/Bancolombia-Font",
+        "RAMIRAY/TOKANTRANO",
+        "Ramiro26/20web26",
+        "VHRamirez/victor-ramirez-7b-lora",
+        "ramiroc3/tds-bert-pos-ewt",
+        "amber-ramirez/quick-retrieval",
+        "ramirezbr/matching-ablation",
+        "Ramirezaust/generation-exp73",
+        "Ramirocruz12/Qwen"
+      ]
+    },
+    {
+      "query": "RamIR",
+      "kind": "spaces",
+      "ids": [
+        "RamiReddy/MyGenAI",
+        "Ramiroqj/Chatbot",
+        "ramirces/Practica1",
+        "ramirjf/foodvisiontest",
+        "javier-ramirez/Space1",
+        "javier-ramirez/Football_classifier",
+        "javier-ramirez/Sport_Classifier",
+        "ramirjf/FlowerClassifier",
+        "ramirces/TrabajoAP",
+        "RamiroLC/minimal",
+        "RamiroInsunza/distilbert-distilbert-base-uncased-finetuned-sst-2-english",
+        "ramiropm/credit_score_classifier",
+        "ramiropm/recipe_traffic_classifier",
+        "juanm-ramirez90/F",
+        "ramiropm/detector_neumonia",
+        "Ramiropro/openai-whisper-large-v3-turbo",
+        "Ramiropro/black-forest-labs-FLUX.1-schnell",
+        "javier-ramirez/TFG_Javier_Ramirez",
+        "ramirogianni11/Dproxy",
+        "Manuela-ramirez/Curso",
+        "Manuela-ramirez/Ejercicios-neurologicos",
+        "ramiro-l/First_agent_template",
+        "RamiroE/SuperKartAPI",
+        "RamiroE/SuperKartStrem",
+        "RamiroE/SKAPI",
+        "ramiroalvfer/catering_service_tool",
+        "ramirezgui/undefined",
+        "Ramiron/stock-os-quantum-trading-nexus",
+        "RamirezC33/Labo4",
+        "FelixFahne/Annotation_Ramirez",
+        "mohamedZ34545/rami-retro-windows-98-rummy-revolution",
+        "mohamedZ34545/rami-royale-tunisian-card-conquest",
+        "ramirosolis/ai",
+        "RamiroPadi/First_agent_template",
+        "RamiroPadi/AlfredAgent-unit2",
+        "ramireddysai/StudyAssistant",
+        "RamiroMaila/control-calidad-embotelladora",
+        "Ramireddy-ai/transit-ai",
+        "Ramireddy-ai/transitlyiq",
+        "RamirMX/RVC_HFv2",
+        "RamiroWilliams/google-gemma-4-31B-it",
+        "ramiro11/deepsite-project-r4f1v",
+        "Ramirobilliani/unlp-traductorado-rag",
+        "ramirovi/clasificador-resenas-audio",
+        "RamirezJuan/estomas-papa-criolla",
+        "ramireddyg/VoiceSpace"
+      ]
+    },
+    {
+      "query": "D3Net",
+      "kind": "models",
+      "ids": [
+        "subatomicseer/D3Net"
+      ]
+    },
+    {
+      "query": "D3Net",
+      "kind": "spaces",
+      "ids": []
+    },
+    {
+      "query": "DSwinIR",
+      "kind": "models",
+      "ids": []
+    },
+    {
+      "query": "DSwinIR",
+      "kind": "spaces",
+      "ids": []
+    },
+    {
+      "query": "AnyIR",
+      "kind": "models",
+      "ids": []
+    },
+    {
+      "query": "AnyIR",
+      "kind": "spaces",
+      "ids": []
+    },
+    {
+      "query": "CyclicPrompt",
+      "kind": "models",
+      "ids": []
+    },
+    {
+      "query": "CyclicPrompt",
+      "kind": "spaces",
+      "ids": []
+    },
+    {
+      "query": "Cat-AIR",
+      "kind": "models",
+      "ids": [
+        "AiresPucrs/cats-vs-dogs",
+        "Pkhanh1811/vietnam-air-quality-catboost"
+      ]
+    },
+    {
+      "query": "Cat-AIR",
+      "kind": "spaces",
+      "ids": [
+        "jiachenjiang/Cat-AIR"
+      ]
+    },
+    {
+      "query": "CART",
+      "kind": "models",
+      "ids": [
+        "strangerzonehf/Ghibli-Flux-Cartoon-LoRA",
+        "stablediffusionapi/disney-pixar-cartoon",
+        "prithivMLmods/MiniMax-H3-Rough-2D-Cartoon-Illustration",
+        "StarpowerTechnology/WVY-Cartoon-14m",
+        "Bee-Garbs/DialoGPT-cartman-small",
+        "Bee-Garbs/DialoGPT-real-cartman-small",
+        "CM-CA/Cartman",
+        "CM-CA/DialoGPT-small-cartman",
+        "CodeDanCode/CartmenBot",
+        "Soapsy/DialoGPT-mid-cartman",
+        "Soapsy/DialoGPT-small-cartman",
+        "ThomasSimonini/demo-hf-CartPole-v1",
+        "bensuydam/CartmanBot",
+        "keras-io/ppo-cartpole",
+        "mrm8488/ppo-CartPole-v1",
+        "pierrerappolt/cart",
+        "sb3/demo-hf-CartPole-v1",
+        "nabin19677/Cartman",
+        "nabin19677/DialoGPT-small-cartman",
+        "nabin19677/small-cartman",
+        "TestSB3/ppo-CartPole-v1",
+        "Oxies/CartPole_v1_DQN_gym",
+        "jachansantiago/CartPole-v0",
+        "epsil/CartPole-v1",
+        "carterprince/distilbert-base-uncased-finetuned-squad",
+        "meln1k/ppo-CartPole-v1",
+        "FumaNet/TEST1PPO-CartPole-v1",
+        "fabiochiu/ppo-CartPole-v1",
+        "sb3/ppo-CartPole-v1",
+        "rongina/DialoGPT-medium-cartman",
+        "rongina/DialoGPT-small-cartman",
+        "comodoro/ppo-CartPole-v1",
+        "sb3/ppo_lstm-CartPoleNoVel-v1",
+        "sb3/a2c-CartPole-v1",
+        "sb3/trpo-CartPole-v1",
+        "sb3/qrdqn-CartPole-v1",
+        "sb3/ars-CartPole-v1",
+        "sb3/dqn-CartPole-v1",
+        "ubiqtuitin/PPO_CartPole-v1",
+        "epsil/dqn-s2-CartPole-v1",
+        "Carteraravera/Ladygaga",
+        "Carteraravera/Jvibi",
+        "ernestumorga/ppo-seals-CartPole-v0",
+        "ThomasSimonini/Reinforce-CartPole",
+        "osanseviero/Reinforce-CartPole",
+        "devetle/Reinforce-CartPole-v1",
+        "epsil/Reinforce-cartpole",
+        "trtd56/Reinforce-cartpole-v1",
+        "coledie/reinforce-CartPole-v1",
+        "a-doering/Reinforce-CartPole-v1",
+        "Guillaume63/Reinforce-cartpole",
+        "Guillaume63/Reinforce-cartpolev1",
+        "Forkits/Reinforce-CartPole",
+        "huggingtweets/carterhiggins",
+        "mmazuecos/Reinforce-CartPole-v1",
+        "igpaub/Reinforce-Cartpole-v1",
+        "Guillaume63/Reinforce-cartpole_v1",
+        "ramonzaca/Reinforce-CartPole-v1",
+        "liuxuefei01/CartPole",
+        "AdiKompella/Reinforce-CartPole",
+        "ianspektor/reinforce-CartPole-v1",
+        "sun1638650145/Reinforce-CartPole-v1",
+        "meln1k/Reinforce-CartPole-v1",
+        "bothrajat/CartPole",
+        "auriolar/Reinformce-CartPole-v1",
+        "dbarbedillo/Reinforce-CartPole-v1",
+        "Al020198zee/ppo-CartPole-v1",
+        "masterdezign/reinforce-CartPole-v1",
+        "jsalvatier/Reinforce-cartpole1",
+        "croumegous/Reinforce-CartPole-v1",
+        "Chris1/reinforce-cartpole",
+        "heriopaz/Reinforce-CartPole-v1",
+        "jianzhnie/Reinforce-CartPole-v1",
+        "dbauer/Reinforce-Cartpole-v1",
+        "Dugerij/Reinforce-cartpoleModel",
+        "QuickSilver007/Reinforce-CartPole-v1",
+        "reachrkr/Cartpole-v1",
+        "reachrkr/Reinforce-Cartpole-v1",
+        "th1s1s1t/Reinforce-cartbole-v1",
+        "spacestar1705/Reinforce-CartPole-v1",
+        "Saraswati/Reinforce-CartPole8",
+        "Saraswati/Reinforce-CartPole_v1",
+        "Saraswati/Reinforce-CartPole-v1",
+        "Saraswati/Reinforce-CartPole_policy",
+        "Saraswati/ppo-CartPole-v2",
+        "Saraswati/Reinforce-CartPole-v2",
+        "carted-nlp/categorization-finetuned-20220721-164940-pruned-20220803-123018",
+        "carted-nlp/categorization-finetuned-20220721-164940-pruned-20220803-184651",
+        "Saraswati/dqn-cartpole-v1",
+        "Saraswati/Reinforce-CartPole-Test",
+        "Saraswati/ppo-CartPole-v1",
+        "trtd56/ppo-CartPole",
+        "abcp4/a2c-CartPole-v1",
+        "btsas/Reinforce-cartpole",
+        "BekirTaha/Reinforce-CartPole-v1",
+        "carted-nlp/categorization-finetuned-20220721-164940-distilled-20220810-123313",
+        "carted-nlp/categorization-finetuned-20220721-164940-distilled-20220810-185342",
+        "alefarasin/Reinforce-CartPole-v1",
+        "carted-nlp/categorization-finetuned-20220721-164940-distilled-20220811-013354",
+        "carted-nlp/categorization-finetuned-20220721-164940-distilled-20220811-074207"
+      ]
+    },
+    {
+      "query": "CART",
+      "kind": "spaces",
+      "ids": [
+        "alexsoleg/cartnet-demo",
+        "abhilash1910/CartoonGAN",
+        "hylee/White-box-Cartoonization",
+        "hughustla/car-type-spotter",
+        "sanzgiri/cartoonify",
+        "Himanshi/Face-Cartoonify-for-Video-Call-Privacy",
+        "fschwartzer/CartolaFC",
+        "sinisha/car_truck_classifier",
+        "sayakpaul/cartoonizer-demo-onnx",
+        "arunslb123/car_tutorial",
+        "DarkerT/White-box-Cartoonization",
+        "Yukki-Yui/White-box-Cartoonization",
+        "carterw/evolutionary-playlist-builder",
+        "cartoon18/computing",
+        "tanishka/cartoonify",
+        "Dhanushabi/disney_cartoonify",
+        "niaoquan/White-box-Cartoonization",
+        "aaabbbs/White-box-Cartoonization",
+        "hc-ACE/White-box-Cartoonization",
+        "chenyongju/White-box-Cartoonization",
+        "YunMu233/White-box-Cartoonization",
+        "shibeihan1928/White-box-Cartoonization",
+        "nivere/White-box-Cartoonization",
+        "GammaAlpha/White-box-Cartoonization",
+        "zhuwx/White-box-Cartoonization",
+        "youqida/White-box-Cartoonization",
+        "Tivat/White-box-Cartoonization",
+        "ke666/White-box-Cartoonization",
+        "lonelyxm/White-box-Cartoonization",
+        "MarchTom/White-box-Cartoonization",
+        "xiaye/White-box-Cartoonization",
+        "weimc/White-box-Cartoonization",
+        "windoge/White-box-Cartoonization",
+        "neigui/White-box-Cartoonization",
+        "socialxy/White-box-Cartoonization",
+        "HUtutu1/White-box-Cartoonization",
+        "konol/White-box-Cartoonization",
+        "tgldz/White-box-Cartoonization",
+        "FOLINK/White-box-Cartoonization",
+        "xiaochu/White-box-Cartoonization",
+        "FOLINK/White-box-Cartoonization1",
+        "a3215531/White-box-Cartoonization",
+        "TYCT/White-box-Cartoonization",
+        "Skydied404/White-box-Cartoonization",
+        "zhenkotone/White-box-Cartoonization",
+        "SkinnyLi/White-box-Cartoonization",
+        "QINGFNEG/White-box-Cartoonization",
+        "youyang/White-box-Cartoonization",
+        "GouDiya/White-box-Cartoonization",
+        "lemon7/White-box-Cartoonization",
+        "yoousa/White-box-Cartoonization",
+        "evsiwbak/White-box-Cartoonization",
+        "banbang/White-box-Cartoonization",
+        "gouse/White-box-Cartoonization",
+        "shuer/White-box-Cartoonization",
+        "nahida5555/White-box-Cartoonization",
+        "QianFeng/White-box-Cartoonization",
+        "QianFengAL/White-box-Cartoonization",
+        "QianFeng/White-box-Cartoonization2308",
+        "xiaozhong/White-box-Cartoonization",
+        "NAHIDAYO/White-box-Cartoonization",
+        "lonelyxx/White-box-Cartoonization",
+        "luosi/White-box-Cartoonization",
+        "sushuo/White-box-Cartoonization",
+        "NNDM/White-box-Cartoonization",
+        "anzoutian/White-box-Cartoonization",
+        "NNDM/White-box-Cartoonizatio",
+        "NNDM/White-box-Cartoonizationa",
+        "NNDM/White-box-Cartoonizations",
+        "NNDM/White-box-Cartooniz",
+        "shmily1431/White-box-Cartoonization",
+        "Bek20020215/White-box-Cartoonization",
+        "aixin/White-box-Cartoonization",
+        "zfz/White-box-Cartoonization",
+        "yanling/White-box-Cartoonization",
+        "bsyjq/White-box-Cartoonization",
+        "LynnForever/White-box-Cartoonization",
+        "Zhenjun/White-box-Cartoonization",
+        "aingxing/White-box-Cartoonization",
+        "4-stars/White-box-Cartoonization",
+        "gggh/White-box-Cartoonization",
+        "qlkju/White-box-Cartoonization",
+        "firechip/White-box-Cartoonization",
+        "idera/White-box-Cartoonization",
+        "chenhuomo/White-box-Cartoonization",
+        "Yink/White-box-Cartoonization",
+        "CVFDC/White-box-Cartoonization",
+        "babyQbaby/White-box-Cartoonization",
+        "LemonJelly/White-box-Cartoonization",
+        "MINAMONI/White-box-Cartoonization",
+        "uisjqo/White-box-Cartoonization",
+        "nimamade123/White-box-Cartoonization",
+        "aoxuhong/White-box-Cartoonization",
+        "ussrcccp/White-box-Cartoonization",
+        "azapi/White-box-Cartoonization",
+        "Qianm/White-box-Cartoonization",
+        "yuanmochu/White-box-Cartoonization",
+        "qiqi001/White-box-Cartoonization",
+        "Royalover/White-box-Cartoonization",
+        "Chaer/White-box-Cartoonization"
+      ]
+    }
+  ],
+  "http_note": "An HTML preview is not checkpoint bytes. A 200 preview can describe a real downloadable file; filenames, archive contents and complete-download hashes are verified separately.",
+  "additional_redirects": [
+    {
+      "url": "https://github.com/codeshop715/D3Net",
+      "resolved_repository": "MingC715/D3Net",
+      "note": "Same repository, not an additional checkpoint source."
+    }
+  ]
+}

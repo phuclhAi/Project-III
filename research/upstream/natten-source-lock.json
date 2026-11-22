@@ -1,0 +1,9 @@
+{
+  "repository": "SHI-Labs/NATTEN",
+  "tag": "v0.17.1",
+  "commit": "15db9310c28932c8d39e92193fd155a338190f4f",
+  "source_url": "https://api.github.com/repos/SHI-Labs/NATTEN/tarball/15db9310c28932c8d39e92193fd155a338190f4f",
+  "archive_sha256": "0e5d99b2db25d41933a381c7c8db3888129ca66443c065f7caf43ebb8a1aef9d",
+  "purpose": "Build official CPU kernels as PyTorch reference; not a mobile dummy or replacement attention",
+  "author_environment_confirmation": "https://github.com/Aitical/DSwinIR/issues/6"
+}

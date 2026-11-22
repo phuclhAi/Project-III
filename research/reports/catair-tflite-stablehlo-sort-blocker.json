@@ -1,0 +1,147 @@
+{
+  "model": "Cat-AIR official HF EMA demo",
+  "table_iii_5d_checkpoint_verified": false,
+  "status": "blocked_export",
+  "mode": "CPU seed 0 stochastic inference, public demo mirror padding; tensor routing with dense attention",
+  "adaptation_tests": [
+    {
+      "sample": 0,
+      "mae": 5.222439725116601e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 4.588552471318508e-08,
+      "max_abs_error": 3.5762786865234375e-07,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 9.266841516364366e-09,
+      "max_abs_error": 5.681067705154419e-08,
+      "passed": true
+    }
+  ],
+  "parity_tests": [],
+  "source_sha256": "58d47c1efeac0fa55fd69519e626c2c82958444a624e5bf24d190040389bc324",
+  "checkpoint_sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+  "parameters": 33300711,
+  "relative_logits_rewrite_errors": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "conversion_seconds": 1258.018174245,
+  "error_type": "ValueError",
+  "error": "Didn't find op for builtin opcode 'STABLEHLO_SORT' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model?\nRegistration failed.\n"
+}

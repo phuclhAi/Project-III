@@ -1,0 +1,109 @@
+{
+  "tflite_sha256": "ded220d2e85f9dad2c1ececca631f93012da73e77a6f57a50ffaeefb965d3455",
+  "sources": [
+    {
+      "task": "noise",
+      "filename": "noisy_0000.png",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/test_images/noisy_0000.png",
+      "sha256": "befbfc596f1bb10c37e51cd7d8504c1d1b67c2b1db50a935029d95efdbacb932"
+    },
+    {
+      "task": "rain",
+      "filename": "rain-001.png",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/test_images/rain-001.png",
+      "sha256": "0967b696b692f3fe87855d352dbfcfca2d359e40791c8678ef05a8ac03c178e8"
+    },
+    {
+      "task": "haze",
+      "filename": "hazy-01.jpg",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/test_images/hazy-01.jpg",
+      "sha256": "fe92fccd590a6a354d8e526b0bfbb241fd5f26118ba1df96a213c3c9dc28929a"
+    },
+    {
+      "task": "blur",
+      "filename": "blur1.png",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/test_images/blur1.png",
+      "sha256": "f0a67b09691487649b9c1fcb0741bad2c938a9bc80e262a39396b7a110ebc29d"
+    },
+    {
+      "task": "low_light",
+      "filename": "lowlight1.png",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/resolve/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0/test_images/lowlight1.png",
+      "sha256": "7cf9d3f9ac01336c6249afd2ea5389e6bf588df7f27eb3cf5124e6f0394e30b6"
+    }
+  ],
+  "tests": [
+    {
+      "task": "noise",
+      "backend": "xnnpack",
+      "mae": 7.126644050003961e-05,
+      "max_abs_error": 0.01097404956817627,
+      "passed": false
+    },
+    {
+      "task": "rain",
+      "backend": "xnnpack",
+      "mae": 4.131640889681876e-05,
+      "max_abs_error": 0.01327100396156311,
+      "passed": false
+    },
+    {
+      "task": "haze",
+      "backend": "xnnpack",
+      "mae": 0.00017729017417877913,
+      "max_abs_error": 0.01411747932434082,
+      "passed": false
+    },
+    {
+      "task": "blur",
+      "backend": "xnnpack",
+      "mae": 6.395321543095633e-05,
+      "max_abs_error": 0.003920331597328186,
+      "passed": false
+    },
+    {
+      "task": "low_light",
+      "backend": "xnnpack",
+      "mae": 0.0005942157004028559,
+      "max_abs_error": 0.007219575345516205,
+      "passed": false
+    },
+    {
+      "task": "noise",
+      "backend": "builtin",
+      "mae": 7.124553667381406e-05,
+      "max_abs_error": 0.010973930358886719,
+      "passed": false
+    },
+    {
+      "task": "rain",
+      "backend": "builtin",
+      "mae": 4.131673267693259e-05,
+      "max_abs_error": 0.013270825147628784,
+      "passed": false
+    },
+    {
+      "task": "haze",
+      "backend": "builtin",
+      "mae": 0.0001772856921888888,
+      "max_abs_error": 0.01411736011505127,
+      "passed": false
+    },
+    {
+      "task": "blur",
+      "backend": "builtin",
+      "mae": 6.395438686013222e-05,
+      "max_abs_error": 0.003920368850231171,
+      "passed": false
+    },
+    {
+      "task": "low_light",
+      "backend": "builtin",
+      "mae": 0.0005942303687334061,
+      "max_abs_error": 0.007219575345516205,
+      "passed": false
+    }
+  ],
+  "preprocessing": "RGB center square crop, bilinear resize 128x128; original public-demo mirror padding and CPU seed 0",
+  "scope": "Runtime parity only, not PSNR/SSIM or reproduction of the Table III checkpoint."
+}

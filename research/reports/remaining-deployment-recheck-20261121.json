@@ -1,0 +1,74 @@
+{
+  "checked_on": "2026-11-21",
+  "previously_verified_on_galaxy_a31": ["MIRAGE Small 5D", "BaryIR 5D", "VLU-Net 5D", "DFPIR 5D"],
+  "scope": "Recheck the six remaining models, including repository trees/releases/issues, official Drive links, small public fork networks and Hugging Face search candidates. Search is evidence of what was found, not proof that no private/unindexed release exists.",
+  "models": [
+    {
+      "model": "RamIR",
+      "source": "https://link.springer.com/article/10.1007/s10489-024-06226-y",
+      "status": "missing_verified_source_and_checkpoint",
+      "reason": "Publisher page and survey identify the paper but do not provide a verified code/checkpoint link. Public name searches include unrelated people/projects; none has established author/model provenance.",
+      "required_next_input": "An author-provided repository and trained checkpoint, plus any vision-language dependency weights."
+    },
+    {
+      "model": "D3Net",
+      "source": "https://github.com/MingC715/D3Net",
+      "commit": "87a8c2b950578d710628d47b42e7c55379f19c15",
+      "status": "matching_title_code_found_checkpoint_missing",
+      "reason": "The repository matching the restoration paper title contains training/testing/model code; ckpt contains only a 57-byte README. No released weights found. codeshop715/D3Net redirects to this repository; README clone origin Anonymous0515/D3Net returns 404. Repository authorship is not independently verified.",
+      "excluded_candidates": ["subatomicseer/D3Net: audio vocals model", "gmsjzyq123/D3Net: hyperspectral classification", "juncheolShin/DLP-D3NET-SIDL: student adaptation to dirty-lens images, not the original five-task checkpoint"],
+      "required_next_input": "The original paper's trained restoration checkpoint and matching configuration.",
+      "additional_conversion_work_visible_in_candidate_code": "models/base_model.py forward copies x to CPU NumPy and runs NumPy FFT preprocessing. Even after weights are supplied, this path must be expressed as exportable tensor operations and numerically checked."
+    },
+    {
+      "model": "AnyIR",
+      "source": "https://github.com/Amazingren/AnyIR",
+      "status": "official_checkpoint_not_found",
+      "reason": "README Ckpts release remains unchecked. Author issue #5 distinguishes code release from future checkpoint release; later issues request weights. Repository releases, the public fork and matching Hugging Face candidates did not supply verified weights.",
+      "author_statement": "https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3954227786",
+      "required_next_input": "Official trained checkpoint. FFT operator conversion must then be evaluated; GPU access alone cannot supply missing weights."
+    },
+    {
+      "model": "CyclicPrompt",
+      "source": "https://github.com/RongxinL/CyclicPrompt",
+      "status": "official_checkpoint_link_http_404",
+      "viewer": "https://drive.google.com/file/d/1S7RLqnwhNG1cdwvDmAyrsbWaQ1F57XOg/view",
+      "viewer_http_status": 404,
+      "direct_download_http_status": 404,
+      "reason": "Both Drive viewer and direct-download request return 404. Issue #6 reports the same broken link; the public fork adds no checkpoint. README lists five-task datasets, but available YAMLs are all-weather, so a recovered checkpoint still needs setting verification.",
+      "issue": "https://github.com/RongxinL/CyclicPrompt/issues/6",
+      "required_next_input": "A working author checkpoint link and its exact setting."
+    },
+    {
+      "model": "Cat-AIR",
+      "source": "https://huggingface.co/spaces/jiachenjiang/Cat-AIR/tree/a80057a7811dd2f73c9531d23b2e8c0b7e805ff0",
+      "status": "runs_on_android_but_native_parity_failed",
+      "checkpoint_sha256": "1586ac517148dc24dd1588af6aa11205f8628253c4b7719211bd7af6568fb325",
+      "reason": "Static tensor routing and relative-logit gather rewrites pass three PyTorch adaptation checks, including zeros. Export produces STABLEHLO_SORT unsupported by the installed LiteRT runtime. Replacing sorts with TOPK_V2 allows execution, but discrete window choices differ: all three synthetic and five author-image checks exceed parity bounds on both PC CPU backends. The real Galaxy A31 run also fails; this is not an approved deployment.",
+      "portable_tflite_sha256": "ded220d2e85f9dad2c1ececca631f93012da73e77a6f57a50ffaeefb965d3455",
+      "android_mean_inference_ms": 23621.33466666667,
+      "android_golden_mae": 0.0006605,
+      "android_golden_max_abs_error": 0.0111896,
+      "failed_pack_hidden_from_normal_picker": true,
+      "device_report": "catair-galaxy-a31-diagnostic.json",
+      "scope_limit": "Author's public EMA demo checkpoint; exact Table III five-task checkpoint identity not independently verified."
+    },
+    {
+      "model": "DSwinIR",
+      "source": "https://github.com/Aitical/DSwinIR",
+      "status": "single_rain_converted_pc_passed_pending_android_test",
+      "checkpoint_sha256": "02ab7327c7f6f11d0db0f5c657c31d59e1f6f4e6791bb77c6d52fbc214666645",
+      "reason": "The downloadable checkpoint is single-task Rain100L; the other official result links contain PNG images, not trained weights. Official NATTEN 0.17.1 CPU kernels were built, mobile neighborhood ops and three full-network cases pass native parity, and reflect padding to a multiple of 16 matches the author's published output within PNG comparison tolerance. TFLite passes all three PC checks. The Android bundle was verified and copied to the A31 Download folder; importing and physical testing still require the phone to be unlocked.",
+      "tflite_sha256": "2eb942c3bcd367ef825eefda2d5a71f177923dbbce0d554ef73dbe4cb8acc07e",
+      "bundle_sha256": "fe6a2d44bc14090f2d85f44e607f77ce31f00246462df27e6ffb7c89a83db073",
+      "pc_report": "dswinir_single_rain_128_fp32.json",
+      "scope_limit": "Rain100L-only trial is distinct from the missing Table III five-task checkpoint."
+    }
+  ],
+  "evidence": [
+    "../upstream/remaining-links-recheck-20261121.json",
+    "../upstream/remaining-fork-check-20261121.json",
+    "../upstream/dswinir-author-benchmark-pair.json",
+    "../upstream/natten-source-lock.json"
+  ]
+}

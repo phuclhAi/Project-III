@@ -1,0 +1,23 @@
+{
+  "model": "Cat-AIR public EMA demo, CPU seed 0",
+  "status": "diagnostic_completed",
+  "pc_parity_passed": false,
+  "android_golden_parity_passed": false,
+  "hidden_from_normal_model_picker_after_test": true,
+  "hidden_directory": "rejected_pack_5cfdd3d15382083d",
+  "android_run": {
+    "timestamp_ms": "1795279041336",
+    "device": "samsung SM-A315G",
+    "android": "12",
+    "model": "pack_5cfdd3d15382083d/catair_UNVERIFIED_demo_seed0_128.tflite",
+    "sha256": "ded220d2e85f9dad2c1ececca631f93012da73e77a6f57a50ffaeefb965d3455",
+    "input_size": "128",
+    "threads": "4",
+    "run1_ms": "23628.122",
+    "run2_ms": "23630.090",
+    "run3_ms": "23605.792",
+    "app_pss_kb": "742463",
+    "parity": " Backend=XNNPACK CPU Golden MAE=0.0006605, max=0.0111896, FAIL"
+  },
+  "scope": "Portable sort experiment. Do not count as verified deployment; inspect actual golden PASS/FAIL."
+}

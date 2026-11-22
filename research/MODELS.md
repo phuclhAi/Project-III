@@ -9,21 +9,35 @@ kiến trúc hoặc cấu hình so với bản 2025; cần giữ commit/checkpoi
 | Mô hình | Nguồn tác giả | Trọng số đã xác minh | Tình trạng / việc cần làm |
 |---|---|---|---|
 | RamIR [241] | [Bài gốc, Applied Intelligence](https://link.springer.com/article/10.1007/s10489-024-06226-y) | Chưa tìm thấy liên kết công khai | Chưa tìm thấy repo chính thức từ bài, survey và tìm theo tên/tác giả. Cần tác giả/thầy cung cấp repo/checkpoint; chưa thể chuyển. Mamba thường cần kiểm tra selective scan, nhưng chưa có code RamIR để kết luận toán tử cụ thể. |
-| D³Net [248] | [Bài gốc arXiv:2502.19068](https://arxiv.org/abs/2502.19068) | Chưa tìm thấy liên kết công khai | Chưa tìm thấy repo chính thức. Tránh các D3Net về âm thanh, depth hoặc saliency có tên giống nhau. Chưa thể chuyển. |
-| Cat-AIR [206] | [GitHub/trang dự án](https://github.com/kongwanbianjinyu/Cat-AIR), [demo tác giả](https://huggingface.co/spaces/jiachenjiang/Cat-AIR/tree/main) | Đã tải checkpoint EMA của demo, 535.261.296 byte | Nạp strict và chạy PyTorch thành công (33.300.711 tham số). Export gốc vướng số cửa sổ phụ thuộc nội dung ảnh. Đã thử routing dạng tensor, giữ noise Gumbel theo seed CPU 0 và padding demo: 2 mẫu khớp, nhưng ảnh zero lệch max **0,0043401** ngay trên PyTorch. Bản thử bị chặn trước khi export, chưa đưa vào APK; xem `reports/catair-dense-probe.json`. Chưa xác nhận checkpoint demo trùng setting 5 tác vụ Bảng III. |
-| DSwinIR [242] | [Aitical/DSwinIR](https://github.com/Aitical/DSwinIR) | Đã tải checkpoint **single-task Rain100L**, 180.648.094 byte | README có kết quả 3 tác vụ và weather, nhưng liên kết pretrained rõ ràng hiện là single-task. Không được dùng bản Rain100L để tuyên bố kết quả 5 tác vụ. Code phụ thuộc `natten` và `basicsr.archs.arch_util` còn thiếu trong snapshot; cần bổ sung và xử lý attention/grid sampling trước export. |
+| D³Net [248] | [Bài gốc arXiv:2502.19068](https://arxiv.org/abs/2502.19068), [repo cùng tên bài](https://github.com/MingC715/D3Net) | Repo có code nhưng chưa có checkpoint | Kiểm tra lại ngày 21/11 tìm thấy repo `MingC715/D3Net`, commit `87a8c2b950578d710628d47b42e7c55379f19c15`; nguồn cũ `codeshop715/D3Net` chuyển hướng về đây. Thư mục `ckpt` chỉ có README, không có trọng số/release. README dẫn nguồn `Anonymous0515/D3Net` hiện trả 404; chưa xác minh độc lập chủ repo là tác giả paper. Không dùng D3Net âm thanh/HSI hoặc checkpoint tự huấn luyện cho tác vụ khác để thay thế. |
+| Cat-AIR [206] | [GitHub/trang dự án](https://github.com/kongwanbianjinyu/Cat-AIR), [demo tác giả](https://huggingface.co/spaces/jiachenjiang/Cat-AIR/tree/main) | Đã tải checkpoint EMA của demo, 535.261.296 byte | **Đã cài/chạy thử TFLite trên A31 nhưng FAIL đối chiếu**, chưa tính là hoàn tất. Bản PyTorch điều chỉnh đã khớp 3/3 mẫu, kể cả zero; TFLite gốc vướng `STABLEHLO_SORT`. Bản đổi sang `TOPK_V2` chạy được nhưng chọn khác một số cửa sổ: PC cả 3 mẫu tổng hợp và 5 ảnh tác giả đều vượt ngưỡng ở cả 2 backend. A31 khoảng **23,62 giây/ảnh**, max golden **0,0111896**, MAE **0,0006605**. Gói UNVERIFIED được ẩn khỏi danh sách thường sau phép thử. Xem `reports/catair-galaxy-a31-diagnostic.json`. Chưa xác nhận checkpoint demo trùng setting Bảng III. |
+| DSwinIR [242] | [Aitical/DSwinIR](https://github.com/Aitical/DSwinIR) | Đã tải checkpoint **single-task Rain100L**, 180.648.094 byte | **Đã chuyển TFLite và PASS 3/3 mẫu trên PC; đang chờ kiểm tra A31.** Nạp strict 22.481.868 tham số. Đã dựng NATTEN 0.17.1 chính thức, so toán tử và cả mạng trước/sau viết lại; cấu hình padding reflect bội số 16 đạt so ảnh tác giả. TFLite 365.125.428 byte, gói ZIP 90.746.626 byte. Các link Results là ảnh PNG, không phải trọng số 5D. Bản Rain100L này chỉ khử mưa, không thay thế setting 5 tác vụ trong Bảng III. |
 | AnyIR [243] | [Amazingren/AnyIR](https://github.com/Amazingren/AnyIR) | Chưa tìm thấy checkpoint phát hành | README vẫn để `Ckpts release` chưa hoàn thành; [tác giả xác nhận ở issue #5](https://github.com/Amazingren/AnyIR/issues/5#issuecomment-3954227786) rằng bản model release mới là code, checkpoint chưa phát hành; issue #8/#9 tiếp tục xin trọng số. Code có `rfft2/irfft2`. Bản [243] khác AnyIR [233] năm 2024 trong cùng bảng. |
 | MIRAGE [244] | [Amazingren/MIRAGE](https://github.com/Amazingren/MIRAGE) | Đã tải **Small 5D** và **Tiny 5D**, có SHA256 | Small nạp strict thành công: 9.678.983 tham số. TFLite FP32 đã PASS trên Galaxy A31 SM-A315G, Android 12: khoảng 4,15 giây/ảnh 128×128, CPU 4 luồng; max error golden khoảng 0,7e-6. Tiny mới tải trọng số. |
 | BaryIR [245] | [xl-tang3/BaryIR](https://github.com/xl-tang3/BaryIR) | Đã tải `model_allBaryNet__61_1.0_5D.pt`, 691.290.043 byte | TFLite FP32 128×128: 53.765.070 tham số, cả 3 mẫu so PyTorch trên PC đạt. Đã PASS trên Galaxy A31 Android 12: khoảng 13,47 giây/ảnh, CPU 4 luồng; max error golden khoảng 2,2e-6. Script giữ `weights_only=True` với allowlist và nạp strict. |
 | VLU-Net [153] | [xianggkl/VLU-Net](https://github.com/xianggkl/VLU-Net) | Đã tải archive **6.548.860.079 byte** và xác minh checkpoint `5task_vlunet.ckpt` | **PASS trên A31 Android 12**: khoảng 12,39 giây/ảnh 128×128, max golden error 0,7e-6. TFLite FP32 498.385.412 byte giữ toàn bộ OpenCLIP theo ảnh + adapter + VLUNet(7); cả 3 mẫu so với forward gốc đạt. Bicubic antialias dùng ma trận hệ số lấy từ chính PyTorch, đã kiểm tra tiền xử lý và toàn mạng. |
 | DFPIR [247] | [TxpHome/DFPIR](https://github.com/TxpHome/DFPIR) | Đã tải 3D, 3D-SP và **5D**, nạp strict bản 5D | **PASS đủ 7/7 prompt trên A31**, CPU builtin 4 luồng, khoảng 11,8 giây/ảnh; max golden error lớn nhất 2,51e-5. TFLite FP32 126.558.752 byte đạt 21/21 mẫu trên PC ở cả XNNPACK và builtin cho đúng 7 prompt CLIP, embedding không L2-normalize. Gói tự chọn builtin vì XNNPACK trên A31 lệch ở σ50; lỗi và cách sửa đều được giữ trong báo cáo. |
-| CyclicPrompt [152] | [RongxinL/CyclicPrompt](https://github.com/RongxinL/CyclicPrompt) | Link Drive chính thức trả **HTTP 404** trong lần kiểm tra này | Đã tải source; gdown cũng không truy cập được checkpoint. [Issue #6](https://github.com/RongxinL/CyclicPrompt/issues/6) cũng báo hỏng link, chưa có phản hồi. Cần link cập nhật từ tác giả. Cấu hình public là weather; cần xác minh trọng số đúng 5 tác vụ trong Bảng III. |
+| CyclicPrompt [152] | [RongxinL/CyclicPrompt](https://github.com/RongxinL/CyclicPrompt) | Link Drive chính thức trả **HTTP 404**, kiểm tra lại ngày 21/11 | Đã kiểm tra cả trang xem Drive và đường tải trực tiếp; đều 404. [Issue #6](https://github.com/RongxinL/CyclicPrompt/issues/6) báo hỏng link, chưa có phản hồi. Fork công khai không bổ sung trọng số. Cần link cập nhật; README có dataset 5 tác vụ nhưng các YAML public là all-weather, nên khi có checkpoint vẫn phải xác minh setting trước khi báo kết quả Bảng III. |
 
 Mã nguồn tải trong `third_party/`; commit được ghi ở `source-lock.json`.
 Đường dẫn, dung lượng và SHA256 các file tải thành công có trong
 `weight-downloads.json`. Cat-AIR có bản ghi riêng tại
 `upstream/cat-air-checkpoint.json`. File tải được không đồng nghĩa đã chuyển đổi
 hoặc chạy được trên điện thoại.
+
+## Các mô hình này làm gì?
+
+Đây là các mạng **khôi phục ảnh**: nhận ảnh bị suy giảm và dự đoán ảnh rõ hơn.
+Năm tác vụ trong bảng là khử sương, khử vệt mưa, khử nhiễu, giảm nhòe và tăng
+sáng cho ảnh thiếu sáng. Mỗi phương pháp học cách nhận biết và xử lý suy giảm
+khác nhau; không phải chatbot. Khả năng thực tế còn phụ thuộc checkpoint đã
+huấn luyện: bản DSwinIR Rain100L chỉ là bản khử mưa, không đại diện cho cả năm tác vụ.
+
+File `.pth/.pt/.ckpt` lưu trọng số đã học, cần đúng kiến trúc và cấu hình để chạy.
+File `.tflite` chứa đồ thị suy luận cùng trọng số để ứng dụng Android gọi qua
+runtime LiteRT/TFLite. Điện thoại cài APK IR Lab rồi nhập gói mô hình; không cài
+trực tiếp file `.pth` như một ứng dụng. Việc chạy ra ảnh chỉ xác nhận chương trình
+thực thi được; đối chiếu số và đánh giá chất lượng ảnh là các bước kiểm tra tiếp theo.
 
 ## Cách kiểm tra một mô hình trước khi ghi “chạy được Android”
 

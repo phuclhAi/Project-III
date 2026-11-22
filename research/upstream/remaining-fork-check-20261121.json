@@ -1,0 +1,294 @@
+{
+  "checked_on": "2026-11-21",
+  "repositories": [
+    {
+      "repository": "Amazingren/AnyIR",
+      "public_fork_count": 1
+    },
+    {
+      "repository": "RongxinL/CyclicPrompt",
+      "public_fork_count": 1
+    },
+    {
+      "repository": "Aitical/DSwinIR",
+      "public_fork_count": 3
+    },
+    {
+      "repository": "MingC715/D3Net",
+      "public_fork_count": 1
+    }
+  ],
+  "forks": [
+    {
+      "repository": "haumu150300/AnyIR",
+      "parent": "Amazingren/AnyIR",
+      "pushed_at": "2026-02-22T23:44:14Z",
+      "candidate_files": []
+    },
+    {
+      "repository": "yzy-0001/CyclicPrompt",
+      "parent": "RongxinL/CyclicPrompt",
+      "pushed_at": "2025-03-18T07:26:31Z",
+      "candidate_files": [
+        {
+          "path": "options/test_allweather.yml",
+          "bytes": 2249
+        },
+        {
+          "path": "options/train_allweather.yml",
+          "bytes": 2619
+        }
+      ]
+    },
+    {
+      "repository": "esokullu/DSwinIR",
+      "parent": "Aitical/DSwinIR",
+      "pushed_at": "2025-12-16T13:37:21Z",
+      "candidate_files": []
+    },
+    {
+      "repository": "LiHao-XUPT/DSwinIR",
+      "parent": "Aitical/DSwinIR",
+      "pushed_at": "2025-12-16T13:37:21Z",
+      "candidate_files": []
+    },
+    {
+      "repository": "batman47steam/DSwinIR",
+      "parent": "Aitical/DSwinIR",
+      "pushed_at": "2025-12-16T13:37:21Z",
+      "candidate_files": []
+    },
+    {
+      "repository": "cuong1209-spec/D3Net",
+      "parent": "MingC715/D3Net",
+      "pushed_at": "2023-12-11T04:12:56Z",
+      "candidate_files": []
+    }
+  ],
+  "searches": [
+    {
+      "query": "\"RamIR\" \"Mamba\" language:Python",
+      "total_count": 138,
+      "items": [
+        {
+          "repository": "YuweiZhang2002/YuweiZhang2002.github.io",
+          "path": "build.py",
+          "url": "https://github.com/YuweiZhang2002/YuweiZhang2002.github.io/blob/e5fce89df2add6b33a3dccd6ad3b8a91ca06be4b/build.py"
+        },
+        {
+          "repository": "huu256/rio",
+          "path": "fake_names.py",
+          "url": "https://github.com/huu256/rio/blob/a017d8ea77fbf3efa93eff21813e91d1e0b7dc39/fake_names.py"
+        },
+        {
+          "repository": "icelberk-dotcom/NASA-SPACE-APPS-AstrocyteX",
+          "path": "scripts/generate_word_report.py",
+          "url": "https://github.com/icelberk-dotcom/NASA-SPACE-APPS-AstrocyteX/blob/0b35fe5d66f820090e34e5ff3ec3b737ae0778f6/scripts/generate_word_report.py"
+        },
+        {
+          "repository": "ilyes0702/seq-control",
+          "path": "src/seq_control/classes/plants/IndForProteinProductionPlant.py",
+          "url": "https://github.com/ilyes0702/seq-control/blob/38444e70f879de7e892466561094135205a9d03a/src/seq_control/classes/plants/IndForProteinProductionPlant.py"
+        },
+        {
+          "repository": "craigtrim/bnc-lookup",
+          "path": "bnc_lookup/bw/bw_11.py",
+          "url": "https://github.com/craigtrim/bnc-lookup/blob/1a560585f412a22f189175871953bee5f33c8b06/bnc_lookup/bw/bw_11.py"
+        },
+        {
+          "repository": "camitermine/Pasaporte-BA",
+          "path": "database/etl/correcciones_texto.py",
+          "url": "https://github.com/camitermine/Pasaporte-BA/blob/3bcc867ca80ce59e289ddb4524ecd9e094fae56f/database/etl/correcciones_texto.py"
+        },
+        {
+          "repository": "ishgervais/__hacks__",
+          "path": "save-locations.py",
+          "url": "https://github.com/ishgervais/__hacks__/blob/f930ea1505f524f7d56c8c71681688fc6c42d367/save-locations.py"
+        },
+        {
+          "repository": "Emanuel-TC/MML",
+          "path": "Algebra 1/Entregable 1/Python/transformar_BBDD.py",
+          "url": "https://github.com/Emanuel-TC/MML/blob/53769b5a8534b2f79d3000323c55e4e5db272485/Algebra 1/Entregable 1/Python/transformar_BBDD.py"
+        },
+        {
+          "repository": "MtnMCG/PCEI",
+          "path": "pcei_framework/scripts/generate_reasoning_exemplars.py",
+          "url": "https://github.com/MtnMCG/PCEI/blob/32486473b26edc43e570eb7c29dc78928fa2b0c2/pcei_framework/scripts/generate_reasoning_exemplars.py"
+        },
+        {
+          "repository": "Emanuel-TC/MML",
+          "path": "Algebra 1/Entregable 1/Python/Alinear_landmarks.py",
+          "url": "https://github.com/Emanuel-TC/MML/blob/53769b5a8534b2f79d3000323c55e4e5db272485/Algebra 1/Entregable 1/Python/Alinear_landmarks.py"
+        },
+        {
+          "repository": "huu256/create_pii_dataset",
+          "path": "create_examples_regex.py",
+          "url": "https://github.com/huu256/create_pii_dataset/blob/bfd246a8f8b443e238f260f307bd41d86adc3136/create_examples_regex.py"
+        },
+        {
+          "repository": "xiaoshecode/paper4qi",
+          "path": "data_src/qce26/papers_data.py",
+          "url": "https://github.com/xiaoshecode/paper4qi/blob/8d803e8c5baf76ab5fdf87341844d07398948ad8/data_src/qce26/papers_data.py"
+        },
+        {
+          "repository": "ehkang/af-emulator",
+          "path": "server/assaultfire_server_v94.py",
+          "url": "https://github.com/ehkang/af-emulator/blob/f6cff6b86c513cf4afc88ff0a9eb5a6458c72e4a/server/assaultfire_server_v94.py"
+        },
+        {
+          "repository": "agentculture/lobes-cli",
+          "path": "lobes/catalog.py",
+          "url": "https://github.com/agentculture/lobes-cli/blob/e373898578e9bb74435a52dddba836b1735efdfc/lobes/catalog.py"
+        },
+        {
+          "repository": "janmlew/RPG_simulator",
+          "path": "odnd.py",
+          "url": "https://github.com/janmlew/RPG_simulator/blob/b944fb3bd6676fe7b884230eabb71a29e51a3f65/odnd.py"
+        },
+        {
+          "repository": "QuentinDanblon/Captivia",
+          "path": "backend/prisma/races-target-list.py",
+          "url": "https://github.com/QuentinDanblon/Captivia/blob/28d4c48003fe7544da812c8ce8471ecdf0084c9b/backend/prisma/races-target-list.py"
+        },
+        {
+          "repository": "krishmalikk/usernameavailability",
+          "path": "generate_usernames.py",
+          "url": "https://github.com/krishmalikk/usernameavailability/blob/7d7eb01644ee3a94e94f458d3ef687bf4b3b62a8/generate_usernames.py"
+        },
+        {
+          "repository": "Hans21223/RTW3-Mods",
+          "path": "Mods/CampaignOverhaul/superstates_names.py",
+          "url": "https://github.com/Hans21223/RTW3-Mods/blob/50eb528cd5327829110115c23d108a8c0b13440e/Mods/CampaignOverhaul/superstates_names.py"
+        },
+        {
+          "repository": "lovegaoshi/selenium-bing",
+          "path": "search_query.py",
+          "url": "https://github.com/lovegaoshi/selenium-bing/blob/95d9d0d7085a75aec3c5199f87beaf03e92c4ff0/search_query.py"
+        },
+        {
+          "repository": "Epaphras168/Intelync_proj",
+          "path": "backend/app/core/sectors.py",
+          "url": "https://github.com/Epaphras168/Intelync_proj/blob/20b2315effc74de5327c7657025d05f774b25cd7/backend/app/core/sectors.py"
+        },
+        {
+          "repository": "ronaldokun/fiscaliza",
+          "path": "fiscaliza/constants.py",
+          "url": "https://github.com/ronaldokun/fiscaliza/blob/f4e1997c1352105309b5aacbf6c56544e047eb12/fiscaliza/constants.py"
+        },
+        {
+          "repository": "LucasA1206/Lucas-Ableson-Major",
+          "path": "dataframe python files/player dataframe.py",
+          "url": "https://github.com/LucasA1206/Lucas-Ableson-Major/blob/d3674d7a5e7f431992c837e3748c6a939312fb23/dataframe python files/player dataframe.py"
+        },
+        {
+          "repository": "felipessalvatore/CLCD",
+          "path": "clcd/text_generation/vocab_pt.py",
+          "url": "https://github.com/felipessalvatore/CLCD/blob/422f9e93d49e4fcfd8048ad5b36898f8713d0370/clcd/text_generation/vocab_pt.py"
+        },
+        {
+          "repository": "bikeanjo/bikeanjo",
+          "path": "cities/migrations/0003_auto_20150527_1706.py",
+          "url": "https://github.com/bikeanjo/bikeanjo/blob/a7c42a5aa6dd684a41f362315eeb235005b83272/cities/migrations/0003_auto_20150527_1706.py"
+        },
+        {
+          "repository": "JSteinheuer/RADAR_toolbox",
+          "path": "DWD_OBS_TO_MIUB_OBS.py",
+          "url": "https://github.com/JSteinheuer/RADAR_toolbox/blob/2b38ebc7ae38b6f13c9919a9535f565ebba7ca50/DWD_OBS_TO_MIUB_OBS.py"
+        },
+        {
+          "repository": "niall-oc/minimax",
+          "path": "countries.py",
+          "url": "https://github.com/niall-oc/minimax/blob/439f0998e25853f3a56593b738593d4437ff56cf/countries.py"
+        },
+        {
+          "repository": "beckenkamp/weatherbot",
+          "path": "cities_list.py",
+          "url": "https://github.com/beckenkamp/weatherbot/blob/39f056b5bb15830d4317c5dab7d06606c3645960/cities_list.py"
+        },
+        {
+          "repository": "niall-oc/minimax",
+          "path": "country_state.py",
+          "url": "https://github.com/niall-oc/minimax/blob/439f0998e25853f3a56593b738593d4437ff56cf/country_state.py"
+        },
+        {
+          "repository": "ykwizera/Capstone_IngufuPay",
+          "path": "backend/rwanda_locations.py",
+          "url": "https://github.com/ykwizera/Capstone_IngufuPay/blob/50eecf769f872598d3c87202e7b46b5f812c3a55/backend/rwanda_locations.py"
+        },
+        {
+          "repository": "Janon04/photographers",
+          "path": "utils/rwanda_locations_complete.py",
+          "url": "https://github.com/Janon04/photographers/blob/34094ee5284ca3b816ec81310ae5c7fbe306a89b/utils/rwanda_locations_complete.py"
+        }
+      ]
+    },
+    {
+      "query": "\"class RamIR\" language:Python",
+      "total_count": 6,
+      "items": [
+        {
+          "repository": "sczesla/PyAstronomy",
+          "path": "PyAstronomy/pyasl/asl/aslExt_1/ramirez2005.py",
+          "url": "https://github.com/sczesla/PyAstronomy/blob/7a8db71f4f57476826b52c29298ac3747bc7fc50/PyAstronomy/pyasl/asl/aslExt_1/ramirez2005.py"
+        },
+        {
+          "repository": "eastein/ramirez",
+          "path": "ramirez.py",
+          "url": "https://github.com/eastein/ramirez/blob/8e48da5e1980e42386fdee7c6f4ed24e9fe819ac/ramirez.py"
+        },
+        {
+          "repository": "PepperLola/Owen-s-Programs-And-Stuff",
+          "path": "ShopOptions.py",
+          "url": "https://github.com/PepperLola/Owen-s-Programs-And-Stuff/blob/fd3539ad20f99a3cd5eadd613fd98a41133fc053/ShopOptions.py"
+        },
+        {
+          "repository": "flyingleafe/vxs-vpt",
+          "path": "src/vxs/classification.py",
+          "url": "https://github.com/flyingleafe/vxs-vpt/blob/c9206bcdf706b00e0ce5534d5889b6e391d04d66/src/vxs/classification.py"
+        },
+        {
+          "repository": "wildsonbbl/gnnepcsaft",
+          "path": "gnnepcsaft/data/graphdataset.py",
+          "url": "https://github.com/wildsonbbl/gnnepcsaft/blob/b07fce85678b93edb7b670b8db280ebad307a080/gnnepcsaft/data/graphdataset.py"
+        },
+        {
+          "repository": "DanielaLagos4/astroimage",
+          "path": "venv/Lib/site-packages/PyAstronomy/pyasl/asl/aslExt_1/ramirez2005.py",
+          "url": "https://github.com/DanielaLagos4/astroimage/blob/348d7b478794c6ab0cd062ac538b3da7a6c4fc45/venv/Lib/site-packages/PyAstronomy/pyasl/asl/aslExt_1/ramirez2005.py"
+        }
+      ]
+    },
+    {
+      "query": "\"Dynamic Degradation Decomposition\" in:readme",
+      "total_count": 5,
+      "items": [
+        {
+          "repository": "MingC715/D3Net",
+          "path": null,
+          "url": "https://github.com/MingC715/D3Net"
+        },
+        {
+          "repository": "Harbinzzy/All-in-One-Image-Restoration-Survey",
+          "path": null,
+          "url": "https://github.com/Harbinzzy/All-in-One-Image-Restoration-Survey"
+        },
+        {
+          "repository": "juncheolShin/DLP-D3NET-SIDL",
+          "path": null,
+          "url": "https://github.com/juncheolShin/DLP-D3NET-SIDL"
+        },
+        {
+          "repository": "pyt1/All-in-One-Image-Restoration",
+          "path": null,
+          "url": "https://github.com/pyt1/All-in-One-Image-Restoration"
+        },
+        {
+          "repository": "Jasper0068/arxiv-papers-daily",
+          "path": null,
+          "url": "https://github.com/Jasper0068/arxiv-papers-daily"
+        }
+      ]
+    }
+  ],
+  "note": "Fork candidates are not automatically official checkpoints; provenance and configuration still require verification."
+}

@@ -18,14 +18,20 @@ cài và chạy trên điện thoại.**
 - **Thiết bị thật**: cả 4 mô hình đều PASS trên Samsung Galaxy A31 SM-A315G,
   Android 12. Lượt thử CPU 4 luồng, 128×128: MIRAGE khoảng 4,15 giây/ảnh,
   BaryIR khoảng 13,47 giây/ảnh; mỗi mô hình 1 warmup + 3 lượt đo.
-- **6 mô hình còn lại**: đang vướng routing hoặc thiếu checkpoint/code đúng cấu hình;
-  xem trạng thái từng mô hình bên dưới.
+- **DSwinIR Rain100L**: đã chuyển TFLite và đạt 3/3 mẫu trên PC, gói nhập khoảng
+  90,7 MB; đang chờ kiểm tra A31. Đây là bản **chỉ khử mưa**, chưa có trọng số 5D.
+- **Cat-AIR**: đã cài/chạy thử trên A31, khoảng 23,6 giây/ảnh nhưng FAIL đối chiếu
+  PyTorch; gói thử được ẩn. RamIR, D³Net, AnyIR và CyclicPrompt vẫn thiếu trọng số
+  truy cập được. Kết quả rà lại link và nguyên nhân nằm trong [bảng 10 mô hình](research/MODELS.md).
 
 [Hướng dẫn cài và sử dụng bằng tiếng Việt](README_VI.md) ·
 [Bảng kiểm tra đủ 10 mô hình](research/MODELS.md) ·
 [Notebook Colab](colab/MIRAGE_to_TFLite.ipynb)
 
 ## Tải APK
+
+[Gói bổ sung DSwinIR Rain100L — PC đã PASS, chờ thử A31](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.1-rain-preview)
+gồm gói `.model.zip` khoảng 90,7 MB, dùng với APK hiện tại; chỉ khử mưa.
 
 [Bản v0.2.0-preview — 4/10 mô hình đã PASS trên A31](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.0-preview)
 

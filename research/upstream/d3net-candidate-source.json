@@ -1,0 +1,15 @@
+{
+  "name": "D3Net-candidate",
+  "repo": "MingC715/D3Net",
+  "commit": "87a8c2b950578d710628d47b42e7c55379f19c15",
+  "branch": "main",
+  "source_bytes": 21719,
+  "license": null,
+  "files": [
+    "README.md",
+    "ckpt/README.md",
+    "data/README.md",
+    "images/README.md"
+  ],
+  "provenance_status": "Matching paper title; repository authorship not independently verified. No trained checkpoint was found."
+}

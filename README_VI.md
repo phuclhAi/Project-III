@@ -9,6 +9,11 @@ Kết quả hiện có: **4/10 mô hình đã chuyển TFLite và PASS trên Gal
 MIRAGE Small 5D, BaryIR 5D, DFPIR 5D và VLU-Net 5D. DFPIR đã đạt đủ 7/7 prompt
 trên điện thoại; VLU-Net chạy đầy đủ nhánh CLIP theo ảnh và mạng khôi phục.
 Checkpoint của 6 họ mô hình đã tải được, trong đó DSwinIR mới có bản single-task.
+DSwinIR Rain100L hiện đã chuyển TFLite, đạt 3/3 mẫu so PyTorch trên PC và có gói
+nhập khoảng 90,7 MB; còn chờ kiểm tra A31. Bản này chỉ khử mưa, không thay thế bản
+5 tác vụ thầy yêu cầu. Cat-AIR đã chạy thử trên A31 khoảng 23,6 giây/ảnh nhưng
+FAIL đối chiếu số; gói UNVERIFIED đã được ẩn khỏi danh sách dùng thường.
+Gói DSwinIR và báo cáo PC có ở [v0.2.1-rain-preview](https://github.com/phuclhAi/Project-III/releases/tag/v0.2.1-rain-preview).
 MIRAGE đã đạt 3 mẫu tổng hợp và 1 ảnh mờ sương trong đối chiếu PyTorch/TFLite.
 APK đầy đủ 2 mô hình khoảng 287,3 MB; APK MIRAGE nhẹ khoảng 70,8 MB ở
 `artifacts/ir-lab-mirage-debug.apk`. TFLite MIRAGE khoảng 40,7 MB; BaryIR khoảng

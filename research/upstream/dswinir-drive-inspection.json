@@ -1,0 +1,592 @@
+{
+  "folders": [
+    {
+      "url": "https://drive.google.com/drive/folders/1V6V4jcnyUeUE_iqF0JDbQsT0Fd4Dm-ee",
+      "name": "AllWeather",
+      "items": []
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1PDWggNh8ylevFmrjo-JEvlmqsDlWWvZs",
+      "name": "test",
+      "items": [
+        {
+          "id": "17RKnYBq0rlbABS73u_WcLjcZyxYHPY-T",
+          "name": "Rain100H",
+          "mime": "application/vnd.google-apps.folder"
+        },
+        {
+          "id": "1e6oDFo_tPQRLnsnA2ZyPg0iPZIiRTcq4",
+          "name": "Rain100L",
+          "mime": "application/vnd.google-apps.folder"
+        },
+        {
+          "id": "12uv5sdg1mYsKJYv1v-9KcXL-ciFWFdAI",
+          "name": "Test100",
+          "mime": "application/vnd.google-apps.folder"
+        },
+        {
+          "id": "1vod8yQiuwmSAzXNofi9T_kIcwl3Jzpv8",
+          "name": "Test1200",
+          "mime": "application/vnd.google-apps.folder"
+        },
+        {
+          "id": "1WAgPdMEcUoKkOytJUcE3d5FC5V5mW3wr",
+          "name": "Test2800",
+          "mime": "application/vnd.google-apps.folder"
+        }
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1e6oDFo_tPQRLnsnA2ZyPg0iPZIiRTcq4",
+      "name": "Rain100L",
+      "items": [
+        {
+          "id": "1WWN2UADcAXaiEX1it27kwZ7UiDjAh1-6",
+          "name": "input",
+          "mime": "application/vnd.google-apps.folder"
+        },
+        {
+          "id": "1tPs5Peax6xduYsYwyEB2pF5vlhLlQ0eM",
+          "name": "target",
+          "mime": "application/vnd.google-apps.folder"
+        }
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1WWN2UADcAXaiEX1it27kwZ7UiDjAh1-6",
+      "name": "input",
+      "items": [
+        {
+          "id": "1kJvJvm7j_8fYK8UDK6AllYeeEdnRqW5w",
+          "name": "1.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1je3TWu6YFh1LHjqRc7g-XnqkvvzjjFaH",
+          "name": "2.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1E4wJ9TwGgre6fdA8FPT8dsOWpefwhxMp",
+          "name": "3.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1KVRLNcSgh6ff4cpM5kaHiBHX8SdPKUPX",
+          "name": "4.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "11qEsDL5joLE00argxBsid09-SF_K50jY",
+          "name": "5.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1QQfE0nlJE_V9F4-1ykF5ulbf-cFt6adb",
+          "name": "6.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "16yoGThjAAzUFAQ6Nz_OdhHxX5b4Ikt_I",
+          "name": "7.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1w3VBPdCUcmJ-WXTELtucaPdAklbhZJwJ",
+          "name": "8.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1DbqHO5ayg63oYEJq717sdy0GDU0OgppE",
+          "name": "9.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1yEsYhpofm5Hwf29_muiQPPDJa7aYqz5c",
+          "name": "10.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1_YavvwJcU82zNvS4CJ2xjZsMtD8PFkEg",
+          "name": "11.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "12rr5RYdArqTu85DO3tbqL_fMqyisQjfI",
+          "name": "12.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Jm1fR49euHBOmChhcsap2exclko1Fxi8",
+          "name": "13.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Iw_2MFtFge6kzNdeZB5TiQZA_38d7Gua",
+          "name": "14.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "17wwdw3J5Usgg3HEUm-XoevboumIkeu-E",
+          "name": "15.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1V7JWneEcLjOo7zQyhnpoN0AJgQsbPwaq",
+          "name": "16.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1F2_QYMExRBCDLGtC4MdCKJ0mhDW_rQj1",
+          "name": "17.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1ypvx8q9C2g761MQE9UW5RiLwCxp8xLyr",
+          "name": "18.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "10ItXrt8EjhTDh1Bo3VrXPagbAmg925r9",
+          "name": "19.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1KqM5vBcQGHE_R-WIKcrQOhBps5A3h_Ln",
+          "name": "20.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1-Xeh-rXJ6v18lX_IwhSYM9kM0I6ILe7E",
+          "name": "21.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1hbB9qRM83UDMlitmegq6lcVYgqMCHQaG",
+          "name": "22.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "19kee15kPJHUzje3ZkO_mEbA9y9RarrUC",
+          "name": "23.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1BmSrviZ0phdKSxpY5DnoPelkBK4hka9p",
+          "name": "24.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1zQBg1KfU0nD0KWWM1frxJy9blmF0djPz",
+          "name": "25.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "12agPdHzqydZDaNqXy_QFR0Ui-al4Wmni",
+          "name": "26.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "15Xg7iETSkk3Eh06CVMhxcnRdLrrNghEu",
+          "name": "27.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1-zsI6WZqKZ8PMA5y83WFyOHTtTCiPhIx",
+          "name": "28.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1DvNFxA0WHVbMQj7dyR7eStynDRp0AG70",
+          "name": "29.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Clux0YffEUxKdxP0GrvkwV39DtPvrjhO",
+          "name": "30.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1RWCwbyD4ffJTZl5TByN_NbWRb0ujunmJ",
+          "name": "31.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1lLRu2J5LYU34-W5oiulMTQXLT7m0oANs",
+          "name": "32.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "146p3jOUg-J2A828VXk3Gh2tkqXh6YDJD",
+          "name": "33.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1aipy6JJaiiHsQ_2yO5KwSc48XqKq91EY",
+          "name": "34.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1aRcRgxxGzr4VmuMzkSZooyrwXer7RuCG",
+          "name": "35.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1jk5ILTMSyrjn22ssV_auJv9jI9eULgJ5",
+          "name": "36.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1hFQSZYh_nu8Z7NLCk6bGOlARCuRo4SSi",
+          "name": "37.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1myandvqMgHG8flMPjioTopOck_kCX40M",
+          "name": "38.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1uTsfrhakDWflrDZcAz83klAab1olAmH8",
+          "name": "39.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1BNWL0vvheoZWbZpmZQ804Dop8wWRjFgl",
+          "name": "40.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1paO1a1vrDvjcu3lh0Ol34-EpBGmTVKl5",
+          "name": "41.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1SBSoJOGvAcNV4Ehh_rhpj-_Gplhtm0QG",
+          "name": "42.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1W3j-thgivcofZxwVJZ7DY02_VDPCgDzu",
+          "name": "43.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1AOXAAkIjWv2vKggykFJTpM8jebp5LgaO",
+          "name": "44.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1OjJHyDIYfZ9wlm_CJ74ife74JTuCYVuE",
+          "name": "45.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1OOiN46vYtjA_ps2-4l6dnasx5rVCjvOh",
+          "name": "46.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1p785Ri5pTh0qAfUIEkNhTjm3LHkQruYw",
+          "name": "47.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "15o7rZD6JPeK3cTyGsTQlRx7rrnHQFd1d",
+          "name": "48.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1rBG3Fb11zqfEHIwgsDb5PBqgIPZkVW-Z",
+          "name": "49.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Ddb8qrMvMh3iHphyyWFIDHYu65KRjFAQ",
+          "name": "50.png",
+          "mime": "image/png"
+        }
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1tPs5Peax6xduYsYwyEB2pF5vlhLlQ0eM",
+      "name": "target",
+      "items": [
+        {
+          "id": "1Xbp-ce-Oh5ACa7PiDSl4hZifKYTiHHJP",
+          "name": "1.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1OgOSX8t4hgDDcXJyBSAA90VhL5dVuLBO",
+          "name": "2.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1F3um4h5VDg4Khz4fj7Vm0IIfPcgMsw01",
+          "name": "3.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1vQP47NSql9gpyMGmdGuBXDTleo7e41kp",
+          "name": "4.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1qMxS9cb9OqEmOX2cfRWOMBSdSTmBLbhS",
+          "name": "5.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Hxg45uW_WD5beSzgivoqgIL1rsZobPAj",
+          "name": "6.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1SbBbAQRQrmCbqJErXkZ4-TJTC52P-gxi",
+          "name": "7.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1Qd7Q4thRG_1DB0abOrkgJ1nkPyFxdFGn",
+          "name": "8.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1rwJ3Zyb2eAIQbdEzOajXPOKfBopfY6WI",
+          "name": "9.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1UEcUy045pArbGp0He189vsbtfTS6kRb9",
+          "name": "10.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1gRREIO-hGbF2KjRViYI3Tlx9UR8QvDFZ",
+          "name": "11.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1QQWI8BH8DcPSBeik1lVyTZw_wVDRuCzW",
+          "name": "12.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1JdWbGyQDG5DWYEjAXdHBeq_CNeWbIVfW",
+          "name": "13.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1jCXQwIigss3k4HSvn_XLoi9AKZRhlQH0",
+          "name": "14.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1AsjhWAGsylTu6S8B1FWsqexuml3rC9f3",
+          "name": "15.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1ZvaJHYH8YyfogVlTt-XgdGZYcJJiIcnZ",
+          "name": "16.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1F1Zb0LxAUd9v-RKby_Mz0X1rJN8dN4Md",
+          "name": "17.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1oTD6I62VGwNzaVicz3Ch3LOHxe75Zntk",
+          "name": "18.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "12CJCM6IZ03ON7Z_CYaxYj4hVPFiWupSe",
+          "name": "19.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1X1UDYZ_cll8BBNRpFSR2C1erhK6qakSR",
+          "name": "20.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1I7YxhLzWiS6GAjEkHvYGrY0LSxkiOVhD",
+          "name": "21.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1l2pUb7JSPJeSFR0goDDXmVTeyIHxeXzs",
+          "name": "22.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1pstnzqWEf_45vbFuR_ke5Opc1JULJnc3",
+          "name": "23.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1K-XzWMA8O8K1CH4iKsm0oFbclsbJX3mU",
+          "name": "24.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1RDJdqtFe17IJR5fsRdqreIM66iN0ZihO",
+          "name": "25.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1NxDbj2OOubcWYKjHgxSLXwSkcu_U8Cvu",
+          "name": "26.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1pB5mwxrTvKChIiu7pqt_ZhEQHgmJm7hV",
+          "name": "27.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1ruTuSE6wuvDqk6r90A7H_0HXuwNsw-nC",
+          "name": "28.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1suhwYMmJ0rWqxcJZkdUpkIj0coJ7igPE",
+          "name": "29.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1c8HnWfN9RhztTMydQLqGNdQMumacYS3_",
+          "name": "30.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1yTjSlfwmMRYsIsXnwrVa2L-sy66ddYqo",
+          "name": "31.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1PQb8e3UeazV_enLQ0rIjWchIavVI3cLF",
+          "name": "32.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1qQ2yMM4vmKRmciPM6mr4RnoCZv3mN94f",
+          "name": "33.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1iQQ1-zfX5F018wYjqncDNKdtpxG4qHWw",
+          "name": "34.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1hJaipcyMJCjSjRrTz2LO9XwLuAxbEkWe",
+          "name": "35.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1bfWlOGmiWqaea50BrJXwYwHO8dTS8Vpz",
+          "name": "36.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1dIKVgwSrorOSNCTSOZIa8qh2jvV3Bg7_",
+          "name": "37.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1ajJY0j9Z4dRKHXPMG4eVMeT0kjdzp954",
+          "name": "38.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1iRrVDynpRK1GSOiG0ZzWRLiJqeybubWU",
+          "name": "39.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1XKJVWWCdQqklCGlPpMp2b4m8b-Wjls-i",
+          "name": "40.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "13MJxc-WCRklIqpnu3M5Tglhl9cZbYDCC",
+          "name": "41.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1c5r2Hqxdfxa1G_ZEPG9f8ciHAsJrZQB0",
+          "name": "42.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1eel_Dr1O_wUfFzEsjz3wzlvSSH9bQYjg",
+          "name": "43.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1W8LiwHpU-wce_3Jjj0FisCKBcXliv3p2",
+          "name": "44.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1hIYoOs04-rEw6iDGHxzSvPipndmm5KJl",
+          "name": "45.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1NtPxZGQiIlpeJs20Fg_KVGc3nA301YLR",
+          "name": "46.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1JmRS_J8sodRz_8Y3WjuavqTVhES-mYYh",
+          "name": "47.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1LwkU2bkYtKSSrVty7eDYg17_3fAOVkfO",
+          "name": "48.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1aNUvpKKSsuRPhbwTPcqsGBWH3iIb2bHe",
+          "name": "49.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "1wf3TZUkQqsjgTMA9iMlOHfR6M4mMd7W5",
+          "name": "50.png",
+          "mime": "image/png"
+        }
+      ]
+    }
+  ],
+  "benchmark_pair": {
+    "input": {
+      "source": "https://drive.google.com/file/d/1kJvJvm7j_8fYK8UDK6AllYeeEdnRqW5w/view",
+      "filename": "1.png",
+      "path": "artifacts/dswinir-benchmark/input.png",
+      "size": [
+        480,
+        320
+      ],
+      "pixel_sha256": "60016206b081256329f6c95cc3c07abeac6099dc4bed716c657d876a584e10bf"
+    },
+    "target": {
+      "source": "https://drive.google.com/file/d/1Xbp-ce-Oh5ACa7PiDSl4hZifKYTiHHJP/view",
+      "filename": "1.png",
+      "path": "artifacts/dswinir-benchmark/target.png",
+      "size": [
+        480,
+        320
+      ],
+      "pixel_sha256": "0cfee87ee7889759c58b061109af43da406887e3566e4d6073b9d9f5ef8403a9"
+    }
+  },
+  "author_result_matches": [],
+  "author_results_source": "https://drive.google.com/file/d/1jCBqB3C32OfqyOyfUYYAd7asUisfl_Ox/view"
+}

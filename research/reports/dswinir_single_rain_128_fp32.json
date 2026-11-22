@@ -1,0 +1,163 @@
+{
+  "model": "DSwinIR Rain100L single-task",
+  "table_iii_5d_checkpoint_verified": false,
+  "status": "converted_and_parity_passed",
+  "parity_tests": [
+    {
+      "sample": 0,
+      "mae": 3.682362148538232e-07,
+      "max_abs_error": 3.4570693969726562e-06,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 4.835804361391638e-07,
+      "max_abs_error": 7.62939453125e-06,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 9.951033462129999e-06,
+      "max_abs_error": 0.000133514404296875,
+      "passed": true
+    }
+  ],
+  "checkpoint_sha256": "02ab7327c7f6f11d0db0f5c657c31d59e1f6f4e6791bb77c6d52fbc214666645",
+  "strict_checkpoint_loaded": true,
+  "parameters": 22481868,
+  "inferred_weight_shape_config": {
+    "dim": 48,
+    "num_blocks": [
+      4,
+      6,
+      6,
+      8
+    ],
+    "heads": [
+      3,
+      6,
+      12,
+      12
+    ],
+    "kernel_size": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "ffn_expansion_factor": 2.0,
+    "num_refinement_blocks": 4
+  },
+  "natten_version": "0.17.1",
+  "missing_layernorm_substitution": "timm.layers.LayerNorm2d, default eps=1e-6 in offset branches, explicit eps=1e-5 elsewhere; validated against published author PNG",
+  "neighborhood_operator_tests": [
+    {
+      "kernel": 7,
+      "dilation": 1,
+      "qk_max_abs_error": 3.814697265625e-06,
+      "av_max_abs_error": 2.384185791015625e-07,
+      "passed": true
+    },
+    {
+      "kernel": 7,
+      "dilation": 2,
+      "qk_max_abs_error": 1.9073486328125e-06,
+      "av_max_abs_error": 2.384185791015625e-07,
+      "passed": true
+    },
+    {
+      "kernel": 9,
+      "dilation": 1,
+      "qk_max_abs_error": 3.814697265625e-06,
+      "av_max_abs_error": 2.384185791015625e-07,
+      "passed": true
+    }
+  ],
+  "checkpoint_param_key": "params_ema",
+  "mobile_rewrite_tests": [
+    {
+      "sample": 0,
+      "mae": 1.9983902177500568e-07,
+      "max_abs_error": 1.7881393432617188e-06,
+      "passed": true
+    },
+    {
+      "sample": 1,
+      "mae": 1.6646451683755004e-07,
+      "max_abs_error": 1.430511474609375e-06,
+      "passed": true
+    },
+    {
+      "sample": 2,
+      "mae": 4.722482572105946e-06,
+      "max_abs_error": 4.1961669921875e-05,
+      "passed": true
+    }
+  ],
+  "author_calibration_backend": "Mobile operators, after official NATTEN operator tests and three whole-network native checks",
+  "author_png_tests": [
+    {
+      "padding_multiple": 8,
+      "padding": "reflect",
+      "global_residual": true,
+      "mae_vs_author_png": 0.000711848319042474,
+      "max_abs_error_vs_author_png": 0.0880788117647171,
+      "passed": false
+    },
+    {
+      "padding_multiple": 8,
+      "padding": "reflect",
+      "global_residual": false,
+      "mae_vs_author_png": 0.3609956204891205,
+      "max_abs_error_vs_author_png": 1.0,
+      "passed": false
+    },
+    {
+      "padding_multiple": 8,
+      "padding": "mirror",
+      "global_residual": true,
+      "mae_vs_author_png": 0.0007495971512980759,
+      "max_abs_error_vs_author_png": 0.08802209794521332,
+      "passed": false
+    },
+    {
+      "padding_multiple": 8,
+      "padding": "mirror",
+      "global_residual": false,
+      "mae_vs_author_png": 0.36099550127983093,
+      "max_abs_error_vs_author_png": 1.0,
+      "passed": false
+    },
+    {
+      "padding_multiple": 16,
+      "padding": "reflect",
+      "global_residual": true,
+      "mae_vs_author_png": 0.0006237204652279615,
+      "max_abs_error_vs_author_png": 0.003398120403289795,
+      "passed": true
+    }
+  ],
+  "author_config_selection": {
+    "padding_multiple": 16,
+    "padding": "reflect",
+    "global_residual": true,
+    "mae_vs_author_png": 0.0006237204652279615,
+    "max_abs_error_vs_author_png": 0.003398120403289795,
+    "passed": true
+  },
+  "conversion_seconds": 301.2152568909996,
+  "tflite_sha256": "2eb942c3bcd367ef825eefda2d5a71f177923dbbce0d554ef73dbe4cb8acc07e",
+  "bytes": 365125428,
+  "mode": "Official Rain100L-only checkpoint, not the five-task setting",
+  "source_files": {
+    "third_party/DSwinIR/basicsr/archs/MSDeformableNAIR.py": "3e5e3c2e864aa2768072af26fcede15310ee47f8c19bf546012b2ebc3b1b6cd4",
+    "third_party/DSwinIR/basicsr/archs/deformable_self_attention.py": "4982cdc9cada91569c658758d34879ed8b2f521ecf3b72752cf0c779bd04d793"
+  },
+  "natten_compatibility_shim": "Restore annotation-only torch.cuda._device_t alias removed in PyTorch 2.9; native attention kernels unchanged",
+  "bundle": {
+    "filename": "dswinir_single_rain_128_fp32.model.zip",
+    "sha256": "fe6a2d44bc14090f2d85f44e607f77ce31f00246462df27e6ffb7c89a83db073",
+    "bytes": 90746626,
+    "installed_pack": "pack_fe6a2d44bc14090f"
+  }
+}

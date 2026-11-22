@@ -1,0 +1,17 @@
+{
+  "dataset_source": "https://drive.google.com/file/d/1-3Y7TLZ5EpYYZmFLkRKjV508kcBeibjU/view",
+  "dataset_link_from_official_dswinir_readme": true,
+  "archive_sha256": "0469017a062bc07efe9ef38f5d93220304dcd463aaddd1b0a21e2d6833327866",
+  "input_archive_name": "Rain100L/rainy/rain-001.png",
+  "target_archive_name": "Rain100L/norain-001.png",
+  "input_sha256": "2253724d1f0376540ff8dbc2aa62f7b2c9ef77f3ae15c2954e5b2a72333fee4f",
+  "target_pixel_sha256": "76b53a6607c58c62549ac98465360b2395a45bb87b13a015cb5bcbc72f4667f7",
+  "target_matches_published_author_gt_exactly": true,
+  "size": [
+    481,
+    321
+  ],
+  "author_output_archive_name": "Rain100L/rain-001.png",
+  "author_results_source": "https://drive.google.com/file/d/1jCBqB3C32OfqyOyfUYYAd7asUisfl_Ox/view",
+  "author_results_archive_sha256": "a06cbe93a48b133b074b651325e230f8d4acb441070636f092b501c7d1f84bc9"
+}

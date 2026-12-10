@@ -1,0 +1,60 @@
+{
+  "images": [
+    260266,
+    344795,
+    68833,
+    575205,
+    438269,
+    476704,
+    47585,
+    47010,
+    23023,
+    12639,
+    436315,
+    283785,
+    314034,
+    482100,
+    431727,
+    47769,
+    209753,
+    561889,
+    276285,
+    396526,
+    579321,
+    131138,
+    351331,
+    328117
+  ],
+  "conditions": {
+    "clean": {
+      "AP": {
+        "litert": {
+          "bbox": 42.1387,
+          "segm": 40.9837
+        },
+        "cuda": {
+          "bbox": 42.1387,
+          "segm": 40.9837
+        }
+      },
+      "num_positionally_matched_detections": 1039,
+      "num_detections": 1039,
+      "max_score_difference_on_matches": 4.351139068603516e-06
+    },
+    "noisy": {
+      "AP": {
+        "litert": {
+          "bbox": 38.6764,
+          "segm": 35.7997
+        },
+        "cuda": {
+          "bbox": 38.6764,
+          "segm": 35.7997
+        }
+      },
+      "num_positionally_matched_detections": 1057,
+      "num_detections": 1057,
+      "max_score_difference_on_matches": 4.1425228118896484e-06
+    }
+  }
+}

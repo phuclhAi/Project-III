@@ -1,0 +1,144 @@
+{
+  "device": "unknown Android SDK built for x86_64",
+  "android": "12",
+  "threads": 4,
+  "experiment_sha256": "2531f3650e0548dd66801f9d4ecd81cba1545c317ff683d68e958b450ae3bad9",
+  "image_ids": [
+    260266
+  ],
+  "expected_sample_ids": [
+    260266,
+    344795,
+    68833
+  ],
+  "metrics": {
+    "clean": {
+      "bbox": {
+        "AP": 32.0545,
+        "AP50": 50.2475,
+        "AP75": 50.2475,
+        "AP_small": 46.8977,
+        "AP_medium": 30.0,
+        "AP_large": null,
+        "AR1": 7.5,
+        "AR10": 41.25,
+        "AR100": 41.25,
+        "AR_small": 52.5,
+        "AR_medium": 30.0,
+        "AR_large": null
+      },
+      "segm": {
+        "AP": 30.1733,
+        "AP50": 50.2475,
+        "AP75": 27.5578,
+        "AP_small": 36.4851,
+        "AP_medium": 37.5248,
+        "AP_large": null,
+        "AR1": 10.0,
+        "AR10": 38.75,
+        "AR100": 38.75,
+        "AR_small": 40.0,
+        "AR_medium": 37.5,
+        "AR_large": null
+      },
+      "detections": 88,
+      "yolact_invoke_ms_median": 4617.093663,
+      "yolact_total_ms_median": 5827.906243,
+      "mirage_ms_median": 0
+    },
+    "noisy": {
+      "bbox": {
+        "AP": 22.4092,
+        "AP50": 42.0792,
+        "AP75": 29.703,
+        "AP_small": 36.2624,
+        "AP_medium": 20.099,
+        "AP_large": null,
+        "AR1": 7.5,
+        "AR10": 28.75,
+        "AR100": 28.75,
+        "AR_small": 37.5,
+        "AR_medium": 20.0,
+        "AR_large": null
+      },
+      "segm": {
+        "AP": 23.9439,
+        "AP50": 37.9538,
+        "AP75": 19.3069,
+        "AP_small": 32.5743,
+        "AP_medium": 30.099,
+        "AP_large": null,
+        "AR1": 10.0,
+        "AR10": 31.25,
+        "AR100": 31.25,
+        "AR_small": 32.5,
+        "AR_medium": 30.0,
+        "AR_large": null
+      },
+      "detections": 75,
+      "yolact_invoke_ms_median": 3324.632853,
+      "yolact_total_ms_median": 4421.280069,
+      "mirage_ms_median": 0
+    },
+    "mirage": {
+      "bbox": {
+        "AP": 26.4604,
+        "AP50": 50.2475,
+        "AP75": 29.4554,
+        "AP_small": 39.3234,
+        "AP_medium": 32.5248,
+        "AP_large": null,
+        "AR1": 3.75,
+        "AR10": 38.75,
+        "AR100": 38.75,
+        "AR_small": 45.0,
+        "AR_medium": 32.5,
+        "AR_large": null
+      },
+      "segm": {
+        "AP": 22.6485,
+        "AP50": 50.2475,
+        "AP75": 23.2673,
+        "AP_small": 28.9109,
+        "AP_medium": 40.0495,
+        "AP_large": null,
+        "AR1": 1.25,
+        "AR10": 36.25,
+        "AR100": 36.25,
+        "AR_small": 32.5,
+        "AR_medium": 40.0,
+        "AR_large": null
+      },
+      "detections": 99,
+      "yolact_invoke_ms_median": 3535.202611,
+      "yolact_total_ms_median": 4762.986578,
+      "mirage_ms_median": 50561.075658
+    }
+  },
+  "android_runs": {
+    "clean": [
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 4617.093663,
+        "yolact_total_ms": 5827.906243,
+        "mirage_ms": 0
+      }
+    ],
+    "noisy": [
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 3324.632853,
+        "yolact_total_ms": 4421.280069,
+        "mirage_ms": 0
+      }
+    ],
+    "mirage": [
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 3535.202611,
+        "yolact_total_ms": 4762.986578,
+        "mirage_ms": 50561.075658
+      }
+    ]
+  }
+}

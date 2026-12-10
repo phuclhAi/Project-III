@@ -1,0 +1,29 @@
+{
+  "apk": "ir-lab-coco-debug.apk",
+  "bytes": 199186866,
+  "sha256": "dc2e4140a08e05aeff4967045613e45a24c2daaa811f144c3588fb1b3e2da89c",
+  "application_id": "vn.edu.ir.lab.coco",
+  "android_smoke_test": "passed_on_android_12_x86_64_emulator",
+  "verified_asset_count": 9,
+  "physical_a31_test": "pending",
+  "sample_ids": [
+    260266,
+    344795,
+    68833
+  ],
+  "experiment_sha256": "2531f3650e0548dd66801f9d4ecd81cba1545c317ff683d68e958b450ae3bad9",
+  "model_hashes": {
+    "yolact_sha256": "39aa8e5027e6638cfa3c9025854a9d3e5e95121a3bcebd926ab08973d32d0910",
+    "mirage_sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+    "priors_sha256": "8eeea5c83336a87461d1b7b81c08f53dfc7bd3bb55e9c819096b766d5ebf16f9"
+  },
+  "restore_max_edge": 0,
+  "scoped_test_images": [
+    260266
+  ],
+  "exported_json_sha256": "eb71cebca21f655c26a48b4582e27cdb7baa3f905666dd22e8ad97b7ae1d591c",
+  "exported_json_matches_private_copy": true,
+  "lint_errors": 0,
+  "apk_debug_signature_verified": true,
+  "smoke_test_report": "yolact-coco-emulator-android12.json"
+}

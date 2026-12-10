@@ -274,3 +274,89 @@ MIRAGE; BaryIR phải chuyển lại hoặc lấy model/APK từ bản phát hà
 DFPIR cần
 đường embedding CLIP; DSwinIR cần xử lý thư viện custom và checkpoint đúng
 setting; các nguồn còn thiếu/không truy cập được ghi trong `research/MODELS.md`.
+
+## Đánh giá MIRAGE và YOLACT trên COCO val2017
+
+MIRAGE Small 5D là mô hình khôi phục được chọn cho thí nghiệm. YOLACT ResNet50
+dự đoán hộp và mask của từng đối tượng. Đo COCO AP trên cùng ID ảnh và bộ nhãn
+`instances_val2017.json`. Ảnh nhiễu được tạo ở kích thước gốc bằng nhiễu Gaussian
+σ=25 trên thang pixel 0–255. Seed theo ID ảnh giúp tái tạo đúng nhiễu khi chạy lại.
+
+Trên laptop đã chạy đủ 5.000 cặp ảnh với YOLACT ResNet50. AP lấy trung bình theo
+các ngưỡng IoU từ 0,50 đến 0,95 và được báo cáo trên thang 0–100.
+
+| Điều kiện trên toàn bộ COCO val2017 | AP hộp | AP mask |
+|---|---:|---:|
+| Ảnh gốc | 26,92 | 24,72 |
+| Ảnh nhiễu Gaussian σ=25 | 20,98 | 18,79 |
+
+Nhiễu làm giảm 5,94 điểm AP hộp và 5,93 điểm AP mask. Lượt toàn tập dùng
+PyTorch CUDA FP32 trên laptop. Với cùng checkpoint và hậu xử lý, phép đối
+chiếu trên 24 ảnh cho cùng AP giữa CUDA và bản LiteRT của John Rocky.
+[Kết quả đủ 5.000 ảnh](research/reports/yolact-coco-val2017-full.json) ·
+[Đối chiếu CUDA và LiteRT](research/reports/yolact-coco-cuda-litert-parity-24.json)
+
+MIRAGE chia ảnh thành các ô 128×128, dùng bước 96 pixel và ghép vùng chồng lấp.
+Trên cùng 24 ảnh thử, giữ nguyên kích thước khi khôi phục cho kết quả dưới đây.
+
+| Điều kiện trên 24 ảnh | AP hộp | AP mask |
+|---|---:|---:|
+| Ảnh gốc | 42,14 | 40,98 |
+| Nhiễu Gaussian σ=25 | 38,68 | 35,80 |
+| Nhiễu rồi qua MIRAGE ở kích thước gốc | 37,42 | 37,42 |
+
+MIRAGE tăng 1,62 điểm AP mask và giảm khoảng 1,26 điểm AP hộp so với ảnh nhiễu.
+Đây là kết quả trên mẫu 24 ảnh. Một lượt đối chứng thử thu ảnh về cạnh dài 256,
+khôi phục rồi phóng lại. Lượt đó cho AP mask 31,71 với MIRAGE và 30,53 khi chỉ
+đổi kích thước. APK dùng quy trình giữ kích thước gốc.
+[Kết quả 24 ảnh kích thước gốc](research/reports/yolact-coco-pilot-24-native.json) ·
+[Kết quả đối chứng đổi kích thước](research/reports/yolact-coco-pilot-24-resize.json)
+
+Trên laptop đã có môi trường WSL của dự án, tải dữ liệu vào thư mục tạm và cài
+`pycocotools==2.0.11`, `opencv-python-headless==4.12.0.88` cho Python benchmark.
+Dùng `--with-cuda` nếu muốn tải thêm mã nguồn và cùng checkpoint ResNet50 của tác
+giả. Chế độ CUDA yêu cầu môi trường có PyTorch và torchvision tương thích CUDA.
+[Nguồn COCO](https://cocodataset.org/#download) ·
+[YOLACT LiteRT của John Rocky](https://huggingface.co/litert-community/YOLACT-ResNet50-LiteRT) ·
+[Trọng số YOLACT gốc](https://huggingface.co/dbolya/yolact-resnet50)
+
+```powershell
+$dataDir = Join-Path $env:TEMP 'project3-yolact-coco2017'
+python tools/prepare_yolact_data.py $dataDir
+$linuxData = (wsl -d Ubuntu --exec wslpath -a $dataDir).Trim()
+$evalPython = '/var/tmp/project3-ir-convert-20261118/env/bin/python'
+$repoLinux = '/mnt/d/2026.1/Project3'
+wsl -d Ubuntu --cd $repoLinux --exec $evalPython tools/evaluate_yolact.py --data $linuxData --output "$linuxData/full-evaluation"
+wsl -d Ubuntu --cd $repoLinux --exec $evalPython tools/evaluate_yolact.py --data $linuxData --output artifacts/yolact-pilot --limit 24 --restore --save-examples 3
+wsl -d Ubuntu --cd $repoLinux --exec $evalPython tools/evaluate_yolact.py --data $linuxData --output artifacts/yolact-native-pilot --limit 24 --restore --restore-max-edge 0 --save-examples 3
+```
+
+Lượt CPU dùng TFLite của John Rocky. Để chạy GPU, dùng Python có CUDA và thêm
+`--backend cuda --decode-workers 2`. Script kiểm tra priors và cả bốn đầu ra thô
+của PyTorch so với LiteRT trước khi chấm. Kết quả ghi trong `results.json`; nếu
+bị ngắt, chạy lại cùng tham số và thư mục để tiếp tục từ `predictions.sqlite`.
+Dùng thư mục đầu ra riêng cho mỗi backend. Để thử khôi phục ở kích thước gốc,
+thêm `--restore-max-edge 0` và chọn thư mục đầu ra khác.
+
+Chuẩn bị APK benchmark từ ba ảnh đầu tiên của lượt giữ kích thước gốc và hai
+mô hình đã chốt. APK có tên **IR Lab COCO** và cài song song với IR Lab hiện tại.
+
+```powershell
+$cocoAssets = Join-Path $dataDir 'android-assets'
+python tools/prepare_yolact_android.py --data $dataDir --pilot artifacts/yolact-native-pilot --assets $cocoAssets
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\build_android.ps1 -CocoAssets $cocoAssets
+```
+
+Cài `artifacts/ir-lab-coco-debug.apk`. Mở **IR Lab COCO → Đánh giá COCO với YOLACT**,
+chạy lần lượt 3 ảnh có sẵn, xem mask và thời gian rồi bấm **Xuất kết quả JSON**.
+Chuyển file `yolact-coco-results.json` sang laptop để tính AP với đúng nhãn COCO.
+Lấy mốc so trên chính ba ảnh này trong báo cáo `yolact-coco-laptop-reference-for-android.json`.
+Laptop dùng OpenCV để resize BGR vào YOLACT. App dùng resize bilinear của Android;
+kết quả được chấm riêng trên cùng nhãn và cùng quy tắc hậu xử lý. Bài thử APK trên
+máy ảo Android 12 xác nhận một ảnh chạy đủ ba nhánh và xuất được JSON.
+[Kiểm tra APK](research/reports/yolact-coco-apk-20261209.json) ·
+[Mốc laptop cho 3 ảnh trong APK](research/reports/yolact-coco-laptop-reference-for-android.json)
+
+```powershell
+wsl -d Ubuntu --cd $repoLinux --exec $evalPython tools/score_yolact_android.py --annotations "$linuxData/instances_val2017.json" --predictions artifacts/yolact-coco-results.json --output artifacts/yolact-a31-ap.json
+```

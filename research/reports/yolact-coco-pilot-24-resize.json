@@ -1,0 +1,206 @@
+{
+  "setting_version": 1,
+  "dataset": "COCO val2017",
+  "ids": [
+    260266,
+    344795,
+    68833,
+    575205,
+    438269,
+    476704,
+    47585,
+    47010,
+    23023,
+    12639,
+    436315,
+    283785,
+    314034,
+    482100,
+    431727,
+    47769,
+    209753,
+    561889,
+    276285,
+    396526,
+    579321,
+    131138,
+    351331,
+    328117
+  ],
+  "noise_sigma_8bit": 25,
+  "noise_seed": 20261207,
+  "sample_seed": 417,
+  "threads": 4,
+  "score_threshold": 0.05,
+  "fast_nms_iou": 0.5,
+  "top_per_class": 200,
+  "max_detections_per_image": 100,
+  "yolact": {
+    "yolact_revision": "3ecb14b9c4635cd87b515e1d12201c2c1631e19c",
+    "files": {
+      "yolact.tflite": {
+        "source": "https://huggingface.co/litert-community/YOLACT-ResNet50-LiteRT/resolve/3ecb14b9c4635cd87b515e1d12201c2c1631e19c/yolact.tflite",
+        "sha256": "39aa8e5027e6638cfa3c9025854a9d3e5e95121a3bcebd926ab08973d32d0910"
+      },
+      "priors.bin": {
+        "source": "https://huggingface.co/litert-community/YOLACT-ResNet50-LiteRT/resolve/3ecb14b9c4635cd87b515e1d12201c2c1631e19c/priors.bin",
+        "sha256": "8eeea5c83336a87461d1b7b81c08f53dfc7bd3bb55e9c819096b766d5ebf16f9"
+      },
+      "val2017.zip": {
+        "source": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05"
+      },
+      "annotations_trainval2017.zip": {
+        "source": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
+        "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+      }
+    }
+  },
+  "variants": [
+    "clean",
+    "noisy",
+    "noisy_resize_control",
+    "mirage"
+  ],
+  "mirage_sha256": "842628f5017e245ee998cd7c4d2ee9bf907c1f9a86ff468849488feb4f9699e1",
+  "host": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "metrics": {
+    "clean": {
+      "bbox": {
+        "AP": 42.1387,
+        "AP50": 65.0063,
+        "AP75": 45.107,
+        "AP_small": 23.547,
+        "AP_medium": 38.7675,
+        "AP_large": 61.5519,
+        "AR1": 34.6226,
+        "AR10": 50.7151,
+        "AR100": 51.4522,
+        "AR_small": 29.1608,
+        "AR_medium": 46.796,
+        "AR_large": 71.0167
+      },
+      "segm": {
+        "AP": 40.9837,
+        "AP50": 61.1462,
+        "AP75": 43.5414,
+        "AP_small": 18.5103,
+        "AP_medium": 38.3135,
+        "AP_large": 64.6924,
+        "AR1": 32.7701,
+        "AR10": 48.3837,
+        "AR100": 48.8501,
+        "AR_small": 21.7732,
+        "AR_medium": 49.2385,
+        "AR_large": 71.9333
+      },
+      "detections": 1039,
+      "invoke_median_ms": 1315.53,
+      "yolact_pipeline_median_ms": 1449.72,
+      "mirage_stage_median_ms": 0.0
+    },
+    "noisy": {
+      "bbox": {
+        "AP": 38.6764,
+        "AP50": 59.9878,
+        "AP75": 41.4686,
+        "AP_small": 21.4567,
+        "AP_medium": 37.7613,
+        "AP_large": 54.413,
+        "AR1": 33.6474,
+        "AR10": 43.4934,
+        "AR100": 44.3428,
+        "AR_small": 24.0113,
+        "AR_medium": 39.389,
+        "AR_large": 62.1833
+      },
+      "segm": {
+        "AP": 35.7997,
+        "AP50": 54.8428,
+        "AP75": 35.2551,
+        "AP_small": 16.2722,
+        "AP_medium": 31.8584,
+        "AP_large": 55.8572,
+        "AR1": 31.5142,
+        "AR10": 40.7477,
+        "AR100": 41.2252,
+        "AR_small": 18.5656,
+        "AR_medium": 38.3973,
+        "AR_large": 62.8833
+      },
+      "detections": 1057,
+      "invoke_median_ms": 1351.18,
+      "yolact_pipeline_median_ms": 1471.92,
+      "mirage_stage_median_ms": 0.0
+    },
+    "noisy_resize_control": {
+      "bbox": {
+        "AP": 32.1172,
+        "AP50": 51.361,
+        "AP75": 33.1056,
+        "AP_small": 13.9391,
+        "AP_medium": 28.1498,
+        "AP_large": 52.6309,
+        "AR1": 27.1052,
+        "AR10": 35.6412,
+        "AR100": 35.8509,
+        "AR_small": 15.066,
+        "AR_medium": 29.7117,
+        "AR_large": 59.75
+      },
+      "segm": {
+        "AP": 30.5341,
+        "AP50": 48.0039,
+        "AP75": 32.525,
+        "AP_small": 11.2164,
+        "AP_medium": 25.4749,
+        "AP_large": 52.6664,
+        "AR1": 25.1162,
+        "AR10": 34.8839,
+        "AR100": 35.0038,
+        "AR_small": 11.7678,
+        "AR_medium": 31.6347,
+        "AR_large": 58.4167
+      },
+      "detections": 638,
+      "invoke_median_ms": 1297.21,
+      "yolact_pipeline_median_ms": 1412.24,
+      "mirage_stage_median_ms": 0.0
+    },
+    "mirage": {
+      "bbox": {
+        "AP": 34.0688,
+        "AP50": 50.3237,
+        "AP75": 38.3664,
+        "AP_small": 17.7375,
+        "AP_medium": 30.8245,
+        "AP_large": 54.1725,
+        "AR1": 30.4287,
+        "AR10": 38.9562,
+        "AR100": 39.1794,
+        "AR_small": 19.9683,
+        "AR_medium": 32.012,
+        "AR_large": 64.2333
+      },
+      "segm": {
+        "AP": 31.7133,
+        "AP50": 48.9591,
+        "AP75": 32.9509,
+        "AP_small": 13.9922,
+        "AP_medium": 26.8792,
+        "AP_large": 55.1032,
+        "AR1": 28.4121,
+        "AR10": 36.1168,
+        "AR100": 36.3943,
+        "AR_small": 15.2682,
+        "AR_medium": 28.9556,
+        "AR_large": 62.6167
+      },
+      "detections": 856,
+      "invoke_median_ms": 1325.95,
+      "yolact_pipeline_median_ms": 1427.92,
+      "mirage_stage_median_ms": 4032.53
+    }
+  },
+  "evaluation_scope": "COCO AP in points (0\u2013100). AP averages IoU thresholds .50:.95. Batch 1, FP32, CPU LiteRT."
+}

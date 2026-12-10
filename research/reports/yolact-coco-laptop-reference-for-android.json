@@ -1,0 +1,51 @@
+{
+  "source": "Native-resolution MIRAGE pilot, LiteRT CPU laptop",
+  "subsets": {
+    "apk_samples": {
+      "ids": [
+        260266,
+        344795,
+        68833
+      ],
+      "metrics": {
+        "clean": {
+          "AP_bbox": 50.2084,
+          "AP_mask": 49.5437,
+          "detections": 206
+        },
+        "noisy": {
+          "AP_bbox": 40.5911,
+          "AP_mask": 41.1701,
+          "detections": 172
+        },
+        "mirage": {
+          "AP_bbox": 41.4608,
+          "AP_mask": 42.6685,
+          "detections": 222
+        }
+      }
+    },
+    "emulator_smoke_image": {
+      "ids": [
+        260266
+      ],
+      "metrics": {
+        "clean": {
+          "AP_bbox": 31.4356,
+          "AP_mask": 33.8861,
+          "detections": 91
+        },
+        "noisy": {
+          "AP_bbox": 22.4092,
+          "AP_mask": 23.1188,
+          "detections": 76
+        },
+        "mirage": {
+          "AP_bbox": 27.7475,
+          "AP_mask": 23.5726,
+          "detections": 100
+        }
+      }
+    }
+  }
+}

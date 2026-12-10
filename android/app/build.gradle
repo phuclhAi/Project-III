@@ -1,5 +1,10 @@
 plugins { id 'com.android.application' }
 
+def cocoBenchmarkAssets = providers.gradleProperty('cocoBenchmarkAssets').orNull
+if (cocoBenchmarkAssets != null) {
+    layout.buildDirectory.set(file(cocoBenchmarkAssets).parentFile.toPath().resolve('android-build').toFile())
+}
+
 android {
     namespace 'vn.edu.ir.lab'
     compileSdk 35
@@ -9,11 +14,21 @@ android {
         targetSdk 35
         versionCode 3
         versionName '0.2.0'
+        manifestPlaceholders = [appLabel: 'Khôi phục ảnh · IR Lab']
+        if (cocoBenchmarkAssets != null) {
+            applicationIdSuffix '.coco'
+            versionCode 4
+            versionName '0.3.0-coco'
+            manifestPlaceholders = [appLabel: 'IR Lab COCO']
+        }
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
     androidResources { noCompress += ['tflite', 'f32'] }
+    if (cocoBenchmarkAssets != null) {
+        sourceSets.main.assets.setSrcDirs([cocoBenchmarkAssets])
+    }
 }
 dependencies { implementation 'com.google.ai.edge.litert:litert:2.1.6' }

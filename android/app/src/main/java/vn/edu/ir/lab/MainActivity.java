@@ -61,6 +61,13 @@ public class MainActivity extends Activity {
         modelButton = button(page, "Nhập mô hình .tflite hoặc gói .model.zip", v -> openFile(PICK_MODEL, "*/*"));
         imageButton = button(page, "Chọn ảnh để thử", v -> openFile(PICK_IMAGE, "image/*"));
         runButton = button(page, "Khôi phục và đo thời gian", v -> runSelected(false));
+        try {
+            if (Arrays.asList(getAssets().list("yolact")).contains("examples.json")) {
+                button(page, "Đánh giá COCO với YOLACT", v -> {
+                    if (!busy) startActivity(new Intent(this, CocoEvaluationActivity.class));
+                });
+            }
+        } catch (IOException error) { Log.w(TAG, "Cannot list COCO benchmark assets", error); }
         status = new TextView(this); status.setTextIsSelectable(true); page.addView(status);
         before = image(page); after = image(page);
         button(page, "Lưu ảnh kết quả PNG", v -> {

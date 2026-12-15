@@ -5,7 +5,7 @@
   "application_id": "vn.edu.ir.lab.coco",
   "android_smoke_test": "passed_on_android_12_x86_64_emulator",
   "verified_asset_count": 9,
-  "physical_a31_test": "pending",
+  "physical_a31_test": "passed_on_galaxy_a31_2026-12-15",
   "sample_ids": [
     260266,
     344795,
@@ -25,5 +25,6 @@
   "exported_json_matches_private_copy": true,
   "lint_errors": 0,
   "apk_debug_signature_verified": true,
-  "smoke_test_report": "yolact-coco-emulator-android12.json"
+  "smoke_test_report": "yolact-coco-emulator-android12.json",
+  "physical_a31_report": "yolact-coco-galaxy-a31.json"
 }

@@ -1,0 +1,247 @@
+{
+  "tested_on": "2026-12-15",
+  "apk_sha256": "dc2e4140a08e05aeff4967045613e45a24c2daaa811f144c3588fb1b3e2da89c",
+  "connection": "ADB over Wi-Fi",
+  "restoration_model": "MIRAGE Small 5D (only restoration model in this APK)",
+  "exported_json_sha256": "851be25783fd61cf014dad87a887c9267d6d208a01bc0967df084ce8ed38a25c",
+  "device": "samsung SM-A315G",
+  "android": "12",
+  "threads": 4,
+  "experiment_sha256": "2531f3650e0548dd66801f9d4ecd81cba1545c317ff683d68e958b450ae3bad9",
+  "image_ids": [
+    68833,
+    260266,
+    344795
+  ],
+  "expected_sample_ids": [
+    260266,
+    344795,
+    68833
+  ],
+  "metrics": {
+    "clean": {
+      "bbox": {
+        "AP": 49.8312,
+        "AP50": 64.4239,
+        "AP75": 62.1512,
+        "AP_small": 38.8325,
+        "AP_medium": 37.0,
+        "AP_large": 75.0,
+        "AR1": 35.303,
+        "AR10": 59.9242,
+        "AR100": 59.9242,
+        "AR_small": 45.4167,
+        "AR_medium": 46.0,
+        "AR_large": 82.5
+      },
+      "segm": {
+        "AP": 49.5635,
+        "AP50": 71.2421,
+        "AP75": 53.4803,
+        "AP_small": 34.4554,
+        "AP_medium": 46.0099,
+        "AP_large": 70.0,
+        "AR1": 36.9697,
+        "AR10": 57.6515,
+        "AR100": 57.6515,
+        "AR_small": 39.1667,
+        "AR_medium": 55.0,
+        "AR_large": 70.0
+      },
+      "detections": 203,
+      "yolact_invoke_ms_median": 12480.574385,
+      "yolact_total_ms_median": 16067.535463,
+      "mirage_ms_median": 0
+    },
+    "noisy": {
+      "bbox": {
+        "AP": 40.5911,
+        "AP50": 62.1962,
+        "AP75": 50.8551,
+        "AP_small": 36.052,
+        "AP_medium": 28.0396,
+        "AP_large": 57.5,
+        "AR1": 33.4848,
+        "AR10": 41.8939,
+        "AR100": 41.8939,
+        "AR_small": 37.0833,
+        "AR_medium": 28.0,
+        "AR_large": 57.5
+      },
+      "segm": {
+        "AP": 42.2292,
+        "AP50": 70.5371,
+        "AP75": 48.9649,
+        "AP_small": 35.4455,
+        "AP_medium": 34.0396,
+        "AP_large": 57.5,
+        "AR1": 35.1515,
+        "AR10": 43.5606,
+        "AR100": 43.5606,
+        "AR_small": 35.4167,
+        "AR_medium": 34.0,
+        "AR_large": 57.5
+      },
+      "detections": 173,
+      "yolact_invoke_ms_median": 12231.82554,
+      "yolact_total_ms_median": 13782.763155,
+      "mirage_ms_median": 0
+    },
+    "mirage": {
+      "bbox": {
+        "AP": 33.045,
+        "AP50": 53.3663,
+        "AP75": 40.495,
+        "AP_small": 35.6889,
+        "AP_medium": 33.0099,
+        "AP_large": 37.5,
+        "AR1": 25.5303,
+        "AR10": 36.1364,
+        "AR100": 36.1364,
+        "AR_small": 40.0,
+        "AR_medium": 33.0,
+        "AR_large": 37.5
+      },
+      "segm": {
+        "AP": 32.955,
+        "AP50": 53.3663,
+        "AP75": 39.3699,
+        "AP_small": 32.1411,
+        "AP_medium": 38.0198,
+        "AP_large": 35.0,
+        "AR1": 25.3788,
+        "AR10": 36.2879,
+        "AR100": 36.2879,
+        "AR_small": 35.4167,
+        "AR_medium": 38.0,
+        "AR_large": 35.0
+      },
+      "detections": 221,
+      "yolact_invoke_ms_median": 11589.949539,
+      "yolact_total_ms_median": 13443.44677,
+      "mirage_ms_median": 157172.644318
+    }
+  },
+  "android_runs": {
+    "clean": [
+      {
+        "image_id": 68833,
+        "yolact_invoke_ms": 12480.574385,
+        "yolact_total_ms": 16067.535463,
+        "mirage_ms": 0
+      },
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 15352.035693,
+        "yolact_total_ms": 17448.011616,
+        "mirage_ms": 0
+      },
+      {
+        "image_id": 344795,
+        "yolact_invoke_ms": 12171.913462,
+        "yolact_total_ms": 12813.138847,
+        "mirage_ms": 0
+      }
+    ],
+    "noisy": [
+      {
+        "image_id": 68833,
+        "yolact_invoke_ms": 13482.792617,
+        "yolact_total_ms": 15288.588924,
+        "mirage_ms": 0
+      },
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 12231.82554,
+        "yolact_total_ms": 13782.763155,
+        "mirage_ms": 0
+      },
+      {
+        "image_id": 344795,
+        "yolact_invoke_ms": 11502.002539,
+        "yolact_total_ms": 12159.134693,
+        "mirage_ms": 0
+      }
+    ],
+    "mirage": [
+      {
+        "image_id": 68833,
+        "yolact_invoke_ms": 11581.615693,
+        "yolact_total_ms": 13443.44677,
+        "mirage_ms": 157172.644318
+      },
+      {
+        "image_id": 260266,
+        "yolact_invoke_ms": 11589.949539,
+        "yolact_total_ms": 13488.94277,
+        "mirage_ms": 165775.064318
+      },
+      {
+        "image_id": 344795,
+        "yolact_invoke_ms": 11609.805846,
+        "yolact_total_ms": 12348.81077,
+        "mirage_ms": 121571.69393
+      }
+    ]
+  },
+  "laptop_reference_same_3_images": {
+    "clean": [
+      50.21,
+      49.54
+    ],
+    "noisy": [
+      40.59,
+      41.17
+    ],
+    "mirage": [
+      41.46,
+      42.67
+    ],
+    "_columns": [
+      "AP_bbox",
+      "AP_mask"
+    ]
+  },
+  "per_image_bbox_AP": {
+    "image_ids": [
+      260266,
+      344795,
+      68833
+    ],
+    "laptop": {
+      "clean": [
+        31.44,
+        85.0,
+        45.63
+      ],
+      "noisy": [
+        22.41,
+        75.0,
+        35.95
+      ],
+      "mirage": [
+        27.75,
+        85.0,
+        33.44
+      ]
+    },
+    "galaxy_a31": {
+      "clean": [
+        32.05,
+        85.0,
+        44.86
+      ],
+      "noisy": [
+        22.41,
+        75.0,
+        35.95
+      ],
+      "mirage": [
+        26.46,
+        40.0,
+        33.44
+      ]
+    }
+  },
+  "mirage_gap_diagnosis": "All of the phone-laptop MIRAGE AP gap comes from image 344795 (2 GT objects: oven, cake). The laptop kept a cake detection at score 0.0502 (IoU 0.921 with GT), just above the 0.05 score threshold; on the phone that detection fell below 0.05 and was dropped, so cake AP on this image went 100 -> 0. All other detections match the laptop in class, count and score (about +/-0.01). Three images are too few for a stable AP; treat these numbers as a deployment check."
+}

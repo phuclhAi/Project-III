@@ -360,3 +360,31 @@ máy ảo Android 12 xác nhận một ảnh chạy đủ ba nhánh và xuất �
 ```powershell
 wsl -d Ubuntu --cd $repoLinux --exec $evalPython tools/score_yolact_android.py --annotations "$linuxData/instances_val2017.json" --predictions artifacts/yolact-coco-results.json --output artifacts/yolact-a31-ap.json
 ```
+
+### Kết quả trên Galaxy A31
+
+Ngày 15/12/2026 đã cài đúng APK ở trên, SHA256 khớp với báo cáo, lên Samsung
+Galaxy A31 SM-A315G Android 12 qua ADB Wi-Fi. Mô hình khôi phục duy nhất trong
+APK là **MIRAGE Small 5D**. Điện thoại tự tạo ảnh khôi phục rồi đưa cả ba nhánh
+vào YOLACT LiteRT. App chạy trên CPU 4 luồng, đủ 3 ảnh COCO 260266, 344795 và
+68833. AP được tính trên laptop bằng đúng nhãn `instances_val2017.json`.
+
+| Điều kiện trên 3 ảnh | AP hộp A31 | AP mask A31 | AP hộp laptop | AP mask laptop |
+|---|---:|---:|---:|---:|
+| Ảnh gốc | 49,83 | 49,56 | 50,21 | 49,54 |
+| Nhiễu Gaussian σ=25 | 40,59 | 42,23 | 40,59 | 41,17 |
+| Nhiễu rồi qua MIRAGE | 33,05 | 32,95 | 41,46 | 42,67 |
+
+Ảnh gốc và ảnh nhiễu cho AP gần như trùng với laptop. Ở nhánh MIRAGE, nhãn, số
+phát hiện và điểm của các phát hiện trên điện thoại cũng khớp với laptop, chỉ
+lệch khoảng ±0,01. Toàn bộ chênh lệch AP đến từ ảnh 344795. Ảnh này có 2 đối
+tượng thật là lò nướng và bánh kem. Laptop giữ phát hiện bánh kem với điểm 0,0502,
+vừa trên ngưỡng 0,05. Trên điện thoại, điểm này xuống dưới 0,05 nên phát hiện bị
+loại, AP của lớp bánh kem trên ảnh này từ 100 về 0. Mẫu 3 ảnh quá nhỏ để AP ổn
+định. Kết quả này dùng để xác nhận quy trình chạy đúng trên điện thoại, không
+dùng để so sánh chất lượng.
+
+Thời gian trung vị trên A31: MIRAGE khôi phục cả ảnh, có cạnh dài 640, theo ô 128×128 mất
+khoảng **157 giây/ảnh**, trong khoảng 122–166 giây. YOLACT mất khoảng 13–16 giây
+cho mỗi nhánh, tính cả tiền xử lý và hậu xử lý.
+[Kết quả Galaxy A31](research/reports/yolact-coco-galaxy-a31.json)
